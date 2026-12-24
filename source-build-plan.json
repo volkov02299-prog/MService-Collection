@@ -1,0 +1,2056 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "dtc_scanner",
+      "selectionId": "dtc_scanner",
+      "version": "2.15.10",
+      "title": "Диагностика ошибок",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/dtc_scanner",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0",
+        "mgu-updater": "0.8.40"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "car_vitals",
+      "selectionId": "car_vitals",
+      "version": "2.28.16",
+      "title": "M Vitals",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/car_vitals",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "live_data",
+      "selectionId": "live_data",
+      "version": "1.2.20",
+      "title": "Живые данные",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/live_data",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "service",
+      "selectionId": "service",
+      "version": "1.7.11",
+      "title": "Обслуживание BMW",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/service",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "aref_carcare",
+      "selectionId": "aref_carcare",
+      "version": "0.2.10",
+      "title": "Журнал обслуживания",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/aref/apps/aref_carcare",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/aref/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "aref_carwatch",
+      "selectionId": "aref_carwatch",
+      "version": "0.1.10",
+      "title": "Контроль автомобиля",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/aref/apps/aref_carwatch",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/aref/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "dpf_monitor",
+      "selectionId": "dpf_monitor",
+      "version": "0.2.8",
+      "title": "Монитор DPF",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/namelsmissing/apps/dpf_monitor",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/namelsmissing",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "zf8hp",
+      "selectionId": "zf8hp",
+      "version": "1.5.21",
+      "title": "ZF 8HP",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/zf8hp",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "edrive",
+      "selectionId": "edrive",
+      "version": "2.11.24",
+      "title": "eDrive",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/edrive",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "dimon_battery",
+      "selectionId": "dimon_battery",
+      "version": "1.0.0",
+      "title": "Battery & Electrical",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "ref": "5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "license": "MIT",
+      "path": "apps/dimon_battery",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "dimon_doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "suhailpatel_tyrewatch",
+      "selectionId": "tyrewatch",
+      "version": "0.1.5",
+      "title": "TyreWatch",
+      "source": "suhailpatel/id7-apps",
+      "ref": "5f844a553e4bf789c42215bf036d17538e208b98",
+      "license": "MIT",
+      "path": "store/apps/suhailpatel_tyrewatch",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build_store.py",
+        "args": [
+          "--component",
+          "{dir}",
+          "--id",
+          "{id}"
+        ],
+        "output": "dist/store/{id}@{version}.tgz",
+        "network": [],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "LICENSE",
+          "NOTICE.zh-CN.md",
+          "docs/PROVENANCE.md",
+          "apps/tyrewatch"
+        ]
+      },
+      "requires": {},
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "perea_mhd_flex",
+      "selectionId": "perea_mhd_flex",
+      "version": "1.6.0",
+      "title": "Состав топлива",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/perea/apps/perea_mhd_flex",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/perea/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/perea/LICENSE",
+          "third_party/community/utility/perea/NOTICE.zh-CN.md",
+          "third_party/community/utility/perea/THIRD_PARTY_NOTICES.md"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "adas_feature_probe",
+      "selectionId": "adas_feature_probe",
+      "version": "0.1.0",
+      "title": "ADAS Feature Probe",
+      "source": "alexp50/bmw-apps",
+      "ref": "fa86a68652bbb6460ecd0482e66a8d9a4759ca5b",
+      "license": "MIT",
+      "path": "apps/adas_feature_probe",
+      "manifest": "app.json",
+      "requires": {},
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "selectionId": "remote_start_diagnostics",
+      "version": "0.2.2",
+      "title": "Remote Start Diagnostics",
+      "source": "NamelsMissing/mgu-apps-beta",
+      "ref": "0dbb08ec9c1df5b52deed5ae59921526c2b694f5",
+      "license": "GPL-3.0",
+      "path": "apps/remote_start_diagnostics",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_store_app.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "adam_carlogs",
+      "selectionId": "adam_carlogs",
+      "version": "0.2.0",
+      "title": "Журналы автомобиля",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/pingu/apps/adam_carlogs",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/pingu/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/pingu/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "adam-carlogs-d": "0.2.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": [
+        "adam-carlogs-d"
+      ]
+    },
+    {
+      "id": "live_adjustments",
+      "selectionId": "live_adjustments",
+      "version": "0.9.27",
+      "title": "Настройки двигателя",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/live_adjustments",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "draggy",
+      "selectionId": "draggy",
+      "version": "2.7.15",
+      "title": "Разгон",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/draggy",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "brake_test",
+      "selectionId": "brake_test",
+      "version": "1.5.34",
+      "title": "Тест тормозов",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/brake_test",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "dyno",
+      "selectionId": "dyno",
+      "version": "1.7.0",
+      "title": "Виртуальный стенд",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/dyno",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "gforce",
+      "selectionId": "gforce",
+      "version": "1.7.8",
+      "title": "Перегрузка",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/gforce",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "warmup",
+      "selectionId": "warmup",
+      "version": "1.12.13",
+      "title": "Прогрев",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/warmup",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "redline",
+      "selectionId": "redline",
+      "version": "2.1.35",
+      "title": "Redline",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/redline",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "dimon_track_mode",
+      "selectionId": "dimon_track_mode",
+      "version": "1.0.0",
+      "title": "Track Mode",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "ref": "5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "license": "MIT",
+      "path": "apps/dimon_track_mode",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "dimon_doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "pps_drift",
+      "selectionId": "pps_drift",
+      "version": "1.0.1",
+      "title": "Proven Drift",
+      "source": "Provenperformancesolutions/proven-apps",
+      "ref": "0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12",
+      "license": "MIT",
+      "path": "apps/pps_drift",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "cluster_centre",
+      "selectionId": "cluster_centre",
+      "version": "0.12.2",
+      "title": "Центр приборной панели",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/eroobeeroo-cluster/apps/cluster_centre",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/eroobeeroo-cluster/kit",
+          "third_party/eroobeeroo-cluster/shared",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "cluster_themes",
+      "selectionId": "cluster_themes",
+      "version": "0.19.11",
+      "title": "Темы приборной панели",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/bimmer-lab/apps/cluster_themes",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/bimmer-lab/kit",
+          "third_party/bimmer-lab/shared",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "selectionId": "idrive_hud_widgets",
+      "version": "0.15.10",
+      "title": "Виджеты HUD",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/bimmer-lab/apps/idrive_hud_widgets",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/build_source_ru.py",
+          "tools/auto-language",
+          "tools/source-apps",
+          "third_party/bimmer-lab/kit",
+          "third_party/bimmer-lab/shared",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "cluster_metrics",
+      "selectionId": "cluster_metrics",
+      "version": "0.9.22",
+      "title": "Cluster+",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/cluster-plus/apps/cluster_metrics",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/cluster-plus",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-updater": "0.8.40"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "owner_cluster_control",
+      "selectionId": "owner_cluster_control",
+      "version": "0.4.1",
+      "title": "Редактор приборной панели",
+      "source": "efzer1337-VP/idrive7-cluster",
+      "ref": "c6c7de282f29b3ee9bcca69e868f4440503e4c07",
+      "license": "MIT",
+      "path": "apps/owner_cluster_control",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "ru"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}-ru.1.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "ambient_config",
+      "selectionId": "ambient_config",
+      "version": "2.8.24",
+      "title": "Настройка подсветки",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/ambient_config",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "vr_hud_turn",
+      "selectionId": "vr_hud_turn",
+      "version": "0.1.2",
+      "title": "Поворотники на HUD",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "ref": "5da56cc22151974efaea9940f20b6b76c17e9c11",
+      "path": "apps/vr_hud_turn",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit"
+        ]
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "license_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "iteriodev_seats",
+      "selectionId": "iteriodev_seats",
+      "version": "1.6.7",
+      "title": "Управление передними сиденьями",
+      "source": "IterioDev/car-apps",
+      "ref": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "license": "NOASSERTION",
+      "path": "apps/iteriodev_seats",
+      "manifest": "app.json",
+      "build": {
+        "node": "tools/prebuilt.js",
+        "output": "{dir}/{id}@{version}.tgz"
+      },
+      "requires": {
+        "iteriodev-comfort": "0.6.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "reason": "license_review",
+      "unresolvedDependencies": [
+        "iteriodev-comfort"
+      ]
+    },
+    {
+      "id": "aref_startclimate",
+      "selectionId": "aref_startclimate",
+      "version": "0.7.0",
+      "title": "Start Climate",
+      "source": "arefahmad/idrive7-apps",
+      "ref": "da911b2c12e21877843222da127636e5732db484",
+      "license": "MIT",
+      "path": "apps/aref_startclimate",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "gif_home",
+      "selectionId": "gif_home",
+      "version": "0.4.1",
+      "title": "GIF на главном экране",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/namelsmissing/apps/gif_home",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/namelsmissing",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "mgu-gif-net": "0.1.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": [
+        "mgu-gif-net"
+      ]
+    },
+    {
+      "id": "active_sound_drive",
+      "selectionId": "active_sound_drive",
+      "version": "0.6.10",
+      "title": "Active Sound Drive",
+      "source": "yarfer2021-prog/mgu-apps",
+      "ref": "fc4a95672deabcf47a7dc2224e17d7ad5de0baa7",
+      "license": "GPL-3.0",
+      "path": "apps/active_sound_drive",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_store_app.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {
+        "mgu-sound-net": "0.1.0",
+        "mgu-sound-pcm": "0.1.0",
+        "mgu-sound-mix": "0.1.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "build_layout_review",
+      "unresolvedDependencies": [
+        "mgu-sound-net",
+        "mgu-sound-pcm",
+        "mgu-sound-mix"
+      ]
+    },
+    {
+      "id": "exhaust_flap",
+      "selectionId": "exhaust_flap",
+      "version": "1.4.0",
+      "title": "Выхлоп и Старт/Стоп",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/evangoyuk-exhaust",
+      "manifest": "app.json",
+      "build": {
+        "python": "third_party/evangoyuk-exhaust/build.py",
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/auto-language",
+          "oap-sdk"
+        ]
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "vr_strobe",
+      "selectionId": "vr_strobe",
+      "version": "0.3.1",
+      "title": "Строб",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "ref": "5da56cc22151974efaea9940f20b6b76c17e9c11",
+      "path": "apps/vr_strobe",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "license_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "spotify",
+      "selectionId": "spotify",
+      "version": "2.0.0",
+      "title": "Spotify Connect",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/hexlay-custom/apps/spotify",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/hexlay-custom",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "aref_carlyrics",
+      "selectionId": "aref_carlyrics",
+      "version": "0.25.28",
+      "title": "Тексты песен",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/aref/apps/aref_carlyrics",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/aref/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "iteriodev_turnview",
+      "selectionId": "iteriodev_turnview",
+      "version": "1.7.4",
+      "title": "Turn View",
+      "source": "IterioDev/car-apps",
+      "ref": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "license": "NOASSERTION",
+      "path": "apps/iteriodev_turnview",
+      "manifest": "app.json",
+      "build": {
+        "node": "tools/prebuilt.js",
+        "output": "{dir}/{id}@{version}.tgz"
+      },
+      "requires": {
+        "iteriodev-turnview": "0.11.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "reason": "license_review",
+      "unresolvedDependencies": [
+        "iteriodev-turnview"
+      ]
+    },
+    {
+      "id": "amn_sideview",
+      "selectionId": "amn_sideview",
+      "version": "0.5.4",
+      "title": "Side View",
+      "source": "M850i-amn/idrive7-apps",
+      "ref": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "license": "MIT",
+      "path": "apps/amn_sideview",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {
+        "amn-sideview-cam": "0.2.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "build_layout_review",
+      "unresolvedDependencies": [
+        "amn-sideview-cam"
+      ]
+    },
+    {
+      "id": "aref_eta",
+      "selectionId": "aref_eta",
+      "version": "1.39.35",
+      "title": "Время прибытия",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/utility/aref/apps/aref_eta",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "third_party/community/utility/aref/kit",
+          "tools/community/utility",
+          "tools/auto-language",
+          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "oap-sdk",
+          "third_party/community/utility/aref/LICENSE",
+          "third_party/community/utility/aref/apps/aref_carlyrics"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "cluster_nav_card",
+      "selectionId": "cluster_nav_card",
+      "version": "0.9.2",
+      "title": "TJM Nav Card",
+      "source": "tjmodsss/tjm-apps",
+      "ref": "c32e31765b8894959179f8067f34ecff729d7bf2",
+      "license": "MIT",
+      "path": "apps/cluster_nav_card",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk"
+        ]
+      },
+      "requires": {},
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "oap-driverecorder-next",
+      "selectionId": "oap-driverecorder-next",
+      "version": "2.5.5",
+      "title": "Drive Recorder",
+      "source": "IterioDev/car-apps",
+      "ref": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "license": "NOASSERTION",
+      "path": "apps/oap-driverecorder-next",
+      "manifest": "app.json",
+      "build": {
+        "node": "tools/prebuilt.js",
+        "output": "{dir}/{id}@{version}.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.5",
+        "iteriodev-drplay": "1.2.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "reason": "license_review",
+      "unresolvedDependencies": [
+        "iteriodev-drplay"
+      ]
+    },
+    {
+      "id": "fa_weather",
+      "selectionId": "fa_weather",
+      "version": "1.2.0",
+      "title": "Погода",
+      "source": "profrank0/idrive7-toolbox",
+      "ref": "a1231568c286b7563da1a58d4c621e46b573abbf",
+      "license": "GPL-3.0",
+      "path": "apps/fa_weather",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "LICENSE",
+          "LICENSE.MIT",
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "green_light_alert",
+      "selectionId": "green_light_alert",
+      "version": "0.2.5",
+      "title": "Green Light Alert",
+      "source": "alexp50/bmw-apps",
+      "ref": "fa86a68652bbb6460ecd0482e66a8d9a4759ca5b",
+      "license": "MIT",
+      "path": "apps/green_light_alert",
+      "manifest": "app.json",
+      "requires": {},
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "sys_monitor",
+      "selectionId": "sys_monitor",
+      "version": "1.0.9",
+      "title": "Монитор системы",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/hexlay-monitor/apps/sys_monitor",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/hexlay-monitor",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "aref_apps",
+      "selectionId": "aref_apps",
+      "version": "0.1.8",
+      "title": "App Manager",
+      "source": "arefahmad/idrive7-apps",
+      "ref": "da911b2c12e21877843222da127636e5732db484",
+      "license": "MIT",
+      "path": "apps/aref_apps",
+      "manifest": "app.json",
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "localsend",
+      "selectionId": "localsend",
+      "version": "0.3.1",
+      "title": "LocalSend",
+      "source": "chyiz/mgu-localsend",
+      "ref": "07e985e0f7ba7717abb7ad8001f599b857287dbf",
+      "license": "MIT",
+      "path": "apps/localsend",
+      "manifest": "app.json",
+      "build": {
+        "python": "scripts/build_app.py",
+        "args": [
+          "--omit-sdk",
+          "{id}"
+        ],
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "vendor/mgu-kit",
+          "LICENSE"
+        ]
+      },
+      "requires": {
+        "mgu-localsend": "0.3.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": [
+        "mgu-localsend"
+      ]
+    },
+    {
+      "id": "m_copilot",
+      "selectionId": "m_copilot",
+      "version": "2.0.0",
+      "title": "M-Copilot",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "third_party/community/core/hexlay-custom/apps/m_copilot",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "tools/community/core",
+          "tools/auto-language",
+          "third_party/community/core/hexlay-custom",
+          "oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "mgu-updater": "0.8.40"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": null,
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "over9_scenes",
+      "selectionId": "over9_scenes",
+      "version": "1.3.0",
+      "title": "OVER 9 Relax",
+      "source": "ytx9i/over9-sport",
+      "ref": "03a92b69292b50921f568156a4b4e67b02bbb958",
+      "license": "MIT",
+      "path": "apps/over9_scenes",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/mgu_build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "reason": "build_layout_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "doom",
+      "selectionId": "doom",
+      "version": "1.7.33",
+      "title": "Freedoom",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "apps/doom",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "kit/runtime",
+          "kit/platform",
+          "kit/localization",
+          "kit/tools/build.py",
+          "kit/tools/pack_data.py",
+          "kit/tools/localize.py",
+          "kit/tools/build_diagnostic_ru.py",
+          "kit/tools/build_diagnostic_zh.py",
+          "kit/tools/locale-revisions.json",
+          "kit/tools/oapgen",
+          "oap-sdk",
+          "tools/build_official_ru.py",
+          "tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png",
+      "reason": "game_asset_license_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "selectionId": "iabadia_m_arcade",
+      "version": "",
+      "title": "M Arcade",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "path": "tools/community/utility/arcade-package",
+      "manifest": "app.json",
+      "build": "unit",
+      "requires": {
+        "mgu-render": "0.6.9"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "assets/icon.png",
+      "reason": "game_asset_license_review",
+      "unresolvedDependencies": []
+    },
+    {
+      "id": "mgu_gamestation",
+      "selectionId": "mgu_gamestation",
+      "version": "0.19.2",
+      "title": "Game Station",
+      "source": "NamelsMissing/mgu-apps",
+      "ref": "9cf24b573787190ff31c968237f6b0e0e31368e9",
+      "license": "GPL-3.0",
+      "path": "apps/mgu_gamestation",
+      "manifest": "app.json",
+      "build": {
+        "python": "tools/build_store_app.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "oap-sdk",
+        "output": "dist/{id}@{version}.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.25",
+        "mgu-inputgate": "1.0.0",
+        "mgu-game-net": "0.1.0",
+        "mgu-gamestation-audio": "0.4.1",
+        "mgu-gamestation-retro": "0.7.1",
+        "mgu-gamestation-storage": "0.1.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png",
+      "reason": "game_asset_license_review",
+      "unresolvedDependencies": [
+        "mgu-game-net",
+        "mgu-gamestation-audio",
+        "mgu-gamestation-retro",
+        "mgu-gamestation-storage"
+      ]
+    }
+  ]
+}

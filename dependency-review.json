@@ -40,7 +40,7 @@
         "over9_scenes",
         "doom"
       ],
-      "status": "review_required",
+      "status": "packaged_from_upstream",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "kit/renderd/prebuilt/component.json",
@@ -48,7 +48,8 @@
         "requires": {
           "mgu-deploy": "0.6.1"
         }
-      }
+      },
+      "catalogVersion": "2.1.20"
     },
     "mgu-inputgate": {
       "minimumVersion": "1.1.0",
@@ -85,13 +86,14 @@
         "doom",
         "mgu_gamestation"
       ],
-      "status": "review_required",
+      "status": "packaged_from_upstream",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "kit/renderd/inputgate/tool/component.json",
         "version": "1.3.0",
         "requires": {}
-      }
+      },
+      "catalogVersion": "1.3.0"
     },
     "mgu-updater": {
       "minimumVersion": "0.8.40",
@@ -313,7 +315,7 @@
       "requiredBy": [
         "maga_vkvideo"
       ],
-      "status": "review_required",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "Bali-lang/VDrive",
         "path": "source/service/component.json",
@@ -324,7 +326,8 @@
           "jap-node22": "22.23.4",
           "mgu-render": "0.6.11"
         }
-      }
+      },
+      "catalogVersion": "1.2.0"
     },
     "jap-ridetube-d": {
       "minimumVersion": "0.4.7",
@@ -332,7 +335,8 @@
         "jap_ridetube",
         "marku_rutube"
       ],
-      "status": "review_required"
+      "status": "catalog_reference_ready",
+      "catalogVersion": "0.4.7"
     },
     "mgu-browser": {
       "minimumVersion": "0.16.1",
@@ -537,24 +541,26 @@
     "xop-camera-bridge": {
       "minimumVersion": "0.1.6",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "usbkrapal/xdrive-offroad-pro",
         "path": "native/packaging/xop-camera-bridge/component.json",
         "version": "0.1.6",
         "requires": {}
-      }
+      },
+      "catalogVersion": "0.1.6"
     },
     "xop-camrx": {
       "minimumVersion": "0.1.6",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "usbkrapal/xdrive-offroad-pro",
         "path": "native/packaging/xop-camrx/component.json",
         "version": "0.1.6",
         "requires": {}
-      }
+      },
+      "catalogVersion": "0.1.6"
     },
     "vr-hud-turn": {
       "minimumVersion": "0.2.3",
@@ -573,13 +579,13 @@
     "jap-node22": {
       "minimumVersion": "22.23.4",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "catalogVersion": "22.23.4"
     },
     "maga-yamusic-d": {
       "minimumVersion": "1.0.2",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "Bali-lang/VDrive",
         "path": "development/yamusic/source/service/component.json",
@@ -589,12 +595,13 @@
           "mgu-python": "1.0.2",
           "mgu-render": "0.6.11"
         }
-      }
+      },
+      "catalogVersion": "1.0.2"
     },
     "bmwcaminfo-voice": {
       "minimumVersion": "0.1.64",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "third_party/andrug05-speedcam/voice/component.json",
@@ -602,12 +609,13 @@
         "requires": {
           "mgu-deploy": "0.7.0"
         }
-      }
+      },
+      "catalogVersion": "0.1.64"
     },
     "speedcam-cluster": {
       "minimumVersion": "0.1.1",
       "requiredBy": [],
-      "status": "preliminary_only",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "third_party/andrug05-speedcam/cluster/component.json",
@@ -616,7 +624,8 @@
           "mgu-deploy": "0.7.0",
           "cluster-render": "0.5.7"
         }
-      }
+      },
+      "catalogVersion": "0.1.1"
     }
   },
   "profiles": {

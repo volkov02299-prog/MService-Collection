@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "components": [
     {
       "id": "apm_airplay",
@@ -423,6 +423,924 @@
         "sha256": "07308f173d1a26fb6bed6597f244635c3de01eabca9d14fef57874ed352570d2",
         "url": "https://github.com/istt1899/x3/releases/download/marku_x3_trips@0.2.0/marku_x3_trips@0.2.0.tgz"
       }
+    },
+    {
+      "id": "mgu-inputgate",
+      "version": "1.3.0",
+      "kind": "tool",
+      "title": "Контроллер iDrive",
+      "artifact": {
+        "name": "mgu-inputgate@1.3.0.tgz",
+        "size": 9846,
+        "sha256": "9cf7b11284442f63f03fef33b24753f619a3d38b87e493083a5524083e1d55a6",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/mgu-inputgate@1.3.0.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "mguNeeds": [
+        "renderer"
+      ],
+      "optional": true,
+      "author": "cauliflowermossgrape"
+    },
+    {
+      "id": "idrive7-renderd",
+      "version": "2.1.20",
+      "kind": "tool",
+      "title": "GPU-рендерер iDrive",
+      "artifact": {
+        "name": "idrive7-renderd@2.1.20.tgz",
+        "size": 94483,
+        "sha256": "1f4ddbdb522f7bdfdcabd33567e91dba49a477559ccf9f220ce1cc1196606c71",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/idrive7-renderd@2.1.20.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.6.1"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "mguProvides": "renderer",
+      "optional": true,
+      "author": "cauliflowermossgrape"
+    },
+    {
+      "id": "jap_ridetube",
+      "kind": "app",
+      "title": "RideTube — YouTube",
+      "description": "Неофициальный YouTube: поиск, подписки, история и плейлисты. Звук через медиаплеер BMW, видео по умолчанию только на стоянке. Общая служба с VK Видео и RUTUBE; отдельный сервер входа не требуется.",
+      "version": "0.4.1",
+      "artifact": {
+        "name": "jap_ridetube@0.4.1.tgz",
+        "size": 3255874,
+        "sha256": "93b2137c27a1267f4bc7e6f1bef235ecac7123dc383f4dd0420f94c5be17c1d0",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/jap_ridetube@0.4.1.tgz"
+      },
+      "requires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "author": "JustAnotherPU / istt1899"
+    },
+    {
+      "id": "marku_rutube",
+      "kind": "app",
+      "title": "RUTUBE",
+      "version": "0.1.8",
+      "description": "Поиск и просмотр RUTUBE с входом через телефон. Общая актуальная служба с RideTube и VK Видео; аккаунты изолированы. Видео по умолчанию только на стоянке.",
+      "artifact": {
+        "name": "marku_rutube@0.1.8.tgz",
+        "size": 1155301,
+        "sha256": "d7a74824327369597b12da4695e1f65e359f4890b1cd5f44631045a6a101de01",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/marku_rutube@0.1.8.tgz"
+      },
+      "requires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-deploy": "0.7.11",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "author": "istt1899 / JustAnotherPU"
+    },
+    {
+      "id": "jap-ridetube-d",
+      "kind": "tool",
+      "title": "Общая служба видео",
+      "version": "0.4.7",
+      "description": "Актуальная единая служба RideTube, VK Видео и RUTUBE. Изолированные аккаунты, общая маршрутизация и воспроизведение. Не устанавливайте параллельно старые одноимённые службы из других форков.",
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "mgu-python": "1.0.2",
+        "jap-node22": "22.23.4",
+        "mgu-render": "0.6.11",
+        "mgu-uplink": "0.7.3",
+        "cluster-render": "0.4.0"
+      },
+      "artifact": {
+        "name": "jap-ridetube-d@0.4.7.tgz",
+        "size": 10695578,
+        "sha256": "298ffc2a0aedff378509a2e449af7de5d72d70b645018a023d8cb760ebd77c97",
+        "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.7/jap-ridetube-d@0.4.7.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "author": "istt1899 / JustAnotherPU"
+    },
+    {
+      "id": "maga_vkvideo",
+      "version": "1.2.0",
+      "kind": "app",
+      "title": "VDrive — VK Видео",
+      "description": "Клиент VK Видео; просмотр на стоянке.",
+      "author": "Bali-lang",
+      "artifact": {
+        "name": "maga_vkvideo@1.2.0.tgz",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/v1.2.0/maga_vkvideo%401.2.0.tgz",
+        "size": 2326033,
+        "sha256": "875a71e6e3df0348241275a2b58afcfc299d1ef5db8a55cca15626a4e6610313"
+      },
+      "requires": {
+        "maga-vkvideo-d": "1.2.0",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "maga-vkvideo-d",
+      "version": "1.2.0",
+      "kind": "tool",
+      "title": "Служба VDrive",
+      "description": "Сервис приложения VDrive.",
+      "author": "Bali-lang",
+      "artifact": {
+        "name": "maga-vkvideo-d@1.2.0.tgz",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/v1.2.0/maga-vkvideo-d%401.2.0.tgz",
+        "size": 33151194,
+        "sha256": "8144057c137c3338730739517d878cc002fbc3867b4ab2d85c4c329ac1e17cc0"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-python": "1.0.2",
+        "jap-node22": "22.23.4",
+        "mgu-render": "0.6.11"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "maga_yamusic",
+      "version": "1.0.2",
+      "kind": "app",
+      "title": "ЯDrive — Яндекс Музыка",
+      "description": "Неофициальный клиент Яндекс Музыки; требуется собственная учётная запись.",
+      "author": "Bali-lang",
+      "artifact": {
+        "name": "maga_yamusic@1.0.2.tgz",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/yamusic-v1.0.2/maga_yamusic%401.0.2.tgz",
+        "size": 2599148,
+        "sha256": "3cc6df4ec7ff7be083e2dd9cc23772b40c127eee6a3e32abfc428f0b964bda93"
+      },
+      "requires": {
+        "maga-yamusic-d": "1.0.2",
+        "mgu-render": "0.6.11"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "maga-yamusic-d",
+      "version": "1.0.2",
+      "kind": "tool",
+      "title": "Служба ЯDrive",
+      "description": "Служба ЯDrive.",
+      "author": "Bali-lang",
+      "artifact": {
+        "name": "maga-yamusic-d@1.0.2.tgz",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/yamusic-v1.0.2/maga-yamusic-d%401.0.2.tgz",
+        "size": 8918804,
+        "sha256": "7d922cb5e39818e87e4b6549d62e201842c38c8e1a26d0ddb068594e7545fe6b"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-python": "1.0.2",
+        "mgu-render": "0.6.11"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "xdrive_offroad_pro",
+      "version": "0.2.1",
+      "kind": "app",
+      "title": "Terrain Monitor — xDrive Offroad Pro",
+      "description": "Монитор показаний и камер. Оценочные данные не предназначены для принятия решений о безопасном уклоне.",
+      "author": "usbkrapal",
+      "artifact": {
+        "name": "xdrive_offroad_pro@0.2.1.tgz",
+        "url": "https://github.com/usbkrapal/xdrive-offroad-pro/releases/download/v0.2.1/xdrive_offroad_pro%400.2.1.tgz",
+        "size": 3747567,
+        "sha256": "ec4f36457204dc9de10ba7af49c44679bc0b9419e41f2c5d86289b2a8cb31fae"
+      },
+      "requires": {
+        "mgu-render": "0.6.21",
+        "mgu-deploy": "0.8.19",
+        "xop-camera-bridge": "0.1.6"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "xop-camera-bridge",
+      "version": "0.1.6",
+      "kind": "tool",
+      "title": "Terrain Monitor — мост камер",
+      "description": "Служба камер.",
+      "author": "usbkrapal",
+      "artifact": {
+        "name": "xop-camera-bridge@0.1.6.tgz",
+        "url": "https://github.com/usbkrapal/xdrive-offroad-pro/releases/download/v0.2.1/xop-camera-bridge%400.1.6.tgz",
+        "size": 13220,
+        "sha256": "a86e24590198fa8fefe12dbaa93bb0559601b846a4ffbd7a54c4bb00a4e53734"
+      },
+      "requires": {
+        "mgu-deploy": "0.8.19",
+        "xop-camrx": "0.1.6"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "xop-camrx",
+      "version": "0.1.6",
+      "kind": "tool",
+      "title": "Terrain Monitor — приёмник камер",
+      "description": "Приёмник видеопотока.",
+      "author": "usbkrapal",
+      "artifact": {
+        "name": "xop-camrx@0.1.6.tgz",
+        "url": "https://github.com/usbkrapal/xdrive-offroad-pro/releases/download/v0.2.1/xop-camrx%400.1.6.tgz",
+        "size": 265235,
+        "sha256": "defd845ddf3be590a433e5b68a05ff251839aabb76f4a21175dea15032d6ee25"
+      },
+      "requires": {
+        "mgu-deploy": "0.8.19"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "aurelm_speed_camera_warning",
+      "version": "0.9.145",
+      "kind": "app",
+      "title": "SpeedCAM",
+      "description": "Предупреждения о камерах; голос, HUD и приборная панель.",
+      "author": "skalitov-bit",
+      "artifact": {
+        "name": "aurelm_speed_camera_warning@0.9.145.tgz",
+        "url": "https://github.com/skalitov-bit/bmwcaminfo/releases/download/aurelm_speed_camera_warning%400.9.145/aurelm_speed_camera_warning%400.9.145.tgz",
+        "size": 15535007,
+        "sha256": "9a6666cdc545f1b9cfcebde1b4af961899b1a6ea555fed7f37aaa14647d6fd41"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.20",
+        "mgu-inputgate": "1.3.0",
+        "cluster-render": "0.5.7",
+        "mgu-uplink": "0.7.11",
+        "bmwcaminfo-voice": "0.1.64",
+        "speedcam-cluster": "0.1.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "bmwcaminfo-voice",
+      "version": "0.1.64",
+      "kind": "tool",
+      "title": "SpeedCAM — голос",
+      "description": "Голос и бипер.",
+      "author": "skalitov-bit",
+      "artifact": {
+        "name": "bmwcaminfo-voice@0.1.64.tgz",
+        "url": "https://github.com/skalitov-bit/bmwcaminfo/releases/download/aurelm_speed_camera_warning%400.9.145/bmwcaminfo-voice%400.1.64.tgz",
+        "size": 29940121,
+        "sha256": "e680a57b283d1a3ebe68b4640424c674751573395e4369605bcc5b0aea61cb46"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "optional": true
+    },
+    {
+      "id": "speedcam-cluster",
+      "version": "0.1.1",
+      "kind": "tool",
+      "title": "SpeedCAM — приборная панель",
+      "description": "Служба вывода предупреждений.",
+      "author": "skalitov-bit",
+      "artifact": {
+        "name": "speedcam-cluster@0.1.1.tgz",
+        "url": "https://github.com/skalitov-bit/bmwcaminfo/releases/download/aurelm_speed_camera_warning%400.9.131/speedcam-cluster%400.1.1.tgz",
+        "size": 4118,
+        "sha256": "2aa4b57ef0860c7130db5983cf72d5587867e62691cb2cff0c1c097b6804be9c"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "cluster-render": "0.5.7"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    }
+  ],
+  "offers": [
+    {
+      "id": "dtc_scanner",
+      "kind": "app",
+      "title": "Диагностика ошибок",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "car_vitals",
+      "kind": "app",
+      "title": "M Vitals",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "live_data",
+      "kind": "app",
+      "title": "Живые данные",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "service",
+      "kind": "app",
+      "title": "Обслуживание BMW",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "aref_carcare",
+      "kind": "app",
+      "title": "Журнал обслуживания",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_carwatch",
+      "kind": "app",
+      "title": "Контроль автомобиля",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "dpf_monitor",
+      "kind": "app",
+      "title": "Монитор DPF",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "zf8hp",
+      "kind": "app",
+      "title": "ZF 8HP",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "edrive",
+      "kind": "app",
+      "title": "eDrive",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "dimon_battery",
+      "kind": "app",
+      "title": "Battery & Electrical",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "tyrewatch",
+      "kind": "app",
+      "title": "TyreWatch",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников."
+    },
+    {
+      "id": "perea_mhd_flex",
+      "kind": "app",
+      "title": "Состав топлива",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "adas_feature_probe",
+      "kind": "app",
+      "title": "ADAS Feature Probe",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей."
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "kind": "app",
+      "title": "Remote Start Diagnostics",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "adam_carlogs",
+      "kind": "app",
+      "title": "Журналы автомобиля",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "live_adjustments",
+      "kind": "app",
+      "title": "Настройки двигателя",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "draggy",
+      "kind": "app",
+      "title": "Разгон",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "brake_test",
+      "kind": "app",
+      "title": "Тест тормозов",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "dyno",
+      "kind": "app",
+      "title": "Виртуальный стенд",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "gforce",
+      "kind": "app",
+      "title": "Перегрузка",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "warmup",
+      "kind": "app",
+      "title": "Прогрев",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "redline",
+      "kind": "app",
+      "title": "Redline",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "dimon_track_mode",
+      "kind": "app",
+      "title": "Track Mode",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "pps_drift",
+      "kind": "app",
+      "title": "Proven Drift",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "cluster_centre",
+      "kind": "app",
+      "title": "Центр приборной панели",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_themes",
+      "kind": "app",
+      "title": "Темы приборной панели",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "kind": "app",
+      "title": "Виджеты HUD",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_metrics",
+      "kind": "app",
+      "title": "Cluster+",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "owner_cluster_control",
+      "kind": "app",
+      "title": "Редактор приборной панели",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "id7_cockpit_plus",
+      "kind": "app",
+      "title": "Cockpit+",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Отдельный профиль приборной панели; проверяется.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "ambient_config",
+      "kind": "app",
+      "title": "Настройка подсветки",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "vr_hud_turn",
+      "kind": "app",
+      "title": "Поворотники на HUD",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "iteriodev_seats",
+      "kind": "app",
+      "title": "Управление передними сиденьями",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "aref_startclimate",
+      "kind": "app",
+      "title": "Start Climate",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "offline_profile_manager",
+      "kind": "app",
+      "title": "Offline Profile Manager",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "gif_home",
+      "kind": "app",
+      "title": "GIF на главном экране",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "active_sound_drive",
+      "kind": "app",
+      "title": "Active Sound Drive",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "exhaust_flap",
+      "kind": "app",
+      "title": "Выхлоп и Старт/Стоп",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "vr_strobe",
+      "kind": "app",
+      "title": "Строб",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "spotify",
+      "kind": "app",
+      "title": "Spotify Connect",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_carlyrics",
+      "kind": "app",
+      "title": "Тексты песен",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "iteriodev_turnview",
+      "kind": "app",
+      "title": "Turn View",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "amn_sideview",
+      "kind": "app",
+      "title": "Side View",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_eta",
+      "kind": "app",
+      "title": "Время прибытия",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_nav_card",
+      "kind": "app",
+      "title": "TJM Nav Card",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников."
+    },
+    {
+      "id": "oap-driverecorder-next",
+      "kind": "app",
+      "title": "Drive Recorder",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "fa_weather",
+      "kind": "app",
+      "title": "Погода",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "green_light_alert",
+      "kind": "app",
+      "title": "Green Light Alert",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей."
+    },
+    {
+      "id": "sys_monitor",
+      "kind": "app",
+      "title": "Монитор системы",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_apps",
+      "kind": "app",
+      "title": "App Manager",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "localsend",
+      "kind": "app",
+      "title": "LocalSend",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "m_copilot",
+      "kind": "app",
+      "title": "M-Copilot",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Подготовка сборки из исходников.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "over9_scenes",
+      "kind": "app",
+      "title": "OVER 9 Relax",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "doom",
+      "kind": "app",
+      "title": "Freedoom",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "kind": "app",
+      "title": "M Arcade",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "mgu_gamestation",
+      "kind": "app",
+      "title": "Game Station",
+      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
+      "status": "Проверка пакета и зависимостей.",
+      "mguHmi": [
+        "ID7"
+      ]
     }
   ]
 }

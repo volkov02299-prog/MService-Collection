@@ -1,0 +1,9 @@
+# Third-party components
+
+The two locally packed tool artifacts are unmodified upstream files rearranged in the documented MGU Store artifact format. Their corresponding sources, build instructions, copyright and license notices are accessible at the exact upstream revision:
+
+- https://github.com/cauliflowermossgrape/idrive7-apps/tree/c0b018570222122963b47cca233d986aff9bc319/kit/renderd
+- https://github.com/cauliflowermossgrape/idrive7-apps/blob/c0b018570222122963b47cca233d986aff9bc319/LICENSE
+- https://github.com/cauliflowermossgrape/idrive7-apps/tree/c0b018570222122963b47cca233d986aff9bc319/kit/renderd/inputgate
+
+The inputgate and renderer file blobs at that upstream commit match the DarkMuse1/idrive7-apps-ru source commit used for packaging; the renderer includes its upstream GPL and MIT license files. The GPL corresponding source (including build scripts) is available at the same public GitHub service at the links above, at no charge. No BMW SDK is included. Other catalog artifacts are direct author-hosted URLs, not mirrors. Their licenses and notices remain with the original distributions.
