@@ -565,13 +565,17 @@
           "{id}"
         ],
         "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz"
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit",
+          "tools/build_wheelheat_autostart.py"
+        ]
       },
       "requires": {},
       "mguHmi": [
         "ID7"
       ],
-      "reason": "build_layout_review",
+      "reason": null,
       "unresolvedDependencies": []
     },
     {
@@ -611,9 +615,7 @@
       ],
       "icon": "icon.png",
       "reason": null,
-      "unresolvedDependencies": [
-        "adam-carlogs-d"
-      ]
+      "unresolvedDependencies": []
     },
     {
       "id": "live_adjustments",
@@ -1353,14 +1355,17 @@
           "{id}"
         ],
         "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz"
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit"
+        ]
       },
       "requires": {},
       "mguHmi": [
         "ID7"
       ],
       "icon": "icon.png",
-      "reason": "build_layout_review",
+      "reason": null,
       "unresolvedDependencies": []
     },
     {
@@ -1397,9 +1402,7 @@
       ],
       "icon": "icon.png",
       "reason": null,
-      "unresolvedDependencies": [
-        "mgu-gif-net"
-      ]
+      "unresolvedDependencies": []
     },
     {
       "id": "active_sound_drive",
@@ -1833,14 +1836,17 @@
           "{id}"
         ],
         "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz"
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit"
+        ]
       },
       "requires": {},
       "mguHmi": [
         "ID7"
       ],
       "icon": "icon.png",
-      "reason": "build_layout_review",
+      "reason": null,
       "unresolvedDependencies": []
     },
     {
@@ -1931,7 +1937,11 @@
           "{id}"
         ],
         "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz"
+        "output": "dist/{id}@{version}.tgz",
+        "shared": [
+          "kit-o9",
+          "tools/mgu_build.py"
+        ]
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -1940,7 +1950,7 @@
       "mguHmi": [
         "ID7"
       ],
-      "reason": "build_layout_review",
+      "reason": null,
       "unresolvedDependencies": []
     },
     {

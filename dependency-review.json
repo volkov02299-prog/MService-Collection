@@ -124,7 +124,7 @@
       "requiredBy": [
         "adam_carlogs"
       ],
-      "status": "review_required",
+      "status": "packaged_from_upstream",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "third_party/community/utility/pingu/native/adam-carlogs-d/component.json",
@@ -132,7 +132,8 @@
         "requires": {
           "mgu-deploy": "0.7.11"
         }
-      }
+      },
+      "catalogVersion": "0.2.0"
     },
     "cluster-render": {
       "minimumVersion": "2.9.11",
@@ -263,13 +264,14 @@
       "requiredBy": [
         "gif_home"
       ],
-      "status": "review_required",
+      "status": "packaged_from_upstream",
       "sourceComponent": {
         "source": "DarkMuse1/idrive7-apps-ru",
         "path": "third_party/community/core/namelsmissing/native/gif-net/component.json",
         "version": "0.1.0",
         "requires": {}
-      }
+      },
+      "catalogVersion": "0.1.0"
     },
     "mgu-sound-net": {
       "minimumVersion": "0.1.0",

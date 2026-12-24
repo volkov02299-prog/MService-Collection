@@ -25,7 +25,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 2,
@@ -49,7 +50,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 3,
@@ -73,7 +75,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 4,
@@ -96,7 +99,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 5,
@@ -119,7 +123,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 6,
@@ -142,7 +147,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 7,
@@ -165,7 +171,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 9,
@@ -189,7 +196,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 10,
@@ -212,7 +220,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 11,
@@ -235,7 +244,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 12,
@@ -253,7 +263,8 @@
       "dependencyEvidence": "source_manifest_or_repo_config",
       "mguHmi": null,
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 13,
@@ -277,7 +288,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 15,
@@ -363,7 +375,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 24,
@@ -387,7 +400,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 25,
@@ -411,7 +425,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 26,
@@ -434,7 +449,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 27,
@@ -457,7 +473,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 28,
@@ -480,7 +497,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 29,
@@ -503,7 +521,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 30,
@@ -526,7 +545,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 31,
@@ -550,7 +570,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 33,
@@ -605,7 +626,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 36,
@@ -629,7 +651,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 37,
@@ -653,7 +676,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 38,
@@ -676,7 +700,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 39,
@@ -779,7 +804,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 45,
@@ -934,7 +960,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 58,
@@ -1095,7 +1122,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 65,
@@ -1119,7 +1147,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 67,
@@ -1338,7 +1367,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 81,
@@ -1356,7 +1386,8 @@
       "dependencyEvidence": "source_manifest_or_repo_config",
       "mguHmi": null,
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 82,
@@ -1403,7 +1434,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 85,
@@ -1444,7 +1476,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 89,
@@ -1510,7 +1543,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_build_plan_ready"
+      "status": "source_tree_prepared",
+      "sourceBranch": "mservice-source-build"
     },
     {
       "number": 100,

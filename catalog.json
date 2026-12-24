@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "components": [
     {
       "id": "apm_airplay",
@@ -771,6 +771,48 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "adam-carlogs-d",
+      "kind": "tool",
+      "version": "0.2.0",
+      "title": "Car Logs — служба журналов",
+      "description": "The root side of Car Logs: collects the car's logs read-only into one file on /run and serves it once to a phone on the car's Wi-Fi hotspot, for the Car Logs app only. Starts only when the Car Logs app connects (systemd socket activation); idle: no process, no timer, nothing on the network",
+      "author": "DarkMuse1",
+      "artifact": {
+        "name": "adam-carlogs-d@0.2.0.tgz",
+        "size": 52119,
+        "sha256": "031f28e914cb9e072b2b7d1fc73493f951e6e83811f278a0a2bb62cc1b51ae6f",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/adam-carlogs-d@0.2.0.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "uninstallable": true
+    },
+    {
+      "id": "mgu-gif-net",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "GIF Home — локальная сеть",
+      "description": "Scoped firewall access for GIF Home phone management on wlan_bridge",
+      "author": "DarkMuse1",
+      "artifact": {
+        "name": "mgu-gif-net@0.1.0.tgz",
+        "size": 16968,
+        "sha256": "9a09ffe3e2c79f079e3b14035e059dbb1220bab7794456c8e4ea057e889472b0",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/mgu-gif-net@0.1.0.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -779,7 +821,7 @@
       "kind": "app",
       "title": "Диагностика ошибок",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -790,7 +832,7 @@
       "kind": "app",
       "title": "M Vitals",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -801,7 +843,7 @@
       "kind": "app",
       "title": "Живые данные",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -812,7 +854,7 @@
       "kind": "app",
       "title": "Обслуживание BMW",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -823,7 +865,7 @@
       "kind": "app",
       "title": "Журнал обслуживания",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -833,7 +875,7 @@
       "kind": "app",
       "title": "Контроль автомобиля",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -843,7 +885,7 @@
       "kind": "app",
       "title": "Монитор DPF",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -853,7 +895,7 @@
       "kind": "app",
       "title": "ZF 8HP",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -864,7 +906,7 @@
       "kind": "app",
       "title": "eDrive",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -875,7 +917,7 @@
       "kind": "app",
       "title": "Battery & Electrical",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -885,14 +927,14 @@
       "kind": "app",
       "title": "TyreWatch",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников."
+      "status": "Исходники подготовлены в ветке mservice-source-build."
     },
     {
       "id": "perea_mhd_flex",
       "kind": "app",
       "title": "Состав топлива",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -930,7 +972,7 @@
       "kind": "app",
       "title": "Настройки двигателя",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -941,7 +983,7 @@
       "kind": "app",
       "title": "Разгон",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -952,7 +994,7 @@
       "kind": "app",
       "title": "Тест тормозов",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -963,7 +1005,7 @@
       "kind": "app",
       "title": "Виртуальный стенд",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -974,7 +1016,7 @@
       "kind": "app",
       "title": "Перегрузка",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -985,7 +1027,7 @@
       "kind": "app",
       "title": "Прогрев",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -996,7 +1038,7 @@
       "kind": "app",
       "title": "Redline",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -1007,7 +1049,7 @@
       "kind": "app",
       "title": "Track Mode",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1017,7 +1059,7 @@
       "kind": "app",
       "title": "Proven Drift",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -1028,7 +1070,7 @@
       "kind": "app",
       "title": "Центр приборной панели",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1038,7 +1080,7 @@
       "kind": "app",
       "title": "Темы приборной панели",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1048,7 +1090,7 @@
       "kind": "app",
       "title": "Виджеты HUD",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1058,7 +1100,7 @@
       "kind": "app",
       "title": "Cluster+",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1088,7 +1130,7 @@
       "kind": "app",
       "title": "Настройка подсветки",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -1160,7 +1202,7 @@
       "kind": "app",
       "title": "Выхлоп и Старт/Стоп",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1180,7 +1222,7 @@
       "kind": "app",
       "title": "Spotify Connect",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1190,7 +1232,7 @@
       "kind": "app",
       "title": "Тексты песен",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1221,7 +1263,7 @@
       "kind": "app",
       "title": "Время прибытия",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1231,7 +1273,7 @@
       "kind": "app",
       "title": "TJM Nav Card",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников."
+      "status": "Исходники подготовлены в ветке mservice-source-build."
     },
     {
       "id": "oap-driverecorder-next",
@@ -1249,7 +1291,7 @@
       "kind": "app",
       "title": "Погода",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1266,7 +1308,7 @@
       "kind": "app",
       "title": "Монитор системы",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1296,7 +1338,7 @@
       "kind": "app",
       "title": "M-Copilot",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
+      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
