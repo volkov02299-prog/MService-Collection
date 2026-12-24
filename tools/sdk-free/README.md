@@ -1,0 +1,3 @@
+# SDK-free packaging (MGU Store)
+
+Reviewed application IDs only. Clone pinned source https://github.com/DarkMuse1/idrive7-apps-ru at `d50e8943916b64882b907e85c72d9dec8425cab3` into `darkmuse` beside this script, apply `darkmuse-sdk-free.patch` in that checkout, then run `python3 build_darkmuse.py car_vitals warmup gforce zf8hp`. No BMW SDK or replacement SDK is distributed; the MGU Store supplies its local module as documented in its Publishing guide. Run upstream `node kit/tools/test_<id>.js` for each app. Output `.tgz` files are for MGU Store, not direct factory deployment. No live car tests.

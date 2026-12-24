@@ -1,0 +1,38 @@
+diff --git a/kit/tools/build.py b/kit/tools/build.py
+index a7cfb39..a16ddcf 100644
+--- a/kit/tools/build.py
++++ b/kit/tools/build.py
+@@ -608,9 +608,9 @@ def check_catalog_glyphs(font_dir, catalogs):
+             raise ValueError(f'{language} catalog needs glyphs missing from the packaged atlases: {glyphs}')
+ 
+ 
+-def build(app_id, language='en', preview_only=False):
++def build(app_id, language='en', preview_only=False, sdk_free=False):
+     language = normalize_language(language)
+-    if not preview_only and not all(os.path.isfile(os.path.join(SDK, name)) for name in ('index.js', 'package.json')):
++    if not preview_only and not sdk_free and not all(os.path.isfile(os.path.join(SDK, name)) for name in ('index.js', 'package.json')):
+         raise SystemExit('BMW oap-sdk is missing. Extract it from your own head unit with kit/tools/extract_sdk.js, '
+                          'or use --preview-only for an offline preview (no installable package).')
+     adir = os.path.join(APPS, app_id)
+@@ -626,7 +626,8 @@ def build(app_id, language='en', preview_only=False):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     if hmi_locales:
+         spec.setdefault('signals', {})['de.bmw.infotainment.hmi.hmicontext.HMIContext'] = {
+@@ -786,8 +787,9 @@ def build(app_id, language='en', preview_only=False):
+     if preview_only:
+         print('%s %s: offline preview in %s (NO SDK, NOT INSTALLABLE)' % (app_id, ver, stage))
+         return
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'

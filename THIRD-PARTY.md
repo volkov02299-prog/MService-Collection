@@ -15,3 +15,6 @@ Additional unmodified author tool packages (GPL source and license notices prese
 
 
 TyreWatch 0.1.5 — неизменённая сборка SDK-free автора suhailpatel, MIT, исходники и сборщик: https://github.com/suhailpatel/id7-apps/tree/5f844a553e4bf789c42215bf036d17538e208b98 . Лицензия и уведомления включены в архив.
+
+
+M Vitals, Warm-up, G-Force, ZF 8HP: MIT; оригинальные авторские приложения и локализация: https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3 . Изменение только сборочного сценария: исключает распространение SDK по документированному формату Store. Патч, рецепт и лицензии опубликованы; BMW SDK не включён.

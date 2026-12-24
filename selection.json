@@ -45,15 +45,19 @@
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "2.28.16"
+      "artifact": {
+        "name": "car_vitals@2.28.16.tgz",
+        "size": 2068249,
+        "sha256": "6ca13433672f80bbb8f507367e1857bb949f566fb95c642e094691a1c1676dd9",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/car_vitals%402.28.16.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 3,
@@ -197,15 +201,19 @@
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.5.21"
+      "artifact": {
+        "name": "zf8hp@1.5.21.tgz",
+        "size": 2014531,
+        "sha256": "981ea801016be30e77e127e3ae38bc31399b537fd0986ca16a664f45eb94ea32",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/zf8hp%401.5.21.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 10,
@@ -496,15 +504,19 @@
       "requires": {
         "idrive7-renderd": "2.1.15"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.7.8"
+      "artifact": {
+        "name": "gforce@1.7.8.tgz",
+        "size": 2033474,
+        "sha256": "874f15058a806fade51d68fb4252bc656c408f9be91a903857d8f1fd53d8c9f9",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/gforce%401.7.8.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 28,
@@ -521,15 +533,19 @@
       "requires": {
         "idrive7-renderd": "2.1.15"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.12.13"
+      "artifact": {
+        "name": "warmup@1.12.13.tgz",
+        "size": 2052062,
+        "sha256": "ad011de03fe8a22581a79ca65cd78b8371b21d4dd5a83b26f0694d13731047d2",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/warmup%401.12.13.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 29,
