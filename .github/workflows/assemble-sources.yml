@@ -1,0 +1,48 @@
+name: Prepare selected source apps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/assemble-sources.yml'
+      - 'tools/assemble_sources.py'
+      - 'source-build-plan.json'
+permissions:
+  contents: write
+concurrency:
+  group: mservice-source-build
+  cancel-in-progress: false
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate plan and collect pinned public source files
+        run: |
+          python3 tools/assemble_sources.py --validate-plan
+          python3 tools/assemble_sources.py --output source-output
+      - name: Publish filtered source tree on staging branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cd source-output
+          git init -b mservice-source-build
+          git config user.name "M-Service source builder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code origin refs/heads/mservice-source-build >/dev/null 2>&1; then
+            git fetch --depth 1 origin refs/heads/mservice-source-build
+            git show FETCH_HEAD:README.md | grep -q '^# M-Service source build staging$'
+            git reset --soft FETCH_HEAD
+          fi
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Source tree unchanged."
+          else
+            git commit -m "Prepare selected apps from pinned upstream sources"
+            git push origin HEAD:refs/heads/mservice-source-build
+          fi
