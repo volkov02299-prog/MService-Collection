@@ -81,21 +81,6 @@
       "version": "1.7.11"
     },
     {
-      "id": "aref_carcare",
-      "status": "source_tree_prepared",
-      "version": "0.2.10"
-    },
-    {
-      "id": "aref_carwatch",
-      "status": "source_tree_prepared",
-      "version": "0.1.10"
-    },
-    {
-      "id": "dpf_monitor",
-      "status": "source_tree_prepared",
-      "version": "0.2.8"
-    },
-    {
       "id": "edrive",
       "status": "source_tree_prepared",
       "version": "2.11.24"
@@ -124,21 +109,6 @@
       "id": "live_adjustments",
       "status": "source_tree_prepared",
       "version": "0.9.27"
-    },
-    {
-      "id": "draggy",
-      "status": "source_tree_prepared",
-      "version": "2.7.15"
-    },
-    {
-      "id": "brake_test",
-      "status": "source_tree_prepared",
-      "version": "1.5.34"
-    },
-    {
-      "id": "dyno",
-      "status": "source_tree_prepared",
-      "version": "1.7.0"
     },
     {
       "id": "redline",
@@ -221,11 +191,6 @@
       "version": "1.2.0"
     },
     {
-      "id": "sys_monitor",
-      "status": "source_tree_prepared",
-      "version": "1.0.9"
-    },
-    {
       "id": "aref_apps",
       "status": "source_tree_prepared",
       "version": "0.1.8"
@@ -259,24 +224,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "1.7.11"
-    },
-    {
-      "id": "aref_carcare",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.2.10"
-    },
-    {
-      "id": "aref_carwatch",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.1.10"
-    },
-    {
-      "id": "dpf_monitor",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.2.8"
     },
     {
       "id": "edrive",
@@ -313,24 +260,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "0.9.27"
-    },
-    {
-      "id": "draggy",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "2.7.15"
-    },
-    {
-      "id": "brake_test",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "1.5.34"
-    },
-    {
-      "id": "dyno",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "1.7.0"
     },
     {
       "id": "redline",
@@ -427,12 +356,6 @@
       "source": "https://github.com/profrank0/idrive7-toolbox/tree/a1231568c286b7563da1a58d4c621e46b573abbf",
       "license": "GPL-3.0",
       "version": "1.2.0"
-    },
-    {
-      "id": "sys_monitor",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "1.0.9"
     },
     {
       "id": "aref_apps",
