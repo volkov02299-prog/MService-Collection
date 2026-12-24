@@ -172,7 +172,8 @@
         "mgu_browser",
         "apm_airplay",
         "iabadia_m_arcade",
-        "mgu_gamestation"
+        "mgu_gamestation",
+        "tyrewatch"
       ],
       "status": "standard_mgu_store",
       "officialRelease": {
@@ -228,7 +229,8 @@
         "marku_x3_home",
         "iteriodev_turnview",
         "oap-driverecorder-next",
-        "marku_x3_trips"
+        "marku_x3_trips",
+        "tyrewatch"
       ],
       "status": "standard_mgu_store",
       "officialRelease": {

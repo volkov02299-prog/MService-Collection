@@ -12,3 +12,6 @@ Additional unmodified author tool packages (GPL source and license notices prese
 
 - https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3/third_party/community/utility/pingu/native/adam-carlogs-d
 - https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3/third_party/community/core/namelsmissing/native/gif-net
+
+
+TyreWatch 0.1.5 — неизменённая сборка SDK-free автора suhailpatel, MIT, исходники и сборщик: https://github.com/suhailpatel/id7-apps/tree/5f844a553e4bf789c42215bf036d17538e208b98 . Лицензия и уведомления включены в архив.

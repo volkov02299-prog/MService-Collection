@@ -269,13 +269,22 @@
       "manifestPath": "apps/tyrewatch/app.json",
       "packageId": "suhailpatel_tyrewatch",
       "currentVersion": "0.1.5",
-      "requires": {},
-      "dependencyEvidence": "source_manifest_or_repo_config",
-      "mguHmi": null,
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.1.5"
+      "requires": {
+        "mgu-render": "0.6.19",
+        "mgu-deploy": "0.6.9"
+      },
+      "dependencyEvidence": "author_publication_manifest_and_built_archive",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "suhailpatel_tyrewatch@0.1.5.tgz",
+        "size": 805476,
+        "sha256": "3bc767599552bfec2e8af86bf052c92936863ca3b2c318dadc67e7a91d700f8a",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/suhailpatel_tyrewatch%400.1.5.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 13,

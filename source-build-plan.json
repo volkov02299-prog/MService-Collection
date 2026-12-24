@@ -457,44 +457,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "suhailpatel_tyrewatch",
-      "selectionId": "tyrewatch",
-      "version": "0.1.5",
-      "title": "TyreWatch",
-      "source": "suhailpatel/id7-apps",
-      "ref": "5f844a553e4bf789c42215bf036d17538e208b98",
-      "license": "MIT",
-      "path": "store/apps/suhailpatel_tyrewatch",
-      "manifest": "app.json",
-      "build": {
-        "python": "kit/tools/build_store.py",
-        "args": [
-          "--component",
-          "{dir}",
-          "--id",
-          "{id}"
-        ],
-        "output": "dist/store/{id}@{version}.tgz",
-        "network": [],
-        "shared": [
-          "kit/runtime",
-          "kit/platform",
-          "kit/tools/build.py",
-          "kit/tools/pack_data.py",
-          "kit/tools/localize.py",
-          "kit/tools/locale-revisions.json",
-          "LICENSE",
-          "NOTICE.zh-CN.md",
-          "docs/PROVENANCE.md",
-          "apps/tyrewatch"
-        ]
-      },
-      "requires": {},
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
       "id": "perea_mhd_flex",
       "selectionId": "perea_mhd_flex",
       "version": "1.6.0",

@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "version": "0.2.3",
+  "version": "0.2.4",
   "summary": {
     "author_release_reference": 14,
-    "source_tree_prepared": 40,
+    "package_built_offline": 1,
+    "source_tree_prepared": 39,
     "held": 14
   },
   "validation": {
@@ -158,11 +159,20 @@
       "title": "TyreWatch",
       "selectedVersion": "0.1.5",
       "preparedVersion": "0.1.5",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "Built using upstream SDK-free Store builder; five upstream offline tests passed; package manifest, license, ID7 resources and SHA-256 verified. Vehicle not tested.",
       "source": "suhailpatel/id7-apps",
-      "declaredRequires": {},
-      "vehicleTested": false
+      "declaredRequires": {
+        "mgu-render": "0.6.19",
+        "mgu-deploy": "0.6.9"
+      },
+      "vehicleTested": false,
+      "artifact": {
+        "name": "suhailpatel_tyrewatch@0.1.5.tgz",
+        "size": 805476,
+        "sha256": "3bc767599552bfec2e8af86bf052c92936863ca3b2c318dadc67e7a91d700f8a",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/suhailpatel_tyrewatch%400.1.5.tgz"
+      }
     },
     {
       "id": "perea_mhd_flex",

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "components": [
     {
       "id": "apm_airplay",
@@ -876,6 +876,28 @@
       "mguHmi": [
         "ID7"
       ]
+    },
+    {
+      "id": "suhailpatel_tyrewatch",
+      "kind": "app",
+      "title": "TyreWatch — давление в шинах",
+      "description": "Давление и температура четырёх колёс, история измерений холодных шин. Только ID7, соответствие сигналов конкретной машины ещё требует проверки. Интерфейс на английском.",
+      "author": "suhailpatel",
+      "version": "0.1.5",
+      "artifact": {
+        "name": "suhailpatel_tyrewatch@0.1.5.tgz",
+        "size": 805476,
+        "sha256": "3bc767599552bfec2e8af86bf052c92936863ca3b2c318dadc67e7a91d700f8a",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/suhailpatel_tyrewatch%400.1.5.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.19",
+        "mgu-deploy": "0.6.9"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -984,13 +1006,6 @@
       "mguHmi": [
         "ID7"
       ]
-    },
-    {
-      "id": "tyrewatch",
-      "kind": "app",
-      "title": "TyreWatch",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build."
     },
     {
       "id": "perea_mhd_flex",
