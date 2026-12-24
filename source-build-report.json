@@ -1,0 +1,480 @@
+{
+  "results": [
+    {
+      "id": "adas_feature_probe",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "adam_carlogs",
+      "status": "held",
+      "reason": "unresolved dependencies: adam-carlogs-d"
+    },
+    {
+      "id": "owner_cluster_control",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "vr_hud_turn",
+      "status": "held",
+      "reason": "license_review"
+    },
+    {
+      "id": "iteriodev_seats",
+      "status": "held",
+      "reason": "license_review"
+    },
+    {
+      "id": "aref_startclimate",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "gif_home",
+      "status": "held",
+      "reason": "unresolved dependencies: mgu-gif-net"
+    },
+    {
+      "id": "active_sound_drive",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "vr_strobe",
+      "status": "held",
+      "reason": "license_review"
+    },
+    {
+      "id": "iteriodev_turnview",
+      "status": "held",
+      "reason": "license_review"
+    },
+    {
+      "id": "amn_sideview",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "oap-driverecorder-next",
+      "status": "held",
+      "reason": "license_review"
+    },
+    {
+      "id": "green_light_alert",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "aref_apps",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "localsend",
+      "status": "held",
+      "reason": "unresolved dependencies: mgu-localsend"
+    },
+    {
+      "id": "over9_scenes",
+      "status": "held",
+      "reason": "build_layout_review"
+    },
+    {
+      "id": "doom",
+      "status": "held",
+      "reason": "game_asset_license_review"
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "status": "held",
+      "reason": "game_asset_license_review"
+    },
+    {
+      "id": "mgu_gamestation",
+      "status": "held",
+      "reason": "game_asset_license_review"
+    },
+    {
+      "id": "dtc_scanner",
+      "status": "source_tree_prepared",
+      "version": "2.15.10"
+    },
+    {
+      "id": "car_vitals",
+      "status": "source_tree_prepared",
+      "version": "2.28.16"
+    },
+    {
+      "id": "live_data",
+      "status": "source_tree_prepared",
+      "version": "1.2.20"
+    },
+    {
+      "id": "service",
+      "status": "source_tree_prepared",
+      "version": "1.7.11"
+    },
+    {
+      "id": "aref_carcare",
+      "status": "source_tree_prepared",
+      "version": "0.2.10"
+    },
+    {
+      "id": "aref_carwatch",
+      "status": "source_tree_prepared",
+      "version": "0.1.10"
+    },
+    {
+      "id": "dpf_monitor",
+      "status": "source_tree_prepared",
+      "version": "0.2.8"
+    },
+    {
+      "id": "zf8hp",
+      "status": "source_tree_prepared",
+      "version": "1.5.21"
+    },
+    {
+      "id": "edrive",
+      "status": "source_tree_prepared",
+      "version": "2.11.24"
+    },
+    {
+      "id": "dimon_battery",
+      "status": "source_tree_prepared",
+      "version": "1.0.0"
+    },
+    {
+      "id": "suhailpatel_tyrewatch",
+      "status": "source_tree_prepared",
+      "version": "0.1.5"
+    },
+    {
+      "id": "perea_mhd_flex",
+      "status": "source_tree_prepared",
+      "version": "1.6.0"
+    },
+    {
+      "id": "live_adjustments",
+      "status": "source_tree_prepared",
+      "version": "0.9.27"
+    },
+    {
+      "id": "draggy",
+      "status": "source_tree_prepared",
+      "version": "2.7.15"
+    },
+    {
+      "id": "brake_test",
+      "status": "source_tree_prepared",
+      "version": "1.5.34"
+    },
+    {
+      "id": "dyno",
+      "status": "source_tree_prepared",
+      "version": "1.7.0"
+    },
+    {
+      "id": "gforce",
+      "status": "source_tree_prepared",
+      "version": "1.7.8"
+    },
+    {
+      "id": "warmup",
+      "status": "source_tree_prepared",
+      "version": "1.12.13"
+    },
+    {
+      "id": "redline",
+      "status": "source_tree_prepared",
+      "version": "2.1.35"
+    },
+    {
+      "id": "dimon_track_mode",
+      "status": "source_tree_prepared",
+      "version": "1.0.0"
+    },
+    {
+      "id": "pps_drift",
+      "status": "source_tree_prepared",
+      "version": "1.0.1"
+    },
+    {
+      "id": "cluster_centre",
+      "status": "source_tree_prepared",
+      "version": "0.12.2"
+    },
+    {
+      "id": "cluster_themes",
+      "status": "source_tree_prepared",
+      "version": "0.19.11"
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "status": "source_tree_prepared",
+      "version": "0.15.10"
+    },
+    {
+      "id": "cluster_metrics",
+      "status": "source_tree_prepared",
+      "version": "0.9.22"
+    },
+    {
+      "id": "ambient_config",
+      "status": "source_tree_prepared",
+      "version": "2.8.24"
+    },
+    {
+      "id": "exhaust_flap",
+      "status": "source_tree_prepared",
+      "version": "1.4.0"
+    },
+    {
+      "id": "spotify",
+      "status": "source_tree_prepared",
+      "version": "2.0.0"
+    },
+    {
+      "id": "aref_carlyrics",
+      "status": "source_tree_prepared",
+      "version": "0.25.28"
+    },
+    {
+      "id": "aref_eta",
+      "status": "source_tree_prepared",
+      "version": "1.39.35"
+    },
+    {
+      "id": "cluster_nav_card",
+      "status": "source_tree_prepared",
+      "version": "0.9.2"
+    },
+    {
+      "id": "fa_weather",
+      "status": "source_tree_prepared",
+      "version": "1.2.0"
+    },
+    {
+      "id": "sys_monitor",
+      "status": "source_tree_prepared",
+      "version": "1.0.9"
+    },
+    {
+      "id": "m_copilot",
+      "status": "source_tree_prepared",
+      "version": "2.0.0"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "dtc_scanner",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.15.10"
+    },
+    {
+      "id": "car_vitals",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.28.16"
+    },
+    {
+      "id": "live_data",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.2.20"
+    },
+    {
+      "id": "service",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.7.11"
+    },
+    {
+      "id": "aref_carcare",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.2.10"
+    },
+    {
+      "id": "aref_carwatch",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.1.10"
+    },
+    {
+      "id": "dpf_monitor",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.2.8"
+    },
+    {
+      "id": "zf8hp",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.5.21"
+    },
+    {
+      "id": "edrive",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.11.24"
+    },
+    {
+      "id": "dimon_battery",
+      "source": "https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "license": "MIT",
+      "version": "1.0.0"
+    },
+    {
+      "id": "suhailpatel_tyrewatch",
+      "source": "https://github.com/suhailpatel/id7-apps/tree/5f844a553e4bf789c42215bf036d17538e208b98",
+      "license": "MIT",
+      "version": "0.1.5"
+    },
+    {
+      "id": "perea_mhd_flex",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.6.0"
+    },
+    {
+      "id": "live_adjustments",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.9.27"
+    },
+    {
+      "id": "draggy",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.7.15"
+    },
+    {
+      "id": "brake_test",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.5.34"
+    },
+    {
+      "id": "dyno",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.7.0"
+    },
+    {
+      "id": "gforce",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.7.8"
+    },
+    {
+      "id": "warmup",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.12.13"
+    },
+    {
+      "id": "redline",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.1.35"
+    },
+    {
+      "id": "dimon_track_mode",
+      "source": "https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "license": "MIT",
+      "version": "1.0.0"
+    },
+    {
+      "id": "pps_drift",
+      "source": "https://github.com/Provenperformancesolutions/proven-apps/tree/0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12",
+      "license": "MIT",
+      "version": "1.0.1"
+    },
+    {
+      "id": "cluster_centre",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.12.2"
+    },
+    {
+      "id": "cluster_themes",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.19.11"
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.15.10"
+    },
+    {
+      "id": "cluster_metrics",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.9.22"
+    },
+    {
+      "id": "ambient_config",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.8.24"
+    },
+    {
+      "id": "exhaust_flap",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.4.0"
+    },
+    {
+      "id": "spotify",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.0.0"
+    },
+    {
+      "id": "aref_carlyrics",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "0.25.28"
+    },
+    {
+      "id": "aref_eta",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.39.35"
+    },
+    {
+      "id": "cluster_nav_card",
+      "source": "https://github.com/tjmodsss/tjm-apps/tree/c32e31765b8894959179f8067f34ecff729d7bf2",
+      "license": "MIT",
+      "version": "0.9.2"
+    },
+    {
+      "id": "fa_weather",
+      "source": "https://github.com/profrank0/idrive7-toolbox/tree/a1231568c286b7563da1a58d4c621e46b573abbf",
+      "license": "GPL-3.0",
+      "version": "1.2.0"
+    },
+    {
+      "id": "sys_monitor",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "1.0.9"
+    },
+    {
+      "id": "m_copilot",
+      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
+      "license": "MIT",
+      "version": "2.0.0"
+    }
+  ]
+}

@@ -1,0 +1,1301 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "dtc_scanner",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/dtc_scanner",
+      "manifest": "app.json",
+      "title": "Диагностика ошибок",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0",
+        "mgu-updater": "0.8.40"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "car_vitals",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/car_vitals",
+      "manifest": "app.json",
+      "title": "M Vitals",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "live_data",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/live_data",
+      "manifest": "app.json",
+      "title": "Живые данные",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "service",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/service",
+      "manifest": "app.json",
+      "title": "Обслуживание BMW",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "aref_carcare",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/apps/aref_carcare",
+      "manifest": "app.json",
+      "title": "Журнал обслуживания",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "aref_carwatch",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/apps/aref_carwatch",
+      "manifest": "app.json",
+      "title": "Контроль автомобиля",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "dpf_monitor",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/namelsmissing/apps/dpf_monitor",
+      "manifest": "app.json",
+      "title": "Монитор DPF",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/namelsmissing",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "zf8hp",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/zf8hp",
+      "manifest": "app.json",
+      "title": "ZF 8HP",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "edrive",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/edrive",
+      "manifest": "app.json",
+      "title": "eDrive",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "dimon_battery",
+      "kind": "app",
+      "path": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/apps/dimon_battery",
+      "manifest": "app.json",
+      "title": "Battery & Electrical",
+      "build": {
+        "python": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk",
+        "output": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/dist/{id}@{version}.tgz",
+        "network": [
+          "dimon_doom"
+        ],
+        "shared": [
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/runtime",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/platform",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/localization",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/pack_data.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/localize.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/locale-revisions.json",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/oapgen",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "suhailpatel_tyrewatch",
+      "kind": "app",
+      "path": "upstream/suhailpatel--id7-apps-5f844a553e4b/store/apps/suhailpatel_tyrewatch",
+      "manifest": "app.json",
+      "title": "TyreWatch",
+      "build": {
+        "python": "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/build_store.py",
+        "args": [
+          "--component",
+          "{dir}",
+          "--id",
+          "{id}"
+        ],
+        "output": "upstream/suhailpatel--id7-apps-5f844a553e4b/dist/store/{id}@{version}.tgz",
+        "network": [],
+        "shared": [
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/runtime",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/platform",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/build.py",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/pack_data.py",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/localize.py",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/locale-revisions.json",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/LICENSE",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/NOTICE.zh-CN.md",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/docs/PROVENANCE.md",
+          "upstream/suhailpatel--id7-apps-5f844a553e4b/apps/tyrewatch"
+        ]
+      },
+      "requires": {},
+      "uninstallable": true,
+      "icon": "icon.png"
+    },
+    {
+      "id": "perea_mhd_flex",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/apps/perea_mhd_flex",
+      "manifest": "app.json",
+      "title": "Состав топлива",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/LICENSE",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/NOTICE.zh-CN.md",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/THIRD_PARTY_NOTICES.md"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "live_adjustments",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/live_adjustments",
+      "manifest": "app.json",
+      "title": "Настройки двигателя",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "draggy",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/draggy",
+      "manifest": "app.json",
+      "title": "Разгон",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "brake_test",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/brake_test",
+      "manifest": "app.json",
+      "title": "Тест тормозов",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "dyno",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/dyno",
+      "manifest": "app.json",
+      "title": "Виртуальный стенд",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "gforce",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/gforce",
+      "manifest": "app.json",
+      "title": "Перегрузка",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "warmup",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/warmup",
+      "manifest": "app.json",
+      "title": "Прогрев",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "redline",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/redline",
+      "manifest": "app.json",
+      "title": "Redline",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "dimon_track_mode",
+      "kind": "app",
+      "path": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/apps/dimon_track_mode",
+      "manifest": "app.json",
+      "title": "Track Mode",
+      "build": {
+        "python": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk",
+        "output": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/dist/{id}@{version}.tgz",
+        "network": [
+          "dimon_doom"
+        ],
+        "shared": [
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/runtime",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/platform",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/localization",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/pack_data.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/localize.py",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/locale-revisions.json",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/oapgen",
+          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "pps_drift",
+      "kind": "app",
+      "path": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/apps/pps_drift",
+      "manifest": "app.json",
+      "title": "Proven Drift",
+      "build": {
+        "python": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/oap-sdk",
+        "output": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/runtime",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/platform",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/localization",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/build.py",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/pack_data.py",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/localize.py",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/locale-revisions.json",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/oapgen",
+          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "cluster_centre",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/eroobeeroo-cluster/apps/cluster_centre",
+      "manifest": "app.json",
+      "title": "Центр приборной панели",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/eroobeeroo-cluster/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/eroobeeroo-cluster/shared",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_themes",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/apps/cluster_themes",
+      "manifest": "app.json",
+      "title": "Темы приборной панели",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/shared",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/apps/idrive_hud_widgets",
+      "manifest": "app.json",
+      "title": "Виджеты HUD",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_source_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/bimmer-lab/shared",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "cluster_metrics",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/cluster-plus/apps/cluster_metrics",
+      "manifest": "app.json",
+      "title": "Cluster+",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/cluster-plus",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-updater": "0.8.40"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "ambient_config",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/ambient_config",
+      "manifest": "app.json",
+      "title": "Настройка подсветки",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/runtime",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/platform",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/localization",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/pack_data.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/localize.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/build_diagnostic_zh.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/locale-revisions.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/kit/tools/oapgen",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/build_official_ru.py",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "exhaust_flap",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/evangoyuk-exhaust",
+      "manifest": "app.json",
+      "title": "Выхлоп и Старт/Стоп",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/evangoyuk-exhaust/build.py",
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {},
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "spotify",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-custom/apps/spotify",
+      "manifest": "app.json",
+      "title": "Spotify Connect",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-custom",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "aref_carlyrics",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/apps/aref_carlyrics",
+      "manifest": "app.json",
+      "title": "Тексты песен",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/LICENSE"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "aref_eta",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/apps/aref_eta",
+      "manifest": "app.json",
+      "title": "Время прибытия",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/kit",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/LICENSE",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/aref/apps/aref_carlyrics"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "cluster_nav_card",
+      "kind": "app",
+      "path": "upstream/tjmodsss--tjm-apps-c32e31765b88/apps/cluster_nav_card",
+      "manifest": "app.json",
+      "title": "TJM Nav Card",
+      "build": {
+        "python": "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/tjmodsss--tjm-apps-c32e31765b88/oap-sdk",
+        "output": "upstream/tjmodsss--tjm-apps-c32e31765b88/dist/{id}@{version}.tgz",
+        "network": [
+          "doom"
+        ],
+        "shared": [
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/runtime",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/platform",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/localization",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/build.py",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/pack_data.py",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/localize.py",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/locale-revisions.json",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/oapgen",
+          "upstream/tjmodsss--tjm-apps-c32e31765b88/oap-sdk"
+        ]
+      },
+      "requires": {},
+      "uninstallable": true,
+      "icon": "icon.png"
+    },
+    {
+      "id": "fa_weather",
+      "kind": "app",
+      "path": "upstream/profrank0--idrive7-toolbox-a1231568c286/apps/fa_weather",
+      "manifest": "app.json",
+      "title": "Погода",
+      "build": {
+        "python": "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/build.py",
+        "args": [
+          "{id}"
+        ],
+        "sdk": "upstream/profrank0--idrive7-toolbox-a1231568c286/oap-sdk",
+        "output": "upstream/profrank0--idrive7-toolbox-a1231568c286/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/LICENSE",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/LICENSE.MIT",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/runtime",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/platform",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/localization",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/build.py",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/pack_data.py",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/localize.py",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/locale-revisions.json",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/oapgen",
+          "upstream/profrank0--idrive7-toolbox-a1231568c286/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    },
+    {
+      "id": "sys_monitor",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-monitor/apps/sys_monitor",
+      "manifest": "app.json",
+      "title": "Монитор системы",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-monitor",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "m_copilot",
+      "kind": "app",
+      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-custom/apps/m_copilot",
+      "manifest": "app.json",
+      "title": "M-Copilot",
+      "build": {
+        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
+        "args": [
+          "{id}",
+          "--language",
+          "auto"
+        ],
+        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
+        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
+        "shared": [
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/hexlay-custom",
+          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
+        ]
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "mgu-updater": "0.8.40"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "icon.png"
+    }
+  ]
+}
