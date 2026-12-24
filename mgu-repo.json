@@ -181,44 +181,6 @@
       "icon": "icon.png"
     },
     {
-      "id": "dimon_battery",
-      "kind": "app",
-      "path": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/apps/dimon_battery",
-      "manifest": "app.json",
-      "title": "Battery & Electrical",
-      "build": {
-        "python": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk",
-        "output": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/dist/{id}@{version}.tgz",
-        "network": [
-          "dimon_doom"
-        ],
-        "shared": [
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/runtime",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/platform",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/localization",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/pack_data.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/localize.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/locale-revisions.json",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/oapgen",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png"
-    },
-    {
       "id": "perea_mhd_flex",
       "kind": "app",
       "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/apps/perea_mhd_flex",
@@ -864,43 +826,6 @@
       },
       "requires": {},
       "uninstallable": true,
-      "icon": "icon.png"
-    },
-    {
-      "id": "fa_weather",
-      "kind": "app",
-      "path": "upstream/profrank0--idrive7-toolbox-a1231568c286/apps/fa_weather",
-      "manifest": "app.json",
-      "title": "Погода",
-      "build": {
-        "python": "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/profrank0--idrive7-toolbox-a1231568c286/oap-sdk",
-        "output": "upstream/profrank0--idrive7-toolbox-a1231568c286/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/LICENSE",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/LICENSE.MIT",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/runtime",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/platform",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/localization",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/build.py",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/pack_data.py",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/localize.py",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/locale-revisions.json",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/kit/tools/oapgen",
-          "upstream/profrank0--idrive7-toolbox-a1231568c286/oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
       "icon": "icon.png"
     },
     {

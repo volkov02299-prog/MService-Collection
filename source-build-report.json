@@ -86,11 +86,6 @@
       "version": "2.11.24"
     },
     {
-      "id": "dimon_battery",
-      "status": "source_tree_prepared",
-      "version": "1.0.0"
-    },
-    {
       "id": "perea_mhd_flex",
       "status": "source_tree_prepared",
       "version": "1.6.0"
@@ -186,11 +181,6 @@
       "version": "0.9.2"
     },
     {
-      "id": "fa_weather",
-      "status": "source_tree_prepared",
-      "version": "1.2.0"
-    },
-    {
       "id": "aref_apps",
       "status": "source_tree_prepared",
       "version": "0.1.8"
@@ -230,12 +220,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "2.11.24"
-    },
-    {
-      "id": "dimon_battery",
-      "source": "https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee",
-      "license": "MIT",
-      "version": "1.0.0"
     },
     {
       "id": "perea_mhd_flex",
@@ -350,12 +334,6 @@
       "source": "https://github.com/tjmodsss/tjm-apps/tree/c32e31765b8894959179f8067f34ecff729d7bf2",
       "license": "MIT",
       "version": "0.9.2"
-    },
-    {
-      "id": "fa_weather",
-      "source": "https://github.com/profrank0/idrive7-toolbox/tree/a1231568c286b7563da1a58d4c621e46b573abbf",
-      "license": "GPL-3.0",
-      "version": "1.2.0"
     },
     {
       "id": "aref_apps",
