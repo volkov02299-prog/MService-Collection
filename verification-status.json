@@ -1,0 +1,952 @@
+{
+  "schema": 1,
+  "version": "0.2.3",
+  "summary": {
+    "author_release_reference": 14,
+    "source_tree_prepared": 40,
+    "held": 14
+  },
+  "validation": {
+    "catalogUniqueIds": true,
+    "dependencyCheck": "Declared minimum versions and platform overlap against catalog and official Store base; actual installed base versions, runtime ABI and car behavior unverified.",
+    "officialBaseRequired": true,
+    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51646090907",
+    "vehicleTests": 0
+  },
+  "entries": [
+    {
+      "id": "dtc_scanner",
+      "title": "Диагностика ошибок",
+      "selectedVersion": "2.15.10",
+      "preparedVersion": "2.15.10",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0",
+        "mgu-updater": "0.8.40"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "car_vitals",
+      "title": "M Vitals",
+      "selectedVersion": "2.28.16",
+      "preparedVersion": "2.28.16",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "live_data",
+      "title": "Живые данные",
+      "selectedVersion": "1.2.20",
+      "preparedVersion": "1.2.20",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "service",
+      "title": "Обслуживание BMW",
+      "selectedVersion": "1.7.11",
+      "preparedVersion": "1.7.11",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_carcare",
+      "title": "Журнал обслуживания",
+      "selectedVersion": "0.2.10",
+      "preparedVersion": "0.2.10",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_carwatch",
+      "title": "Контроль автомобиля",
+      "selectedVersion": "0.1.10",
+      "preparedVersion": "0.1.10",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "dpf_monitor",
+      "title": "Монитор DPF",
+      "selectedVersion": "0.2.8",
+      "preparedVersion": "0.2.8",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "zf8hp",
+      "title": "ZF 8HP",
+      "selectedVersion": "1.5.21",
+      "preparedVersion": "1.5.21",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "edrive",
+      "title": "eDrive",
+      "selectedVersion": "2.11.24",
+      "preparedVersion": "2.11.24",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "dimon_battery",
+      "title": "Battery & Electrical",
+      "selectedVersion": "1.0.0",
+      "preparedVersion": "1.0.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "tyrewatch",
+      "title": "TyreWatch",
+      "selectedVersion": "0.1.5",
+      "preparedVersion": "0.1.5",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "suhailpatel/id7-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "perea_mhd_flex",
+      "title": "Состав топлива",
+      "selectedVersion": "1.6.0",
+      "preparedVersion": "1.6.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "adas_feature_probe",
+      "title": "ADAS Feature Probe",
+      "selectedVersion": "0.1.0",
+      "preparedVersion": "0.1.0",
+      "status": "held",
+      "reason": "build_layout_review",
+      "source": "alexp50/bmw-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "title": "Remote Start Diagnostics",
+      "selectedVersion": "0.2.2",
+      "preparedVersion": "0.2.2",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "NamelsMissing/mgu-apps-beta",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "adam_carlogs",
+      "title": "Журналы автомобиля",
+      "selectedVersion": "0.2.0",
+      "preparedVersion": "0.2.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "adam-carlogs-d": "0.2.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "live_adjustments",
+      "title": "Настройки двигателя",
+      "selectedVersion": "0.9.27",
+      "preparedVersion": "0.9.27",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "draggy",
+      "title": "Разгон",
+      "selectedVersion": "2.7.15",
+      "preparedVersion": "2.7.15",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "brake_test",
+      "title": "Тест тормозов",
+      "selectedVersion": "1.5.34",
+      "preparedVersion": "1.5.34",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "dyno",
+      "title": "Виртуальный стенд",
+      "selectedVersion": "1.7.0",
+      "preparedVersion": "1.7.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "gforce",
+      "title": "Перегрузка",
+      "selectedVersion": "1.7.8",
+      "preparedVersion": "1.7.8",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "warmup",
+      "title": "Прогрев",
+      "selectedVersion": "1.12.13",
+      "preparedVersion": "1.12.13",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "redline",
+      "title": "Redline",
+      "selectedVersion": "2.1.35",
+      "preparedVersion": "2.1.35",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "dimon_track_mode",
+      "title": "Track Mode",
+      "selectedVersion": "1.0.0",
+      "preparedVersion": "1.0.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "pps_drift",
+      "title": "Proven Drift",
+      "selectedVersion": "1.0.1",
+      "preparedVersion": "1.0.1",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "Provenperformancesolutions/proven-apps",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "xdrive_offroad_pro",
+      "title": "Terrain Monitor",
+      "selectedVersion": "0.2.1",
+      "preparedVersion": "0.2.1",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "usbkrapal/xdrive-offroad-pro",
+      "declaredRequires": {
+        "mgu-render": "0.6.21",
+        "mgu-deploy": "0.8.19",
+        "xop-camera-bridge": "0.1.6"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "cluster_centre",
+      "title": "Центр приборной панели",
+      "selectedVersion": "0.12.2",
+      "preparedVersion": "0.12.2",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "cluster_themes",
+      "title": "Темы приборной панели",
+      "selectedVersion": "0.19.11",
+      "preparedVersion": "0.19.11",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "title": "Виджеты HUD",
+      "selectedVersion": "0.15.10",
+      "preparedVersion": "0.15.10",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "cluster_metrics",
+      "title": "Cluster+",
+      "selectedVersion": "0.9.22",
+      "preparedVersion": "0.9.22",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "cluster-render": "0.4.0",
+        "mgu-updater": "0.8.40"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "owner_cluster_control",
+      "title": "Редактор приборной панели",
+      "selectedVersion": "0.4.1",
+      "preparedVersion": "0.4.1",
+      "status": "held",
+      "reason": "build_layout_review",
+      "source": "efzer1337-VP/idrive7-cluster",
+      "declaredRequires": {
+        "mgu-render": "0.6.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "id7_cockpit_plus",
+      "title": "Cockpit+",
+      "selectedVersion": "0.9.29",
+      "preparedVersion": "0.9.29",
+      "status": "held",
+      "reason": "Incompatible shared renderer family: keep separate; do not combine with main catalog.",
+      "source": "Hyperionism/idrive7-cockpit-plus",
+      "declaredRequires": {
+        "cluster-render": "2.9.11",
+        "waze-on-cluster": "2.9.8",
+        "cockpit-fullview": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "marku_daily_hud",
+      "title": "Только важное",
+      "selectedVersion": "0.2.0",
+      "preparedVersion": "0.2.0",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "istt1899/x3",
+      "declaredRequires": {
+        "cluster-render": "0.4.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "ambient_config",
+      "title": "Настройка подсветки",
+      "selectedVersion": "2.8.24",
+      "preparedVersion": "2.8.24",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "vr_hud_turn",
+      "title": "Поворотники на HUD",
+      "selectedVersion": "0.1.2",
+      "preparedVersion": "0.1.2",
+      "status": "held",
+      "reason": "license_review",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "iteriodev_seats",
+      "title": "Управление передними сиденьями",
+      "selectedVersion": "1.6.7",
+      "preparedVersion": "1.6.7",
+      "status": "held",
+      "reason": "license_review",
+      "source": "IterioDev/car-apps",
+      "declaredRequires": {
+        "iteriodev-comfort": "0.6.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_startclimate",
+      "title": "Start Climate",
+      "selectedVersion": "0.6.4",
+      "preparedVersion": "0.7.0",
+      "status": "source_tree_prepared",
+      "reason": "Selected version differs; review before installation. Source prepared, hardware build not confirmed.",
+      "source": "arefahmad/idrive7-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "offline_profile_manager",
+      "title": "Offline Profile Manager",
+      "selectedVersion": "0.1.17",
+      "preparedVersion": "0.1.17",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "ShoddySignal/bmw-mgu-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "gif_home",
+      "title": "GIF на главном экране",
+      "selectedVersion": "0.4.1",
+      "preparedVersion": "0.4.1",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "mgu-gif-net": "0.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "active_sound_drive",
+      "title": "Active Sound Drive",
+      "selectedVersion": "0.6.10",
+      "preparedVersion": "0.6.10",
+      "status": "held",
+      "reason": "build_layout_review",
+      "source": "yarfer2021-prog/mgu-apps",
+      "declaredRequires": {
+        "mgu-sound-net": "0.1.0",
+        "mgu-sound-pcm": "0.1.0",
+        "mgu-sound-mix": "0.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "exhaust_flap",
+      "title": "Выхлоп и Старт/Стоп",
+      "selectedVersion": "1.4.0",
+      "preparedVersion": "1.4.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "vr_strobe",
+      "title": "Строб",
+      "selectedVersion": "0.3.1",
+      "preparedVersion": "0.3.1",
+      "status": "held",
+      "reason": "license_review",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "maga_vkvideo",
+      "title": "VDrive — VK Видео",
+      "selectedVersion": "1.2.0",
+      "preparedVersion": "1.2.0",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "Bali-lang/VDrive",
+      "declaredRequires": {
+        "maga-vkvideo-d": "1.2.0",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "maga_yamusic",
+      "title": "ЯDrive — Яндекс Музыка",
+      "selectedVersion": "1.0.2",
+      "preparedVersion": "1.0.2",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "Bali-lang/VDrive",
+      "declaredRequires": {
+        "maga-yamusic-d": "1.0.2",
+        "mgu-render": "0.6.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "jap_ridetube",
+      "title": "RideTube — YouTube",
+      "selectedVersion": "0.4.1",
+      "preparedVersion": "0.4.1",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "marku_rutube",
+      "title": "RUTUBE",
+      "selectedVersion": "0.1.8",
+      "preparedVersion": "0.1.8",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-deploy": "0.7.11",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "spotify",
+      "title": "Spotify Connect",
+      "selectedVersion": "2.0.0",
+      "preparedVersion": "2.0.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_carlyrics",
+      "title": "Тексты песен",
+      "selectedVersion": "0.25.28",
+      "preparedVersion": "0.25.28",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "mgu_browser",
+      "title": "Браузер MGU",
+      "selectedVersion": "0.16.1",
+      "preparedVersion": "0.16.1",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "mgu-browser": "0.16.1",
+        "mgu-browser-engine": "0.1.0",
+        "mgu-uplink": "0.7.3",
+        "mgu-render": "0.6.11",
+        "mgu-deploy": "0.7.17"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "apm_airplay",
+      "title": "AirPlay — экран iPhone",
+      "selectedVersion": "1.0.6",
+      "preparedVersion": "1.0.6",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "mgu-deploy": "0.7.0",
+        "airplay-rx": "1.0.0",
+        "mgu-render": "0.6.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "marku_x3_home",
+      "title": "X3 ↔ Дом",
+      "selectedVersion": "0.2.0",
+      "preparedVersion": "0.2.0",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "marku-home-bridge": "0.1.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aurelm_speed_camera_warning",
+      "title": "SpeedCAM",
+      "selectedVersion": "0.9.145",
+      "preparedVersion": "0.9.145",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "skalitov-bit/bmwcaminfo",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.20",
+        "mgu-inputgate": "1.3.0",
+        "cluster-render": "0.5.7",
+        "mgu-uplink": "0.7.11",
+        "bmwcaminfo-voice": "0.1.64",
+        "speedcam-cluster": "0.1.1"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "jap_waze_cluster",
+      "title": "Waze HUD и карта на приборах",
+      "selectedVersion": "1.0.2",
+      "preparedVersion": "1.0.2",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "jap-waze-on-cluster": "1.1.1"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "iteriodev_turnview",
+      "title": "Turn View",
+      "selectedVersion": "1.7.4",
+      "preparedVersion": "1.7.4",
+      "status": "held",
+      "reason": "license_review",
+      "source": "IterioDev/car-apps",
+      "declaredRequires": {
+        "iteriodev-turnview": "0.11.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "amn_sideview",
+      "title": "Side View",
+      "selectedVersion": "0.5.4",
+      "preparedVersion": "0.5.4",
+      "status": "held",
+      "reason": "build_layout_review",
+      "source": "M850i-amn/idrive7-apps",
+      "declaredRequires": {
+        "amn-sideview-cam": "0.2.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_eta",
+      "title": "Время прибытия",
+      "selectedVersion": "1.39.35",
+      "preparedVersion": "1.39.35",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "cluster_nav_card",
+      "title": "TJM Nav Card",
+      "selectedVersion": "0.9.2",
+      "preparedVersion": "0.9.2",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "tjmodsss/tjm-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "oap-driverecorder-next",
+      "title": "Drive Recorder",
+      "selectedVersion": "2.5.5",
+      "preparedVersion": "2.5.5",
+      "status": "held",
+      "reason": "license_review",
+      "source": "IterioDev/car-apps",
+      "declaredRequires": {
+        "mgu-deploy": "0.7.5",
+        "iteriodev-drplay": "1.2.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "fa_weather",
+      "title": "Погода",
+      "selectedVersion": "1.2.0",
+      "preparedVersion": "1.2.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "profrank0/idrive7-toolbox",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "green_light_alert",
+      "title": "Green Light Alert",
+      "selectedVersion": "0.2.5",
+      "preparedVersion": "0.2.5",
+      "status": "held",
+      "reason": "build_layout_review",
+      "source": "alexp50/bmw-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "sys_monitor",
+      "title": "Монитор системы",
+      "selectedVersion": "1.0.9",
+      "preparedVersion": "1.0.9",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "aref_apps",
+      "title": "App Manager",
+      "selectedVersion": "0.1.8",
+      "preparedVersion": "0.1.8",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "arefahmad/idrive7-apps",
+      "declaredRequires": {},
+      "vehicleTested": false
+    },
+    {
+      "id": "localsend",
+      "title": "LocalSend",
+      "selectedVersion": "0.2.6",
+      "preparedVersion": "0.3.1",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "chyiz/mgu-localsend",
+      "declaredRequires": {
+        "mgu-localsend": "0.3.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "m_copilot",
+      "title": "M-Copilot",
+      "selectedVersion": "2.0.0",
+      "preparedVersion": "2.0.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "mgu-updater": "0.8.40"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "marku_x3_trips",
+      "title": "Поездки и расходы",
+      "selectedVersion": "0.2.0",
+      "preparedVersion": "0.2.0",
+      "status": "author_release_reference",
+      "reason": "Original author package; metadata checked, binary and vehicle not tested.",
+      "source": "istt1899/x3",
+      "declaredRequires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "over9_scenes",
+      "title": "OVER 9 Relax",
+      "selectedVersion": "1.3.0",
+      "preparedVersion": "1.3.0",
+      "status": "source_tree_prepared",
+      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "source": "ytx9i/over9-sport",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "doom",
+      "title": "Freedoom",
+      "selectedVersion": "1.7.33",
+      "preparedVersion": "1.7.33",
+      "status": "held",
+      "reason": "game_asset_license_review",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "title": "M Arcade",
+      "selectedVersion": "",
+      "preparedVersion": "",
+      "status": "held",
+      "reason": "game_asset_license_review",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "declaredRequires": {
+        "mgu-render": "0.6.9"
+      },
+      "vehicleTested": false
+    },
+    {
+      "id": "mgu_gamestation",
+      "title": "Game Station",
+      "selectedVersion": "0.17.2",
+      "preparedVersion": "0.19.2",
+      "status": "held",
+      "reason": "game_asset_license_review",
+      "source": "NamelsMissing/mgu-apps",
+      "declaredRequires": {
+        "mgu-render": "0.6.25",
+        "mgu-inputgate": "1.0.0",
+        "mgu-game-net": "0.1.0",
+        "mgu-gamestation-audio": "0.4.1",
+        "mgu-gamestation-retro": "0.7.1",
+        "mgu-gamestation-storage": "0.1.1"
+      },
+      "vehicleTested": false
+    }
+  ]
+}

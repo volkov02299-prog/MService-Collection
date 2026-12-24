@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/cata
 Требуется установленная официальная база MGU Store; на стоянке, со стабильным питанием, устанавливать по одному приложению и проверять совместимость. Не смешивать несовместимые реализации cluster-render, в частности Cockpit+ и основной профиль.
 
 - [catalog.json](catalog.json): установочный каталог и позиции в подготовке.
+- [verification-status.json](verification-status.json): результаты проверки всех 68 позиций, без заявления о тестировании на автомобиле.
 - [selection.json](selection.json): все 68 выбранных приложений, версии и источники.
 - [dependency-review.json](dependency-review.json): зависимости и отдельные профили.
 - [source-build-plan.json](source-build-plan.json): рецепты сборки из исходников, привязанные к коммитам.
