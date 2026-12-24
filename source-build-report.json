@@ -51,11 +51,6 @@
       "reason": "build_layout_review"
     },
     {
-      "id": "localsend",
-      "status": "held",
-      "reason": "unresolved dependencies: mgu-localsend"
-    },
-    {
       "id": "doom",
       "status": "held",
       "reason": "game_asset_license_review"
