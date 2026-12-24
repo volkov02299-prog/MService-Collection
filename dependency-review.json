@@ -1,0 +1,648 @@
+{
+  "schema": 1,
+  "project": "MService-Collection",
+  "dependencyPolicy": "Only dependencies needed by selected apps; versions are preliminary and must be checked per compatible profile. Standard MGU Store components are supplied by the official base.",
+  "dependencies": {
+    "idrive7-renderd": {
+      "minimumVersion": "2.1.18",
+      "requiredBy": [
+        "dtc_scanner",
+        "car_vitals",
+        "live_data",
+        "service",
+        "aref_carcare",
+        "aref_carwatch",
+        "dpf_monitor",
+        "zf8hp",
+        "edrive",
+        "dimon_battery",
+        "perea_mhd_flex",
+        "adam_carlogs",
+        "live_adjustments",
+        "draggy",
+        "brake_test",
+        "dyno",
+        "gforce",
+        "warmup",
+        "redline",
+        "dimon_track_mode",
+        "pps_drift",
+        "cluster_centre",
+        "cluster_themes",
+        "idrive_hud_widgets",
+        "ambient_config",
+        "spotify",
+        "aref_carlyrics",
+        "aref_eta",
+        "fa_weather",
+        "sys_monitor",
+        "m_copilot",
+        "over9_scenes",
+        "doom"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "kit/renderd/prebuilt/component.json",
+        "version": "2.1.20",
+        "requires": {
+          "mgu-deploy": "0.6.1"
+        }
+      }
+    },
+    "mgu-inputgate": {
+      "minimumVersion": "1.1.0",
+      "requiredBy": [
+        "dtc_scanner",
+        "car_vitals",
+        "live_data",
+        "aref_carcare",
+        "aref_carwatch",
+        "dpf_monitor",
+        "zf8hp",
+        "dimon_battery",
+        "perea_mhd_flex",
+        "adam_carlogs",
+        "live_adjustments",
+        "draggy",
+        "brake_test",
+        "dimon_track_mode",
+        "pps_drift",
+        "cluster_centre",
+        "cluster_themes",
+        "idrive_hud_widgets",
+        "ambient_config",
+        "maga_vkvideo",
+        "jap_ridetube",
+        "marku_rutube",
+        "spotify",
+        "aref_carlyrics",
+        "aref_eta",
+        "fa_weather",
+        "sys_monitor",
+        "m_copilot",
+        "over9_scenes",
+        "doom",
+        "mgu_gamestation"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "kit/renderd/inputgate/tool/component.json",
+        "version": "1.3.0",
+        "requires": {}
+      }
+    },
+    "mgu-updater": {
+      "minimumVersion": "0.8.40",
+      "requiredBy": [
+        "dtc_scanner",
+        "cluster_metrics",
+        "m_copilot"
+      ],
+      "status": "standard_mgu_store",
+      "officialRelease": {
+        "name": "mgu-updater@0.8.84.tgz",
+        "size": 4319996,
+        "sha256": "24a86b5d9ecef5da7588a73875e5c52ea5f093fbad4c01c498dd951d62c218f1",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-updater%400.8.84/mgu-updater%400.8.84.tgz"
+      },
+      "sourceComponent": {
+        "source": "robertnisipeanu/mgu-store",
+        "path": "native/mgu-updater/component.json",
+        "version": "0.8.96",
+        "requires": {
+          "mgu-deploy": "0.8.49",
+          "mgu-python": "1.0.2"
+        }
+      }
+    },
+    "adam-carlogs-d": {
+      "minimumVersion": "0.2.0",
+      "requiredBy": [
+        "adam_carlogs"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/community/utility/pingu/native/adam-carlogs-d/component.json",
+        "version": "0.2.0",
+        "requires": {
+          "mgu-deploy": "0.7.11"
+        }
+      }
+    },
+    "cluster-render": {
+      "minimumVersion": "2.9.11",
+      "requiredBy": [
+        "cluster_centre",
+        "cluster_themes",
+        "idrive_hud_widgets",
+        "cluster_metrics",
+        "id7_cockpit_plus",
+        "marku_daily_hud",
+        "aref_carlyrics",
+        "aref_eta"
+      ],
+      "status": "profile_conflict",
+      "catalogVersion": "0.8.24",
+      "officialRelease": {
+        "name": "cluster-render@0.8.24.tgz",
+        "size": 1075320,
+        "sha256": "e897f1528ac3b9f2ea0675503d52e123a9315051bc1d2f1174e60b8343dff8ff",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.24/cluster-render%400.8.24.tgz"
+      },
+      "sourceComponent": {
+        "source": "profrank0/idrive7-toolbox",
+        "path": "cluster/prebuilt/cluster-render/component.json",
+        "version": "0.10.1",
+        "requires": {}
+      }
+    },
+    "mgu-render": {
+      "minimumVersion": "0.6.25",
+      "requiredBy": [
+        "owner_cluster_control",
+        "maga_vkvideo",
+        "jap_ridetube",
+        "marku_rutube",
+        "mgu_browser",
+        "apm_airplay",
+        "iabadia_m_arcade",
+        "mgu_gamestation"
+      ],
+      "status": "standard_mgu_store",
+      "officialRelease": {
+        "name": "mgu-render@0.6.25.tgz",
+        "size": 103355,
+        "sha256": "73b5444307aaf7a3a1b519cb14032869f18930749284aef557a2e0bd58d3fd61",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-render%400.6.25/mgu-render%400.6.25.tgz"
+      },
+      "sourceComponent": {
+        "source": "robertnisipeanu/mgu-store",
+        "path": "native/mgu-render/component.json",
+        "version": "0.8.5",
+        "requires": {
+          "mgu-deploy": "0.6.9"
+        }
+      }
+    },
+    "waze-on-cluster": {
+      "minimumVersion": "2.9.8",
+      "requiredBy": [
+        "id7_cockpit_plus"
+      ],
+      "status": "profile_conflict",
+      "sourceComponent": {
+        "source": "profrank0/idrive7-toolbox",
+        "path": "cluster/prebuilt/waze-on-cluster/component.json",
+        "version": "0.18.5",
+        "requires": {}
+      }
+    },
+    "cockpit-fullview": {
+      "minimumVersion": "1.1.0",
+      "requiredBy": [
+        "id7_cockpit_plus"
+      ],
+      "status": "profile_conflict",
+      "sourceComponent": {
+        "source": "Hyperionism/idrive7-cockpit-plus",
+        "path": "tools/cockpit-fullview/component.json",
+        "version": "1.1.0",
+        "requires": {}
+      }
+    },
+    "mgu-deploy": {
+      "minimumVersion": "0.7.17",
+      "requiredBy": [
+        "marku_daily_hud",
+        "iteriodev_seats",
+        "jap_ridetube",
+        "marku_rutube",
+        "mgu_browser",
+        "apm_airplay",
+        "marku_x3_home",
+        "iteriodev_turnview",
+        "oap-driverecorder-next",
+        "marku_x3_trips"
+      ],
+      "status": "standard_mgu_store",
+      "officialRelease": {
+        "name": "mgu-deploy@0.8.49.tgz",
+        "size": 233770,
+        "sha256": "32c7e1a3d1f53d5db76df512ec523edf96504ddee8d6e6084f1336b1ea1989d0",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-deploy%400.8.49/mgu-deploy%400.8.49.tgz"
+      },
+      "sourceComponent": {
+        "source": "robertnisipeanu/mgu-store",
+        "path": "deploy/component.json",
+        "version": "0.8.52",
+        "requires": {}
+      }
+    },
+    "iteriodev-comfort": {
+      "minimumVersion": "0.6.1",
+      "requiredBy": [
+        "iteriodev_seats"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/iteriodev-seats/comfort/component.json",
+        "version": "0.6.14",
+        "requires": {
+          "mgu-deploy": "0.7.11"
+        }
+      }
+    },
+    "mgu-gif-net": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "gif_home"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/community/core/namelsmissing/native/gif-net/component.json",
+        "version": "0.1.0",
+        "requires": {}
+      }
+    },
+    "mgu-sound-net": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "active_sound_drive"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/sound-net/component.json",
+        "version": "0.1.0",
+        "requires": {}
+      }
+    },
+    "mgu-sound-pcm": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "active_sound_drive"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/sound-pcm/component.json",
+        "version": "0.1.0",
+        "requires": {}
+      }
+    },
+    "mgu-sound-mix": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "active_sound_drive"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/sound-mix/component.json",
+        "version": "0.1.0",
+        "requires": {}
+      }
+    },
+    "maga-vkvideo-d": {
+      "minimumVersion": "1.2.0",
+      "requiredBy": [
+        "maga_vkvideo"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "Bali-lang/VDrive",
+        "path": "source/service/component.json",
+        "version": "1.2.0",
+        "requires": {
+          "mgu-deploy": "0.7.0",
+          "mgu-python": "1.0.2",
+          "jap-node22": "22.23.4",
+          "mgu-render": "0.6.11"
+        }
+      }
+    },
+    "jap-ridetube-d": {
+      "minimumVersion": "0.4.7",
+      "requiredBy": [
+        "jap_ridetube",
+        "marku_rutube"
+      ],
+      "status": "review_required"
+    },
+    "mgu-browser": {
+      "minimumVersion": "0.16.1",
+      "requiredBy": [
+        "mgu_browser"
+      ],
+      "status": "catalog_reference_ready",
+      "catalogVersion": "0.16.1"
+    },
+    "mgu-browser-engine": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "mgu_browser"
+      ],
+      "status": "catalog_reference_ready",
+      "catalogVersion": "0.1.0"
+    },
+    "mgu-uplink": {
+      "minimumVersion": "0.7.3",
+      "requiredBy": [
+        "mgu_browser"
+      ],
+      "status": "standard_mgu_store",
+      "officialRelease": {
+        "name": "mgu-uplink@0.7.11.tgz",
+        "size": 3603851,
+        "sha256": "a423b2ffda6fd712e3dffdf5692e6b6d2f270b01e21328036ee10f24ced822a8",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-uplink%400.7.11/mgu-uplink%400.7.11.tgz"
+      },
+      "sourceComponent": {
+        "source": "robertnisipeanu/mgu-store",
+        "path": "native/mgu-uplink/component.json",
+        "version": "0.7.34",
+        "requires": {
+          "mgu-updater": "0.8.84"
+        }
+      }
+    },
+    "airplay-rx": {
+      "minimumVersion": "1.0.0",
+      "requiredBy": [
+        "apm_airplay"
+      ],
+      "status": "catalog_reference_ready",
+      "catalogVersion": "1.0.0"
+    },
+    "marku-home-bridge": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "marku_x3_home"
+      ],
+      "status": "catalog_reference_ready",
+      "catalogVersion": "0.1.0",
+      "sourceComponent": {
+        "source": "istt1899/x3",
+        "path": "mgu-apps/native/marku-home-bridge/component.json",
+        "version": "0.1.0",
+        "requires": {
+          "mgu-deploy": "0.7.11",
+          "jap-node22": "22.23.4",
+          "mgu-uplink": "0.7.3"
+        }
+      }
+    },
+    "jap-waze-on-cluster": {
+      "minimumVersion": "1.1.1",
+      "requiredBy": [
+        "jap_waze_cluster"
+      ],
+      "status": "catalog_reference_ready",
+      "catalogVersion": "1.2.0"
+    },
+    "iteriodev-turnview": {
+      "minimumVersion": "0.11.1",
+      "requiredBy": [
+        "iteriodev_turnview"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/iteriodev-turnview/tool/component.json",
+        "version": "0.11.1",
+        "requires": {
+          "cluster-render": "0.5.10",
+          "mgu-deploy": "0.7.11"
+        }
+      }
+    },
+    "amn-sideview-cam": {
+      "minimumVersion": "0.2.0",
+      "requiredBy": [
+        "amn_sideview"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "M850i-amn/idrive7-apps",
+        "path": "native/amn-sideview-cam/component.json",
+        "version": "0.2.0",
+        "requires": {
+          "mgu-deploy": "0.7.0",
+          "cluster-render": "0.5.3"
+        }
+      }
+    },
+    "iteriodev-drplay": {
+      "minimumVersion": "1.2.0",
+      "requiredBy": [
+        "oap-driverecorder-next"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/iteriodev-drive-recorder/player/component.json",
+        "version": "1.2.6",
+        "requires": {}
+      }
+    },
+    "mgu-localsend": {
+      "minimumVersion": "0.3.0",
+      "requiredBy": [
+        "localsend"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "chyiz/mgu-localsend",
+        "path": "daemon/component.json",
+        "version": "0.3.1",
+        "requires": {
+          "mgu-deploy": "0.6.9"
+        }
+      }
+    },
+    "mgu-game-net": {
+      "minimumVersion": "0.1.0",
+      "requiredBy": [
+        "mgu_gamestation"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/game-net/component.json",
+        "version": "0.1.0",
+        "requires": {}
+      }
+    },
+    "mgu-gamestation-audio": {
+      "minimumVersion": "0.4.1",
+      "requiredBy": [
+        "mgu_gamestation"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/gamestation-audio/component.json",
+        "version": "0.2.0",
+        "requires": {}
+      }
+    },
+    "mgu-gamestation-retro": {
+      "minimumVersion": "0.7.1",
+      "requiredBy": [
+        "mgu_gamestation"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "yarfer2021-prog/mgu-apps",
+        "path": "native/gamestation-retro/component.json",
+        "version": "0.3.0",
+        "requires": {}
+      }
+    },
+    "mgu-gamestation-storage": {
+      "minimumVersion": "0.1.1",
+      "requiredBy": [
+        "mgu_gamestation"
+      ],
+      "status": "review_required",
+      "sourceComponent": {
+        "source": "NamelsMissing/mgu-apps",
+        "path": "native/gamestation-storage/component.json",
+        "version": "0.1.1",
+        "requires": {}
+      }
+    },
+    "mgu-python": {
+      "minimumVersion": "1.0.2",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "officialRelease": {
+        "name": "mgu-python@1.0.2.tgz",
+        "size": 14441404,
+        "sha256": "76959884aa5c6681115b217f2e4aec0d48e3ee40c139d0fb2d48cc270d1fde5a",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-python%401.0.2/mgu-python%401.0.2.tgz"
+      },
+      "sourceComponent": {
+        "source": "robertnisipeanu/mgu-store",
+        "path": "native/mgu-python/component.json",
+        "version": "1.0.3",
+        "requires": {}
+      }
+    },
+    "xop-camera-bridge": {
+      "minimumVersion": "0.1.6",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "usbkrapal/xdrive-offroad-pro",
+        "path": "native/packaging/xop-camera-bridge/component.json",
+        "version": "0.1.6",
+        "requires": {}
+      }
+    },
+    "xop-camrx": {
+      "minimumVersion": "0.1.6",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "usbkrapal/xdrive-offroad-pro",
+        "path": "native/packaging/xop-camrx/component.json",
+        "version": "0.1.6",
+        "requires": {}
+      }
+    },
+    "vr-hud-turn": {
+      "minimumVersion": "0.2.3",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "asloocod/bmw-mgu-apps-public",
+        "path": "tools/vr-hud-turn/component.json",
+        "version": "0.2.3",
+        "requires": {
+          "cluster-render": "0.4.1",
+          "mgu-deploy": "0.4.0"
+        }
+      }
+    },
+    "jap-node22": {
+      "minimumVersion": "22.23.4",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "catalogVersion": "22.23.4"
+    },
+    "maga-yamusic-d": {
+      "minimumVersion": "1.0.2",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "Bali-lang/VDrive",
+        "path": "development/yamusic/source/service/component.json",
+        "version": "1.0.2",
+        "requires": {
+          "mgu-deploy": "0.7.0",
+          "mgu-python": "1.0.2",
+          "mgu-render": "0.6.11"
+        }
+      }
+    },
+    "bmwcaminfo-voice": {
+      "minimumVersion": "0.1.64",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/andrug05-speedcam/voice/component.json",
+        "version": "0.1.62",
+        "requires": {
+          "mgu-deploy": "0.7.0"
+        }
+      }
+    },
+    "speedcam-cluster": {
+      "minimumVersion": "0.1.1",
+      "requiredBy": [],
+      "status": "preliminary_only",
+      "sourceComponent": {
+        "source": "DarkMuse1/idrive7-apps-ru",
+        "path": "third_party/andrug05-speedcam/cluster/component.json",
+        "version": "0.1.2",
+        "requires": {
+          "mgu-deploy": "0.7.0",
+          "cluster-render": "0.5.7"
+        }
+      }
+    }
+  },
+  "profiles": {
+    "standard": {
+      "clusterRender": "0.8.24",
+      "applications": [
+        "apm_airplay",
+        "mgu_browser",
+        "jap_waze_cluster",
+        "marku_x3_home",
+        "marku_daily_hud",
+        "marku_x3_trips"
+      ]
+    },
+    "cockpitPlus": {
+      "clusterRender": "2.9.11",
+      "wazeOnCluster": "2.9.8",
+      "cockpitFullview": "1.1.0",
+      "applications": [
+        "id7_cockpit_plus"
+      ],
+      "status": "not_published_in_main_catalog"
+    }
+  },
+  "limitations": [
+    "No physical vehicle testing. No package bytes downloaded or independently hashed; SHA-256 metadata provided by source authors.",
+    "Source-only packages require build and checks before publishing."
+  ]
+}
