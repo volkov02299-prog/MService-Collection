@@ -201,49 +201,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "dimon_battery",
-      "selectionId": "dimon_battery",
-      "version": "1.0.0",
-      "title": "Battery & Electrical",
-      "source": "DimonPrograms/dimonprograms-apps",
-      "ref": "5031c0287c4e90e7c8bdff076b594bbfd3897dee",
-      "license": "MIT",
-      "path": "apps/dimon_battery",
-      "manifest": "app.json",
-      "build": {
-        "python": "kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "network": [
-          "dimon_doom"
-        ],
-        "shared": [
-          "kit/runtime",
-          "kit/platform",
-          "kit/localization",
-          "kit/tools/build.py",
-          "kit/tools/pack_data.py",
-          "kit/tools/localize.py",
-          "kit/tools/locale-revisions.json",
-          "kit/tools/oapgen",
-          "oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
       "id": "perea_mhd_flex",
       "selectionId": "perea_mhd_flex",
       "version": "1.6.0",
@@ -1228,48 +1185,6 @@
       "unresolvedDependencies": [
         "iteriodev-drplay"
       ]
-    },
-    {
-      "id": "fa_weather",
-      "selectionId": "fa_weather",
-      "version": "1.2.0",
-      "title": "Погода",
-      "source": "profrank0/idrive7-toolbox",
-      "ref": "a1231568c286b7563da1a58d4c621e46b573abbf",
-      "license": "GPL-3.0",
-      "path": "apps/fa_weather",
-      "manifest": "app.json",
-      "build": {
-        "python": "kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "LICENSE",
-          "LICENSE.MIT",
-          "kit/runtime",
-          "kit/platform",
-          "kit/localization",
-          "kit/tools/build.py",
-          "kit/tools/pack_data.py",
-          "kit/tools/localize.py",
-          "kit/tools/locale-revisions.json",
-          "kit/tools/oapgen",
-          "oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
     },
     {
       "id": "green_light_alert",

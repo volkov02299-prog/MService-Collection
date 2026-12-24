@@ -21,3 +21,6 @@ M Vitals, Warm-up, G-Force, ZF 8HP: MIT; оригинальные авторск
 
 
 0.2.6: Drag Timer, Virtual Dyno, Brake Test (MIT) — исходники DarkMuse1 pinned revision выше. System Monitor (GPL-3.0-or-later / MIT kit), DPF Monitor (GPL-3.0-only / MIT kit), Car Care и Car Watch (MIT) — соответствующие исходники, включая комплект сборки и уведомления, доступны в https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3/third_party/community . Для GPL приложений полный соответствующий исходник и сборочная правка доступны без оплаты по приведённым ссылкам; архивы сохраняют авторские лицензии и исходный JavaScript. Изменения сборки: SDK-free режим, исходный код приложения не изменён сверх авторской локализации.
+
+
+Battery & Electrical (MIT): https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee . Weather (GPL-3.0-or-later, MIT kit): https://github.com/profrank0/idrive7-toolbox/tree/a1231568c286b7563da1a58d4c621e46b573abbf . Оригинальные лицензии включены; полный соответствующий исходник и сборочная правка доступны бесплатно по указанным ссылкам и тут, `tools/sdk-free/`. Источник погодных данных отмечен в приложении.

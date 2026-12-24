@@ -268,14 +268,18 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.0.0"
+      "artifact": {
+        "name": "dimon_battery@1.0.0.tgz",
+        "size": 1013725,
+        "sha256": "24f61ee64d66b78ac8343f6cbcd01006a8cd52168ecb8cdfbe918932ec8cfcfd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dimon_battery%401.0.0.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 12,
@@ -1520,14 +1524,18 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.2.0"
+      "artifact": {
+        "name": "fa_weather@1.2.0.tgz",
+        "size": 925312,
+        "sha256": "e23cda5cb805055eaa4379833b8100e987d42311c887ff0380e57604a2c7ff8a",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/fa_weather%401.2.0.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 85,

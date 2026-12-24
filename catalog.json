@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "components": [
     {
       "id": "apm_airplay",
@@ -1144,6 +1144,50 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "dimon_battery",
+      "kind": "app",
+      "title": "Монитор аккумулятора",
+      "description": "Напряжение, ток, состояние заряда и температура 12-вольтовой батареи. Только чтение; русский интерфейс там, где есть локализация автора.",
+      "author": "DimonPrograms",
+      "version": "1.0.0",
+      "artifact": {
+        "name": "dimon_battery@1.0.0.tgz",
+        "size": 1013725,
+        "sha256": "24f61ee64d66b78ac8343f6cbcd01006a8cd52168ecb8cdfbe918932ec8cfcfd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dimon_battery%401.0.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "fa_weather",
+      "kind": "app",
+      "title": "Погода",
+      "description": "Прогноз и виджет на главном экране. Для онлайн-прогноза требуется mgu-uplink; GPS-координаты передаются погодному сервису, можно вручную выбрать город. Интерфейс EN/RO.",
+      "author": "profrank0",
+      "version": "1.2.0",
+      "artifact": {
+        "name": "fa_weather@1.2.0.tgz",
+        "size": 925312,
+        "sha256": "e23cda5cb805055eaa4379833b8100e987d42311c887ff0380e57604a2c7ff8a",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/fa_weather%401.2.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1189,16 +1233,6 @@
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
-    },
-    {
-      "id": "dimon_battery",
-      "kind": "app",
-      "title": "Battery & Electrical",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
       ]
     },
     {
@@ -1491,16 +1525,6 @@
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
-    },
-    {
-      "id": "fa_weather",
-      "kind": "app",
-      "title": "Погода",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
       ]
     },
     {
