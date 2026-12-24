@@ -116,11 +116,6 @@
       "version": "1.0.0"
     },
     {
-      "id": "suhailpatel_tyrewatch",
-      "status": "source_tree_prepared",
-      "version": "0.1.5"
-    },
-    {
       "id": "perea_mhd_flex",
       "status": "source_tree_prepared",
       "version": "1.6.0"
@@ -326,12 +321,6 @@
       "source": "https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee",
       "license": "MIT",
       "version": "1.0.0"
-    },
-    {
-      "id": "suhailpatel_tyrewatch",
-      "source": "https://github.com/suhailpatel/id7-apps/tree/5f844a553e4bf789c42215bf036d17538e208b98",
-      "license": "MIT",
-      "version": "0.1.5"
     },
     {
       "id": "perea_mhd_flex",

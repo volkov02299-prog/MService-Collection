@@ -407,39 +407,6 @@
       "icon": "icon.png"
     },
     {
-      "id": "suhailpatel_tyrewatch",
-      "kind": "app",
-      "path": "upstream/suhailpatel--id7-apps-5f844a553e4b/store/apps/suhailpatel_tyrewatch",
-      "manifest": "app.json",
-      "title": "TyreWatch",
-      "build": {
-        "python": "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/build_store.py",
-        "args": [
-          "--component",
-          "{dir}",
-          "--id",
-          "{id}"
-        ],
-        "output": "upstream/suhailpatel--id7-apps-5f844a553e4b/dist/store/{id}@{version}.tgz",
-        "network": [],
-        "shared": [
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/runtime",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/platform",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/build.py",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/pack_data.py",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/localize.py",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/kit/tools/locale-revisions.json",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/LICENSE",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/NOTICE.zh-CN.md",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/docs/PROVENANCE.md",
-          "upstream/suhailpatel--id7-apps-5f844a553e4b/apps/tyrewatch"
-        ]
-      },
-      "requires": {},
-      "uninstallable": true,
-      "icon": "icon.png"
-    },
-    {
       "id": "perea_mhd_flex",
       "kind": "app",
       "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/perea/apps/perea_mhd_flex",
