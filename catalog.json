@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "components": [
     {
       "id": "apm_airplay",
@@ -813,6 +813,50 @@
       ],
       "optional": true,
       "uninstallable": true
+    },
+    {
+      "id": "localsend",
+      "kind": "app",
+      "version": "0.3.1",
+      "title": "LocalSend — передача файлов",
+      "description": "Двусторонняя передача файлов между телефоном, компьютером и BMW по Wi-Fi. Интерфейс приложения английский. Приём запускается вручную; подтверждайте только известные устройства.",
+      "author": "chyiz",
+      "artifact": {
+        "name": "localsend@0.3.1.tgz",
+        "size": 61350,
+        "sha256": "5790e52b23880fd29bdc2cde0504decb10625a7820c3280818f72d16cd959644",
+        "url": "https://github.com/chyiz/mgu-apps/releases/download/localsend%400.3.1/localsend%400.3.1.tgz"
+      },
+      "requires": {
+        "mgu-localsend": "0.3.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "mgu-localsend",
+      "kind": "tool",
+      "version": "0.3.1",
+      "title": "Служба LocalSend",
+      "description": "Служба обмена файлами по протоколу LocalSend; запускается по запросу. MIT License.",
+      "author": "chyiz",
+      "artifact": {
+        "name": "mgu-localsend@0.3.1.tgz",
+        "size": 4605604,
+        "sha256": "7b656f02e06417042f8d2bbeba86b1636106b855c5ca622697f3982c4e7d6116",
+        "url": "https://github.com/chyiz/mgu-apps/releases/download/mgu-localsend%400.3.1/mgu-localsend%400.3.1.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.6.9"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "mguProvides": "localsend"
     }
   ],
   "offers": [
@@ -1319,16 +1363,6 @@
       "title": "App Manager",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "localsend",
-      "kind": "app",
-      "title": "LocalSend",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
       "mguHmi": [
         "ID7"
       ]

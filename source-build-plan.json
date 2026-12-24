@@ -1850,40 +1850,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "localsend",
-      "selectionId": "localsend",
-      "version": "0.3.1",
-      "title": "LocalSend",
-      "source": "chyiz/mgu-localsend",
-      "ref": "07e985e0f7ba7717abb7ad8001f599b857287dbf",
-      "license": "MIT",
-      "path": "apps/localsend",
-      "manifest": "app.json",
-      "build": {
-        "python": "scripts/build_app.py",
-        "args": [
-          "--omit-sdk",
-          "{id}"
-        ],
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "vendor/mgu-kit",
-          "LICENSE"
-        ]
-      },
-      "requires": {
-        "mgu-localsend": "0.3.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": [
-        "mgu-localsend"
-      ]
-    },
-    {
       "id": "m_copilot",
       "selectionId": "m_copilot",
       "version": "2.0.0",
@@ -2063,5 +2029,5 @@
       ]
     }
   ],
-  "revision": 2
+  "revision": 3
 }

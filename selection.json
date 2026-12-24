@@ -1514,12 +1514,19 @@
       "requires": {
         "mgu-localsend": "0.3.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_manifest_and_author_release",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_build_plan_ready"
+      "artifact": {
+        "name": "localsend@0.3.1.tgz",
+        "size": 61350,
+        "sha256": "5790e52b23880fd29bdc2cde0504decb10625a7820c3280818f72d16cd959644",
+        "url": "https://github.com/chyiz/mgu-apps/releases/download/localsend%400.3.1/localsend%400.3.1.tgz"
+      },
+      "status": "catalog_reference_ready",
+      "releaseSource": "chyiz/mgu-apps",
+      "vehicleTested": false
     },
     {
       "number": 96,

@@ -461,7 +461,7 @@
       "requiredBy": [
         "localsend"
       ],
-      "status": "review_required",
+      "status": "catalog_reference_ready",
       "sourceComponent": {
         "source": "chyiz/mgu-localsend",
         "path": "daemon/component.json",
@@ -469,7 +469,14 @@
         "requires": {
           "mgu-deploy": "0.6.9"
         }
-      }
+      },
+      "artifact": {
+        "name": "mgu-localsend@0.3.1.tgz",
+        "size": 4605604,
+        "sha256": "7b656f02e06417042f8d2bbeba86b1636106b855c5ca622697f3982c4e7d6116",
+        "url": "https://github.com/chyiz/mgu-apps/releases/download/mgu-localsend%400.3.1/mgu-localsend%400.3.1.tgz"
+      },
+      "releaseSource": "chyiz/mgu-apps"
     },
     "mgu-game-net": {
       "minimumVersion": "0.1.0",
