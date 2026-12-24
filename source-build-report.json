@@ -96,16 +96,6 @@
       "version": "1.6.0"
     },
     {
-      "id": "remote_start_diagnostics",
-      "status": "source_tree_prepared",
-      "version": "0.2.2"
-    },
-    {
-      "id": "adam_carlogs",
-      "status": "source_tree_prepared",
-      "version": "0.2.0"
-    },
-    {
       "id": "live_adjustments",
       "status": "source_tree_prepared",
       "version": "0.9.27"
@@ -211,18 +201,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "1.6.0"
-    },
-    {
-      "id": "remote_start_diagnostics",
-      "source": "https://github.com/NamelsMissing/mgu-apps-beta/tree/0dbb08ec9c1df5b52deed5ae59921526c2b694f5",
-      "license": "GPL-3.0",
-      "version": "0.2.2"
-    },
-    {
-      "id": "adam_carlogs",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.2.0"
     },
     {
       "id": "live_adjustments",

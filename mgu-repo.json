@@ -217,64 +217,6 @@
       "icon": "icon.png"
     },
     {
-      "id": "remote_start_diagnostics",
-      "kind": "app",
-      "path": "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/apps/remote_start_diagnostics",
-      "manifest": "app.json",
-      "title": "Remote Start Diagnostics",
-      "build": {
-        "python": "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/tools/build_store_app.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/oap-sdk",
-        "output": "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/kit",
-          "upstream/NamelsMissing--mgu-apps-beta-0dbb08ec9c1d/tools/build_wheelheat_autostart.py"
-        ]
-      },
-      "requires": {},
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "adam_carlogs",
-      "kind": "app",
-      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/pingu/apps/adam_carlogs",
-      "manifest": "app.json",
-      "title": "Журналы автомобиля",
-      "build": {
-        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
-        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/pingu/kit",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/utility/pingu/LICENSE"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0",
-        "adam-carlogs-d": "0.2.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png"
-    },
-    {
       "id": "live_adjustments",
       "kind": "app",
       "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/apps/live_adjustments",
