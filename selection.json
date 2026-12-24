@@ -884,7 +884,7 @@
       "packageId": "offline_profile_manager",
       "currentVersion": "0.1.17",
       "requires": {},
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_manifest_no_declared_dependencies_and_author_release",
       "mguHmi": [
         "ID7"
       ],
@@ -894,7 +894,10 @@
         "sha256": "875e6e6dfd3e8d79b0ce3799fed4f50189e313f7ff6ac153b49330506898f135",
         "url": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/offline_profile_manager%400.1.17/offline_profile_manager%400.1.17.tgz"
       },
-      "status": "dependency_review"
+      "status": "catalog_reference_ready",
+      "vehicleTested": false,
+      "authorTestConfig": "2022 BMW X5 G05 / L18_22w18.3-1-6 / mgu-high (diagnostic read)",
+      "installationNote": "Separate owner confirmation and vehicle compatibility check; physical key required; may affect BMW ID/Digital Key."
     },
     {
       "number": 52,

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "components": [
     {
       "id": "apm_airplay",
@@ -857,6 +857,25 @@
       ],
       "optional": true,
       "mguProvides": "localsend"
+    },
+    {
+      "id": "offline_profile_manager",
+      "kind": "app",
+      "version": "0.1.17",
+      "title": "Offline Profile Manager — локальные профили",
+      "description": "Управление локальными профилями водителя ID7. Автор проверял диагностику на X5 G05, L18_22w18.3-1-6, mgu-high. Создание профиля может затронуть BMW ID и Digital Key; только на стоянке, с физическим ключом, после проверки совместимости и отдельного подтверждения. Не считать проверенным на других автомобилях.",
+      "author": "ShoddySignal",
+      "artifact": {
+        "name": "offline_profile_manager@0.1.17.tgz",
+        "size": 439107,
+        "sha256": "875e6e6dfd3e8d79b0ce3799fed4f50189e313f7ff6ac153b49330506898f135",
+        "url": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/offline_profile_manager%400.1.17/offline_profile_manager%400.1.17.tgz"
+      },
+      "requires": {},
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
     }
   ],
   "offers": [
@@ -1205,16 +1224,6 @@
       "id": "aref_startclimate",
       "kind": "app",
       "title": "Start Climate",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "offline_profile_manager",
-      "kind": "app",
-      "title": "Offline Profile Manager",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей.",
       "mguHmi": [
