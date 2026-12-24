@@ -1,0 +1,1668 @@
+{
+  "schema": 1,
+  "project": "MService-Collection",
+  "selection": [
+    {
+      "number": 1,
+      "id": "dtc_scanner",
+      "title": "Диагностика ошибок",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.15.10",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/dtc_scanner/app.json",
+      "packageId": "dtc_scanner",
+      "currentVersion": "2.15.10",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0",
+        "mgu-updater": "0.8.40"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 2,
+      "id": "car_vitals",
+      "title": "M Vitals",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.28.16",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/car_vitals/app.json",
+      "packageId": "car_vitals",
+      "currentVersion": "2.28.16",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 3,
+      "id": "live_data",
+      "title": "Живые данные",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.2.20",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/live_data/app.json",
+      "packageId": "live_data",
+      "currentVersion": "1.2.20",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 4,
+      "id": "service",
+      "title": "Обслуживание BMW",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.7.11",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/service/app.json",
+      "packageId": "service",
+      "currentVersion": "1.7.11",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 5,
+      "id": "aref_carcare",
+      "title": "Журнал обслуживания",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.2.10",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/aref/apps/aref_carcare/app.json",
+      "packageId": "aref_carcare",
+      "currentVersion": "0.2.10",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 6,
+      "id": "aref_carwatch",
+      "title": "Контроль автомобиля",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.1.10",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/aref/apps/aref_carwatch/app.json",
+      "packageId": "aref_carwatch",
+      "currentVersion": "0.1.10",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 7,
+      "id": "dpf_monitor",
+      "title": "Монитор DPF",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.2.8",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/namelsmissing/apps/dpf_monitor/app.json",
+      "packageId": "dpf_monitor",
+      "currentVersion": "0.2.8",
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 9,
+      "id": "zf8hp",
+      "title": "ZF 8HP",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.5.21",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/zf8hp/app.json",
+      "packageId": "zf8hp",
+      "currentVersion": "1.5.21",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 10,
+      "id": "edrive",
+      "title": "eDrive",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.11.24",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/edrive/app.json",
+      "packageId": "edrive",
+      "currentVersion": "2.11.24",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 11,
+      "id": "dimon_battery",
+      "title": "Battery & Electrical",
+      "repo": "DimonPrograms/dimonprograms-apps",
+      "upstream": null,
+      "version": "1.0.0",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "sourceCommit": "5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "manifestPath": "apps/dimon_battery/app.json",
+      "packageId": "dimon_battery",
+      "currentVersion": "1.0.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 12,
+      "id": "tyrewatch",
+      "title": "TyreWatch",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "suhailpatel/id7-apps",
+      "version": "0.1.5",
+      "source": "suhailpatel/id7-apps",
+      "sourceCommit": "5f844a553e4bf789c42215bf036d17538e208b98",
+      "manifestPath": "apps/tyrewatch/app.json",
+      "packageId": "suhailpatel_tyrewatch",
+      "currentVersion": "0.1.5",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 13,
+      "id": "perea_mhd_flex",
+      "title": "Состав топлива",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.6.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/perea/apps/perea_mhd_flex/app.json",
+      "packageId": "perea_mhd_flex",
+      "currentVersion": "1.6.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 15,
+      "id": "adas_feature_probe",
+      "title": "ADAS Feature Probe",
+      "repo": "alexp50/bmw-apps",
+      "upstream": null,
+      "version": "0.1.0",
+      "source": "alexp50/bmw-apps",
+      "sourceCommit": "fa86a68652bbb6460ecd0482e66a8d9a4759ca5b",
+      "manifestPath": "apps/adas_feature_probe/app.json",
+      "packageId": "adas_feature_probe",
+      "currentVersion": "0.1.0",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 17,
+      "id": "remote_start_diagnostics",
+      "title": "Remote Start Diagnostics",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "NamelsMissing/mgu-apps-beta",
+      "version": "0.2.2",
+      "source": "NamelsMissing/mgu-apps-beta",
+      "sourceCommit": "0dbb08ec9c1df5b52deed5ae59921526c2b694f5",
+      "manifestPath": "apps/remote_start_diagnostics/app.json",
+      "packageId": "remote_start_diagnostics",
+      "currentVersion": "0.2.2",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 21,
+      "id": "adam_carlogs",
+      "title": "Журналы автомобиля",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.2.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/pingu/apps/adam_carlogs/app.json",
+      "packageId": "adam_carlogs",
+      "currentVersion": "0.2.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "adam-carlogs-d": "0.2.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 23,
+      "id": "live_adjustments",
+      "title": "Настройки двигателя",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.9.27",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/live_adjustments/app.json",
+      "packageId": "live_adjustments",
+      "currentVersion": "0.9.27",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 24,
+      "id": "draggy",
+      "title": "Разгон",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.7.15",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/draggy/app.json",
+      "packageId": "draggy",
+      "currentVersion": "2.7.15",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 25,
+      "id": "brake_test",
+      "title": "Тест тормозов",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.5.34",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/brake_test/app.json",
+      "packageId": "brake_test",
+      "currentVersion": "1.5.34",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 26,
+      "id": "dyno",
+      "title": "Виртуальный стенд",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.7.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/dyno/app.json",
+      "packageId": "dyno",
+      "currentVersion": "1.7.0",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 27,
+      "id": "gforce",
+      "title": "Перегрузка",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.7.8",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/gforce/app.json",
+      "packageId": "gforce",
+      "currentVersion": "1.7.8",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 28,
+      "id": "warmup",
+      "title": "Прогрев",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.12.13",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/warmup/app.json",
+      "packageId": "warmup",
+      "currentVersion": "1.12.13",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 29,
+      "id": "redline",
+      "title": "Redline",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.1.35",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/redline/app.json",
+      "packageId": "redline",
+      "currentVersion": "2.1.35",
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 30,
+      "id": "dimon_track_mode",
+      "title": "Track Mode",
+      "repo": "DimonPrograms/dimonprograms-apps",
+      "upstream": null,
+      "version": "1.0.0",
+      "source": "DimonPrograms/dimonprograms-apps",
+      "sourceCommit": "5031c0287c4e90e7c8bdff076b594bbfd3897dee",
+      "manifestPath": "apps/dimon_track_mode/app.json",
+      "packageId": "dimon_track_mode",
+      "currentVersion": "1.0.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 31,
+      "id": "pps_drift",
+      "title": "Proven Drift",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "Provenperformancesolutions/proven-apps",
+      "version": "1.0.1",
+      "source": "Provenperformancesolutions/proven-apps",
+      "sourceCommit": "0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12",
+      "manifestPath": "apps/pps_drift/app.json",
+      "packageId": "pps_drift",
+      "currentVersion": "1.0.1",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 33,
+      "id": "xdrive_offroad_pro",
+      "title": "Terrain Monitor",
+      "repo": "usbkrapal/xdrive-offroad-pro",
+      "upstream": null,
+      "version": "0.2.1",
+      "source": "usbkrapal/xdrive-offroad-pro",
+      "sourceCommit": "8984e0c10161d3965723a09c0daa42ce56d32dea",
+      "manifestPath": null,
+      "packageId": "xdrive_offroad_pro",
+      "currentVersion": null,
+      "requires": {},
+      "dependencyEvidence": "not_yet_confirmed",
+      "mguHmi": null,
+      "artifact": {
+        "name": "xdrive_offroad_pro@0.2.1.tgz",
+        "size": 3747567,
+        "sha256": "ec4f36457204dc9de10ba7af49c44679bc0b9419e41f2c5d86289b2a8cb31fae",
+        "url": "https://github.com/usbkrapal/xdrive-offroad-pro/releases/download/v0.2.1/xdrive_offroad_pro%400.2.1.tgz"
+      },
+      "status": "dependency_review",
+      "documentedCompanions": {
+        "xop-camera-bridge": "0.1.6",
+        "xop-camrx": "0.1.6"
+      }
+    },
+    {
+      "number": 35,
+      "id": "cluster_centre",
+      "title": "Центр приборной панели",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.12.2",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/eroobeeroo-cluster/apps/cluster_centre/app.json",
+      "packageId": "cluster_centre",
+      "currentVersion": "0.12.2",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 36,
+      "id": "cluster_themes",
+      "title": "Темы приборной панели",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.19.11",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/bimmer-lab/apps/cluster_themes/app.json",
+      "packageId": "cluster_themes",
+      "currentVersion": "0.19.11",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 37,
+      "id": "idrive_hud_widgets",
+      "title": "Виджеты HUD",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.15.10",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/bimmer-lab/apps/idrive_hud_widgets/app.json",
+      "packageId": "idrive_hud_widgets",
+      "currentVersion": "0.15.10",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 38,
+      "id": "cluster_metrics",
+      "title": "Cluster+",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.9.22",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/cluster-plus/apps/cluster_metrics/app.json",
+      "packageId": "cluster_metrics",
+      "currentVersion": "0.9.22",
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-updater": "0.8.40"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 39,
+      "id": "owner_cluster_control",
+      "title": "Редактор приборной панели",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "efzer1337-VP/idrive7-cluster",
+      "version": "0.4.1",
+      "source": "efzer1337-VP/idrive7-cluster",
+      "sourceCommit": "c6c7de282f29b3ee9bcca69e868f4440503e4c07",
+      "manifestPath": "apps/owner_cluster_control/app.json",
+      "packageId": "owner_cluster_control",
+      "currentVersion": "0.4.1",
+      "requires": {
+        "mgu-render": "0.6.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 40,
+      "id": "id7_cockpit_plus",
+      "title": "Cockpit+",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "Hyperionism/idrive7-cockpit-plus",
+      "version": "0.9.29",
+      "source": "Hyperionism/idrive7-cockpit-plus",
+      "sourceCommit": "9d4670ec7f360cd6225aeaa3619efda731510522",
+      "manifestPath": "apps/id7_cockpit_plus/app.json",
+      "packageId": "id7_cockpit_plus",
+      "currentVersion": "0.9.29",
+      "requires": {
+        "cluster-render": "2.9.11",
+        "waze-on-cluster": "2.9.8",
+        "cockpit-fullview": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "id7_cockpit_plus@0.9.29.tgz",
+        "size": 5108021,
+        "sha256": "a9eab7171a855df5dd9e378f4e8714fd8e27015bf5941cbec57ad8158f0a90d4",
+        "url": "https://github.com/Hyperionism/idrive7-cockpit-plus/releases/download/v0.9.29/id7_cockpit_plus%400.9.29.tgz"
+      },
+      "status": "separate_profile_required"
+    },
+    {
+      "number": 41,
+      "id": "marku_daily_hud",
+      "title": "Только важное",
+      "repo": "istt1899/x3",
+      "upstream": null,
+      "version": "0.2.0",
+      "source": "istt1899/x3",
+      "sourceCommit": "993184cfdf3ab2811b1078ec56b9510a8375b4d2",
+      "manifestPath": "mgu-apps/apps/marku_daily_hud/app.json",
+      "packageId": "marku_daily_hud",
+      "currentVersion": "0.2.0",
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_daily_hud@0.2.0.tgz",
+        "size": 1278328,
+        "sha256": "590535861a44c8ecba5709ec0afe3e8aeae9ebbe0a5689012434d9640bcac577",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_daily_hud@0.2.0/marku_daily_hud@0.2.0.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 44,
+      "id": "ambient_config",
+      "title": "Настройка подсветки",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.8.24",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/ambient_config/app.json",
+      "packageId": "ambient_config",
+      "currentVersion": "2.8.24",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 45,
+      "id": "vr_hud_turn",
+      "title": "Поворотники на HUD",
+      "repo": "asloocod/bmw-mgu-apps-public",
+      "upstream": null,
+      "version": "0.1.2",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "sourceCommit": "5da56cc22151974efaea9940f20b6b76c17e9c11",
+      "manifestPath": "apps/vr_hud_turn/app.json",
+      "packageId": "vr_hud_turn",
+      "currentVersion": "0.1.2",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 47,
+      "id": "iteriodev_seats",
+      "title": "Управление передними сиденьями",
+      "repo": "IterioDev/car-apps",
+      "upstream": null,
+      "version": "1.6.7",
+      "source": "IterioDev/car-apps",
+      "sourceCommit": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "manifestPath": "apps/iteriodev_seats/app.json",
+      "packageId": "iteriodev_seats",
+      "currentVersion": "1.6.7",
+      "requires": {
+        "iteriodev-comfort": "0.6.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 50,
+      "id": "aref_startclimate",
+      "title": "Start Climate",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "arefahmad/idrive7-apps",
+      "version": "0.6.4",
+      "source": "arefahmad/idrive7-apps",
+      "sourceCommit": "da911b2c12e21877843222da127636e5732db484",
+      "manifestPath": "apps/aref_startclimate/app.json",
+      "packageId": "aref_startclimate",
+      "currentVersion": "0.7.0",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "version_changed_review"
+    },
+    {
+      "number": 51,
+      "id": "offline_profile_manager",
+      "title": "Offline Profile Manager",
+      "repo": "ShoddySignal/bmw-mgu-apps",
+      "upstream": null,
+      "version": "0.1.17",
+      "source": "ShoddySignal/bmw-mgu-apps",
+      "sourceCommit": "7fd23a2e15e72bb595eda5839d850ef081041f78",
+      "manifestPath": "apps/offline_profile_manager/app.json",
+      "packageId": "offline_profile_manager",
+      "currentVersion": "0.1.17",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "offline_profile_manager@0.1.17.tgz",
+        "size": 439107,
+        "sha256": "875e6e6dfd3e8d79b0ce3799fed4f50189e313f7ff6ac153b49330506898f135",
+        "url": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/offline_profile_manager%400.1.17/offline_profile_manager%400.1.17.tgz"
+      },
+      "status": "dependency_review"
+    },
+    {
+      "number": 52,
+      "id": "gif_home",
+      "title": "GIF на главном экране",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.4.1",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/namelsmissing/apps/gif_home/app.json",
+      "packageId": "gif_home",
+      "currentVersion": "0.4.1",
+      "requires": {
+        "mgu-gif-net": "0.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 54,
+      "id": "active_sound_drive",
+      "title": "Active Sound Drive",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "yarfer2021-prog/mgu-apps",
+      "version": "0.6.10",
+      "source": "yarfer2021-prog/mgu-apps",
+      "sourceCommit": "fc4a95672deabcf47a7dc2224e17d7ad5de0baa7",
+      "manifestPath": "apps/active_sound_drive/app.json",
+      "packageId": "active_sound_drive",
+      "currentVersion": "0.6.10",
+      "requires": {
+        "mgu-sound-net": "0.1.0",
+        "mgu-sound-pcm": "0.1.0",
+        "mgu-sound-mix": "0.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 56,
+      "id": "exhaust_flap",
+      "title": "Выхлоп и Старт/Стоп",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.4.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/evangoyuk-exhaust/app.json",
+      "packageId": "exhaust_flap",
+      "currentVersion": "1.4.0",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 58,
+      "id": "vr_strobe",
+      "title": "Строб",
+      "repo": "asloocod/bmw-mgu-apps-public",
+      "upstream": null,
+      "version": "0.3.1",
+      "source": "asloocod/bmw-mgu-apps-public",
+      "sourceCommit": "5da56cc22151974efaea9940f20b6b76c17e9c11",
+      "manifestPath": "apps/vr_strobe/app.json",
+      "packageId": "vr_strobe",
+      "currentVersion": "0.3.1",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 59,
+      "id": "maga_vkvideo",
+      "title": "VDrive — VK Видео",
+      "repo": "Bali-lang/VDrive",
+      "upstream": null,
+      "version": "1.2.0",
+      "source": "Bali-lang/VDrive",
+      "sourceCommit": "9f377664ef887165e80414a0ab3f0142d33162b9",
+      "manifestPath": "source/apps/maga_vkvideo/app.json",
+      "packageId": "maga_vkvideo",
+      "currentVersion": "1.2.0",
+      "requires": {
+        "maga-vkvideo-d": "1.2.0",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "maga_vkvideo@1.2.0.tgz",
+        "size": 2326033,
+        "sha256": "875a71e6e3df0348241275a2b58afcfc299d1ef5db8a55cca15626a4e6610313",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/v1.2.0/maga_vkvideo%401.2.0.tgz"
+      },
+      "status": "dependency_review"
+    },
+    {
+      "number": 60,
+      "id": "maga_yamusic",
+      "title": "ЯDrive — Яндекс Музыка",
+      "repo": "Bali-lang/VDrive",
+      "upstream": null,
+      "version": "1.0.2",
+      "source": "Bali-lang/VDrive",
+      "sourceCommit": "9f377664ef887165e80414a0ab3f0142d33162b9",
+      "manifestPath": "development/yamusic/source/apps/maga_yamusic/app.json",
+      "packageId": "maga_yamusic",
+      "currentVersion": "1.0.2",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": {
+        "name": "maga_yamusic@1.0.2.tgz",
+        "size": 2599148,
+        "sha256": "3cc6df4ec7ff7be083e2dd9cc23772b40c127eee6a3e32abfc428f0b964bda93",
+        "url": "https://github.com/Bali-lang/VDrive/releases/download/yamusic-v1.0.2/maga_yamusic%401.0.2.tgz"
+      },
+      "status": "dependency_review",
+      "documentedCompanions": {
+        "maga-yamusic-d": "1.0.2"
+      }
+    },
+    {
+      "number": 61,
+      "id": "jap_ridetube",
+      "title": "RideTube — YouTube",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.4.1",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "jap_ridetube",
+      "currentVersion": "0.4.1",
+      "requires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "jap_ridetube@0.4.1.tgz",
+        "size": 3255874,
+        "sha256": "93b2137c27a1267f4bc7e6f1bef235ecac7123dc383f4dd0420f94c5be17c1d0",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/jap_ridetube@0.4.1.tgz"
+      },
+      "status": "dependency_review"
+    },
+    {
+      "number": 62,
+      "id": "marku_rutube",
+      "title": "RUTUBE",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.1.8",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "marku_rutube",
+      "currentVersion": "0.1.8",
+      "requires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-deploy": "0.7.11",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_rutube@0.1.8.tgz",
+        "size": 1155301,
+        "sha256": "d7a74824327369597b12da4695e1f65e359f4890b1cd5f44631045a6a101de01",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/marku_rutube@0.1.8.tgz"
+      },
+      "status": "dependency_review"
+    },
+    {
+      "number": 64,
+      "id": "spotify",
+      "title": "Spotify Connect",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.0.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/hexlay-custom/apps/spotify/app.json",
+      "packageId": "spotify",
+      "currentVersion": "2.0.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 65,
+      "id": "aref_carlyrics",
+      "title": "Тексты песен",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.25.28",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/aref/apps/aref_carlyrics/app.json",
+      "packageId": "aref_carlyrics",
+      "currentVersion": "0.25.28",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 67,
+      "id": "mgu_browser",
+      "title": "Браузер MGU",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.16.1",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "mgu_browser",
+      "currentVersion": "0.16.1",
+      "requires": {
+        "mgu-browser": "0.16.1",
+        "mgu-browser-engine": "0.1.0",
+        "mgu-uplink": "0.7.3",
+        "mgu-render": "0.6.11",
+        "mgu-deploy": "0.7.17"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mgu_browser@0.16.1.tgz",
+        "size": 1183533,
+        "sha256": "d9b8fe9d79b828ab568482ddbf2b4cb8d2c5eb69b78fd1b486ff77806799af0e",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/mgu_browser@0.16.1.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 68,
+      "id": "apm_airplay",
+      "title": "AirPlay — экран iPhone",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.0.6",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "apm_airplay",
+      "currentVersion": "1.0.6",
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "airplay-rx": "1.0.0",
+        "mgu-render": "0.6.11"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "apm_airplay@1.0.6.tgz",
+        "size": 937776,
+        "sha256": "cdd17ea8795b1273c7200432639018f5e82ea2e756162420b2ea6a905064c4b0",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/apm_airplay@1.0.6.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 75,
+      "id": "marku_x3_home",
+      "title": "X3 ↔ Дом",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "0.2.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "marku_x3_home",
+      "currentVersion": "0.2.0",
+      "requires": {
+        "marku-home-bridge": "0.1.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_home@0.2.0.tgz",
+        "size": 1124664,
+        "sha256": "d1eb12bd531a216ed984764be930521c9728907a4e6182da53836f82588c970b",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/marku_x3_home@0.2.0.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 76,
+      "id": "aurelm_speed_camera_warning",
+      "title": "SpeedCAM",
+      "repo": "skalitov-bit/bmwcaminfo",
+      "upstream": null,
+      "version": "0.9.145",
+      "source": "skalitov-bit/bmwcaminfo",
+      "sourceCommit": "ba8fb0ac4326057b4a46037ce561ae7db30e1586",
+      "manifestPath": "bmw-speed-camera-warning/apps/aurelm_speed_camera_warning/app.json",
+      "packageId": "aurelm_speed_camera_warning",
+      "currentVersion": "0.9.145",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": {
+        "name": "aurelm_speed_camera_warning@0.9.145.tgz",
+        "size": 15535007,
+        "sha256": "9a6666cdc545f1b9cfcebde1b4af961899b1a6ea555fed7f37aaa14647d6fd41",
+        "url": "https://github.com/skalitov-bit/bmwcaminfo/releases/download/aurelm_speed_camera_warning%400.9.145/aurelm_speed_camera_warning%400.9.145.tgz"
+      },
+      "status": "dependency_review",
+      "preliminaryCompanions": {
+        "bmwcaminfo-voice": "0.1.64",
+        "speedcam-cluster": "0.1.1"
+      }
+    },
+    {
+      "number": 77,
+      "id": "jap_waze_cluster",
+      "title": "Waze HUD и карта на приборах",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.0.2",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "jap_waze_cluster",
+      "currentVersion": "1.0.2",
+      "requires": {
+        "jap-waze-on-cluster": "1.1.1"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "jap_waze_cluster@1.0.2.tgz",
+        "size": 60725,
+        "sha256": "c6b323797620d0c31fbc53dab0649dc6e31bb6c977943387960b1c4e10f283c7",
+        "url": "https://raw.githubusercontent.com/DarkMuse1/idrive7-apps-ru/v1.10.0/third_party/community/media/packages/jap_waze_cluster@1.0.2.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 78,
+      "id": "iteriodev_turnview",
+      "title": "Turn View",
+      "repo": "IterioDev/car-apps",
+      "upstream": null,
+      "version": "1.7.4",
+      "source": "IterioDev/car-apps",
+      "sourceCommit": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "manifestPath": "apps/iteriodev_turnview/app.json",
+      "packageId": "iteriodev_turnview",
+      "currentVersion": "1.7.4",
+      "requires": {
+        "iteriodev-turnview": "0.11.1",
+        "mgu-deploy": "0.7.5"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 79,
+      "id": "amn_sideview",
+      "title": "Side View",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "M850i-amn/idrive7-apps",
+      "version": "0.5.4",
+      "source": "M850i-amn/idrive7-apps",
+      "sourceCommit": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "manifestPath": "apps/amn_sideview/app.json",
+      "packageId": "amn_sideview",
+      "currentVersion": "0.5.4",
+      "requires": {
+        "amn-sideview-cam": "0.2.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 80,
+      "id": "aref_eta",
+      "title": "Время прибытия",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.39.35",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/utility/aref/apps/aref_eta/app.json",
+      "packageId": "aref_eta",
+      "currentVersion": "1.39.35",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 81,
+      "id": "cluster_nav_card",
+      "title": "TJM Nav Card",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "tjmodsss/tjm-apps",
+      "version": "0.9.2",
+      "source": "tjmodsss/tjm-apps",
+      "sourceCommit": "c32e31765b8894959179f8067f34ecff729d7bf2",
+      "manifestPath": "apps/cluster_nav_card/app.json",
+      "packageId": "cluster_nav_card",
+      "currentVersion": "0.9.2",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 82,
+      "id": "oap-driverecorder-next",
+      "title": "Drive Recorder",
+      "repo": "IterioDev/car-apps",
+      "upstream": null,
+      "version": "2.5.5",
+      "source": "IterioDev/car-apps",
+      "sourceCommit": "7a460bda7968c686611cdcaaaa0db287e31d888d",
+      "manifestPath": "apps/oap-driverecorder-next/app.json",
+      "packageId": "oap-driverecorder-next",
+      "currentVersion": "2.5.5",
+      "requires": {
+        "mgu-deploy": "0.7.5",
+        "iteriodev-drplay": "1.2.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 84,
+      "id": "fa_weather",
+      "title": "Погода",
+      "repo": "profrank0/idrive7-toolbox",
+      "upstream": null,
+      "version": "1.2.0",
+      "source": "profrank0/idrive7-toolbox",
+      "sourceCommit": "a1231568c286b7563da1a58d4c621e46b573abbf",
+      "manifestPath": "apps/fa_weather/app.json",
+      "packageId": "fa_weather",
+      "currentVersion": "1.2.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 85,
+      "id": "green_light_alert",
+      "title": "Green Light Alert",
+      "repo": "alexp50/bmw-apps",
+      "upstream": null,
+      "version": "0.2.5",
+      "source": "alexp50/bmw-apps",
+      "sourceCommit": "fa86a68652bbb6460ecd0482e66a8d9a4759ca5b",
+      "manifestPath": "apps/green_light_alert/app.json",
+      "packageId": "green_light_alert",
+      "currentVersion": "0.2.5",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": null,
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 87,
+      "id": "sys_monitor",
+      "title": "Монитор системы",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.0.9",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/hexlay-monitor/apps/sys_monitor/app.json",
+      "packageId": "sys_monitor",
+      "currentVersion": "1.0.9",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 89,
+      "id": "aref_apps",
+      "title": "App Manager",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "arefahmad/idrive7-apps",
+      "version": "0.1.8",
+      "source": "arefahmad/idrive7-apps",
+      "sourceCommit": "da911b2c12e21877843222da127636e5732db484",
+      "manifestPath": "apps/aref_apps/app.json",
+      "packageId": "aref_apps",
+      "currentVersion": "0.1.8",
+      "requires": {},
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 91,
+      "id": "localsend",
+      "title": "LocalSend",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "chyiz/mgu-localsend",
+      "version": "0.2.6",
+      "source": "chyiz/mgu-localsend",
+      "sourceCommit": "07e985e0f7ba7717abb7ad8001f599b857287dbf",
+      "manifestPath": "apps/localsend/app.json",
+      "packageId": "localsend",
+      "currentVersion": "0.3.1",
+      "requires": {
+        "mgu-localsend": "0.3.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "version_changed_review"
+    },
+    {
+      "number": 96,
+      "id": "m_copilot",
+      "title": "M-Copilot",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "2.0.0",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "third_party/community/core/hexlay-custom/apps/m_copilot/app.json",
+      "packageId": "m_copilot",
+      "currentVersion": "2.0.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "mgu-updater": "0.8.40"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 100,
+      "id": "marku_x3_trips",
+      "title": "Поездки и расходы",
+      "repo": "istt1899/x3",
+      "upstream": null,
+      "version": "0.2.0",
+      "source": "istt1899/x3",
+      "sourceCommit": "993184cfdf3ab2811b1078ec56b9510a8375b4d2",
+      "manifestPath": "mgu-apps/apps/marku_x3_trips/app.json",
+      "packageId": "marku_x3_trips",
+      "currentVersion": "0.2.0",
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "dependencyEvidence": "published_catalog",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_trips@0.2.0.tgz",
+        "size": 1275932,
+        "sha256": "07308f173d1a26fb6bed6597f244635c3de01eabca9d14fef57874ed352570d2",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_trips@0.2.0/marku_x3_trips@0.2.0.tgz"
+      },
+      "status": "catalog_reference_ready"
+    },
+    {
+      "number": 103,
+      "id": "over9_scenes",
+      "title": "OVER 9 Relax",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "ytx9i/over9-sport",
+      "version": "1.3.0",
+      "source": "ytx9i/over9-sport",
+      "sourceCommit": "03a92b69292b50921f568156a4b4e67b02bbb958",
+      "manifestPath": "apps/over9_scenes/app.json",
+      "packageId": "over9_scenes",
+      "currentVersion": "1.3.0",
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 104,
+      "id": "doom",
+      "title": "Freedoom",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "1.7.33",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": "apps/doom/app.json",
+      "packageId": "doom",
+      "currentVersion": "1.7.33",
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 105,
+      "id": "iabadia_m_arcade",
+      "title": "M Arcade",
+      "repo": "DarkMuse1/idrive7-apps-ru",
+      "upstream": null,
+      "version": "",
+      "source": "DarkMuse1/idrive7-apps-ru",
+      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
+      "manifestPath": null,
+      "packageId": "iabadia_m_arcade",
+      "currentVersion": null,
+      "requires": {
+        "mgu-render": "0.6.9"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "build_or_package_verification_required"
+    },
+    {
+      "number": 106,
+      "id": "mgu_gamestation",
+      "title": "Game Station",
+      "repo": "zhanyce/mgu-apps-zh",
+      "upstream": "NamelsMissing/mgu-apps",
+      "version": "0.17.2",
+      "source": "NamelsMissing/mgu-apps",
+      "sourceCommit": "9cf24b573787190ff31c968237f6b0e0e31368e9",
+      "manifestPath": "apps/mgu_gamestation/app.json",
+      "packageId": "mgu_gamestation",
+      "currentVersion": "0.19.2",
+      "requires": {
+        "mgu-render": "0.6.25",
+        "mgu-inputgate": "1.0.0",
+        "mgu-game-net": "0.1.0",
+        "mgu-gamestation-audio": "0.4.1",
+        "mgu-gamestation-retro": "0.7.1",
+        "mgu-gamestation-storage": "0.1.1"
+      },
+      "dependencyEvidence": "source_manifest_or_repo_config",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": null,
+      "status": "version_changed_review"
+    }
+  ],
+  "preliminaryDependencies": {
+    "idrive7-renderd": "2.1.18",
+    "mgu-deploy": "0.8.49",
+    "mgu-inputgate": "1.1.0",
+    "mgu-updater": "0.8.84",
+    "mgu-python": "1.0.2",
+    "adam-carlogs-d": "0.2.0",
+    "xop-camera-bridge": "0.1.6",
+    "xop-camrx": "0.1.6",
+    "mgu-render": "0.6.25",
+    "cluster-render": "2.9.11",
+    "waze-on-cluster": "2.9.8",
+    "cockpit-fullview": "1.1.0",
+    "vr-hud-turn": "0.2.3",
+    "iteriodev-comfort": "0.6.1",
+    "mgu-gif-net": "0.1.0",
+    "mgu-sound-net": "0.1.0",
+    "mgu-sound-pcm": "0.1.0",
+    "mgu-sound-mix": "0.1.0",
+    "maga-vkvideo-d": "1.2.0",
+    "jap-node22": "22.23.4",
+    "maga-yamusic-d": "1.0.2",
+    "jap-ridetube-d": "0.4.7",
+    "mgu-browser": "0.16.1",
+    "mgu-browser-engine": "0.1.0",
+    "mgu-uplink": "0.7.11",
+    "airplay-rx": "1.0.0",
+    "marku-home-bridge": "0.1.0",
+    "bmwcaminfo-voice": "0.1.64",
+    "speedcam-cluster": "0.1.1",
+    "jap-waze-on-cluster": "1.1.1",
+    "iteriodev-turnview": "0.11.1",
+    "amn-sideview-cam": "0.2.0",
+    "iteriodev-drplay": "1.2.0",
+    "mgu-localsend": "0.2.5",
+    "mgu-game-net": "0.1.0",
+    "mgu-gamestation-audio": "0.4.1",
+    "mgu-gamestation-retro": "0.6.1"
+  },
+  "notes": [
+    "Only owner-selected apps; original upstream preferred over Chinese aggregate. Russian editions retained as selected. Unknown dependency list is not proof of no dependencies.",
+    "Catalog artifacts are upstream references, not mirrored downloads or hardware-tested packages."
+  ]
+}
