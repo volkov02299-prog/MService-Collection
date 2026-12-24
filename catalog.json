@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "components": [
     {
       "id": "apm_airplay",
@@ -988,6 +988,162 @@
         "ID8"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "draggy",
+      "kind": "app",
+      "title": "Разгон — Drag Timer",
+      "description": "Измерение динамики по показаниям автомобиля. Только на закрытой испытательной площадке, не на дорогах общего пользования.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "2.7.15",
+      "artifact": {
+        "name": "draggy@2.7.15.tgz",
+        "size": 2038158,
+        "sha256": "0bf3720ef3adf6bbfd41112a32420821caebbef1e6590d9064b724f3a5f21502",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/draggy%402.7.15.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "dyno",
+      "kind": "app",
+      "title": "Виртуальный диностенд",
+      "description": "Расчётная оценка мощности и момента, не сертифицированное измерение. Только на закрытой испытательной площадке.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "1.7.0",
+      "artifact": {
+        "name": "dyno@1.7.0.tgz",
+        "size": 2023582,
+        "sha256": "0ef64b6b82e75a3d3b050b07a9208b27fb6c0fca33acf88e365fad19163bc76c",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dyno%401.7.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "brake_test",
+      "kind": "app",
+      "title": "Измерение тормозного пути",
+      "description": "Измеряет дистанцию и время по скорости; не управляет тормозами. Испытания только на закрытой площадке.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "1.5.34",
+      "artifact": {
+        "name": "brake_test@1.5.34.tgz",
+        "size": 2014648,
+        "sha256": "fc353cb7480db0e45d6da6d23ed6da15c17c45f94c26bdec839f43abc8d30b3e",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/brake_test%401.5.34.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "sys_monitor",
+      "kind": "app",
+      "title": "Монитор системы",
+      "description": "Загрузка процессора, оперативная память и список процессов головного устройства. Только чтение.",
+      "author": "hexlay / DarkMuse1",
+      "version": "1.0.9",
+      "artifact": {
+        "name": "sys_monitor@1.0.9.tgz",
+        "size": 899015,
+        "sha256": "f10f093c0fc3cb5ff2ed062ba56b16549d454752eefb70741a3cfa5a90668bef",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/sys_monitor%401.0.9.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "aref_carcare",
+      "kind": "app",
+      "title": "Журнал обслуживания",
+      "description": "Собственные интервалы обслуживания и записи пробега, отдельно от штатного BMW CBS. Не сбрасывает CBS.",
+      "author": "Aref / DarkMuse1",
+      "version": "0.2.10",
+      "artifact": {
+        "name": "aref_carcare@0.2.10.tgz",
+        "size": 1415859,
+        "sha256": "9c499f2919cb796a40d5eeb5503eba5312fc7858572aae3d83bd0bccc2285e69",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carcare%400.2.10.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "aref_carwatch",
+      "kind": "app",
+      "title": "Контроль автомобиля",
+      "description": "История поездок, пропусков зажигания и ошибок; только чтение данных автомобиля, история хранится локально.",
+      "author": "Aref / DarkMuse1",
+      "version": "0.1.10",
+      "artifact": {
+        "name": "aref_carwatch@0.1.10.tgz",
+        "size": 1448491,
+        "sha256": "5f99981ebf663fd7b9c7fe13491990b27ca8283c8539224085a0a271f60f15dd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carwatch%400.1.10.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "dpf_monitor",
+      "kind": "app",
+      "title": "Монитор DPF",
+      "description": "Данные сажевого фильтра и история измерений для поддерживаемого DDE D83BX7C0. Только чтение, без принудительной регенерации.",
+      "author": "NamelsMissing / DarkMuse1",
+      "version": "0.2.8",
+      "artifact": {
+        "name": "dpf_monitor@0.2.8.tgz",
+        "size": 619881,
+        "sha256": "3c6b61cb1d23e85f1276ccb85444e8a5efdac0294da7feef9d8874e94eb84672",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dpf_monitor%400.2.8.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1022,36 +1178,6 @@
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
-    },
-    {
-      "id": "aref_carcare",
-      "kind": "app",
-      "title": "Журнал обслуживания",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "aref_carwatch",
-      "kind": "app",
-      "title": "Контроль автомобиля",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "dpf_monitor",
-      "kind": "app",
-      "title": "Монитор DPF",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
       ]
     },
     {
@@ -1117,39 +1243,6 @@
       "id": "live_adjustments",
       "kind": "app",
       "title": "Настройки двигателя",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "draggy",
-      "kind": "app",
-      "title": "Разгон",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "brake_test",
-      "kind": "app",
-      "title": "Тест тормозов",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "dyno",
-      "kind": "app",
-      "title": "Виртуальный стенд",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
@@ -1416,16 +1509,6 @@
       "title": "Green Light Alert",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей."
-    },
-    {
-      "id": "sys_monitor",
-      "kind": "app",
-      "title": "Монитор системы",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
     },
     {
       "id": "aref_apps",

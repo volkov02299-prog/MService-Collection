@@ -18,3 +18,6 @@ TyreWatch 0.1.5 — неизменённая сборка SDK-free автора 
 
 
 M Vitals, Warm-up, G-Force, ZF 8HP: MIT; оригинальные авторские приложения и локализация: https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3 . Изменение только сборочного сценария: исключает распространение SDK по документированному формату Store. Патч, рецепт и лицензии опубликованы; BMW SDK не включён.
+
+
+0.2.6: Drag Timer, Virtual Dyno, Brake Test (MIT) — исходники DarkMuse1 pinned revision выше. System Monitor (GPL-3.0-or-later / MIT kit), DPF Monitor (GPL-3.0-only / MIT kit), Car Care и Car Watch (MIT) — соответствующие исходники, включая комплект сборки и уведомления, доступны в https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3/third_party/community . Для GPL приложений полный соответствующий исходник и сборочная правка доступны без оплаты по приведённым ссылкам; архивы сохраняют авторские лицензии и исходный JavaScript. Изменения сборки: SDK-free режим, исходный код приложения не изменён сверх авторской локализации.

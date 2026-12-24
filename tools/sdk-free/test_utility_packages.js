@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('assert'),path=require('path');
+const base=path.resolve(__dirname,'darkmuse/dist');
+let c=require(path.join(base,'aref_carcare/source/javascript/items.js'));
+let item=c.ITEMS.find(x=>x.key==='oil'), now=Date.UTC(2026,1,1);
+assert.strictEqual(c.status(item,null,1000,now,3000).known,false);
+assert.strictEqual(c.status(item,{km:1000,at:now},1000,now,3000).due,false);
+assert.strictEqual(c.status(item,{km:1000,at:now},1000+3001*c.MI,now,3000).due,true);
+assert.strictEqual(c.status(item,{km:1000,at:now-370*86400000},1000,now,3000).due,true);
+console.log('Car Care: 4 service interval checks passed');
+let t=require(path.join(base,'aref_carwatch/source/javascript/trip.js'));
+let trips=new t.Trips();assert.strictEqual(trips.trips.length,0);
+for(let n=0;n<65;n++)trips.feed({speed:36,rpm:1500,oil:90,coolant:85,stage:'D'},now+n*1000);
+trips.end(now+65000);assert.strictEqual(trips.trips.length,1);assert(trips.trips[0].km>0.2);assert(t.csv(trips.trips,'metric').includes('2026'));
+console.log('Car Watch: 4 trip model checks passed');

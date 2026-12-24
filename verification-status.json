@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "0.2.5",
+  "version": "0.2.6",
   "summary": {
     "author_release_reference": 14,
-    "package_built_offline": 5,
-    "source_tree_prepared": 35,
+    "package_built_offline": 12,
+    "source_tree_prepared": 28,
     "held": 14
   },
   "validation": {
@@ -82,42 +82,60 @@
       "title": "Журнал обслуживания",
       "selectedVersion": "0.2.10",
       "preparedVersion": "0.2.10",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. 41 JS syntax checks and four interval checks on the packaged module passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "aref_carcare@0.2.10.tgz",
+        "size": 1415859,
+        "sha256": "9c499f2919cb796a40d5eeb5503eba5312fc7858572aae3d83bd0bccc2285e69",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carcare%400.2.10.tgz"
+      }
     },
     {
       "id": "aref_carwatch",
       "title": "Контроль автомобиля",
       "selectedVersion": "0.1.10",
       "preparedVersion": "0.1.10",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. 48 JS syntax checks and four trip-model checks on the packaged module passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "aref_carwatch@0.1.10.tgz",
+        "size": 1448491,
+        "sha256": "5f99981ebf663fd7b9c7fe13491990b27ca8283c8539224085a0a271f60f15dd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carwatch%400.1.10.tgz"
+      }
     },
     {
       "id": "dpf_monitor",
       "title": "Монитор DPF",
       "selectedVersion": "0.2.8",
       "preparedVersion": "0.2.8",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. 18 upstream DID, conversion and read-only request checks plus 26 JS syntax checks passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.6",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "dpf_monitor@0.2.8.tgz",
+        "size": 619881,
+        "sha256": "3c6b61cb1d23e85f1276ccb85444e8a5efdac0294da7feef9d8874e94eb84672",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dpf_monitor%400.2.8.tgz"
+      }
     },
     {
       "id": "zf8hp",
@@ -256,41 +274,59 @@
       "title": "Разгон",
       "selectedVersion": "2.7.15",
       "preparedVersion": "2.7.15",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. Author's synthetic tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "draggy@2.7.15.tgz",
+        "size": 2038158,
+        "sha256": "0bf3720ef3adf6bbfd41112a32420821caebbef1e6590d9064b724f3a5f21502",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/draggy%402.7.15.tgz"
+      }
     },
     {
       "id": "brake_test",
       "title": "Тест тормозов",
       "selectedVersion": "1.5.34",
       "preparedVersion": "1.5.34",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. Author's synthetic tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "brake_test@1.5.34.tgz",
+        "size": 2014648,
+        "sha256": "fc353cb7480db0e45d6da6d23ed6da15c17c45f94c26bdec839f43abc8d30b3e",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/brake_test%401.5.34.tgz"
+      }
     },
     {
       "id": "dyno",
       "title": "Виртуальный стенд",
       "selectedVersion": "1.7.0",
       "preparedVersion": "1.7.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. Author's synthetic tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "dyno@1.7.0.tgz",
+        "size": 2023582,
+        "sha256": "0ef64b6b82e75a3d3b050b07a9208b27fb6c0fca33acf88e365fad19163bc76c",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dyno%401.7.0.tgz"
+      }
     },
     {
       "id": "gforce",
@@ -862,14 +898,20 @@
       "title": "Монитор системы",
       "selectedVersion": "1.0.9",
       "preparedVersion": "1.0.9",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source with original localization. Three upstream monitor, layout and entry tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "sys_monitor@1.0.9.tgz",
+        "size": 899015,
+        "sha256": "f10f093c0fc3cb5ff2ed062ba56b16549d454752eefb70741a3cfa5a90668bef",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/sys_monitor%401.0.9.tgz"
+      }
     },
     {
       "id": "aref_apps",

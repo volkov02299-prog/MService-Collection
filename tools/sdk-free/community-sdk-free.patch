@@ -1,0 +1,176 @@
+diff --git a/third_party/community/core/hexlay-monitor/kit/tools/build.py b/third_party/community/core/hexlay-monitor/kit/tools/build.py
+index 943db86..58e0579 100644
+--- a/third_party/community/core/hexlay-monitor/kit/tools/build.py
++++ b/third_party/community/core/hexlay-monitor/kit/tools/build.py
+@@ -437,7 +437,7 @@ def build_start_widget(spec, app_id, icon_src, out):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     spec = localize_spec(spec, language)
+     spec.setdefault('id', app_id)
+@@ -447,7 +447,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     # built on the head unit (MGU Store): leave out what this firmware's catalog lacks
+@@ -536,8 +537,9 @@ def build(app_id, language='en'):
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+     if unit_missing:   # logged by kit/runtime/mgu.js when the app starts
+         json.dump(unit_missing, open(os.path.join(src, 'javascript', 'kit', 'missing-interfaces.json'), 'w', encoding='utf-8', newline='\n'), indent=1)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
+diff --git a/third_party/community/core/namelsmissing/kit/tools/build.py b/third_party/community/core/namelsmissing/kit/tools/build.py
+index 6de1bef..531aa64 100644
+--- a/third_party/community/core/namelsmissing/kit/tools/build.py
++++ b/third_party/community/core/namelsmissing/kit/tools/build.py
+@@ -372,7 +372,7 @@ def build_start_widget(spec, app_id, icon_src, out):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     spec = localize_spec(spec, language)
+     spec.setdefault('id', app_id)
+@@ -382,7 +382,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     xml, uidesc, strings, state_ids = build_ui(spec, language)
+@@ -467,8 +468,9 @@ def build(app_id, language='en'):
+     if language == 'zh-CN':
+         locale['credit'] = zh_credit()['corner']
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
+diff --git a/third_party/community/utility/aref/kit/tools/build.py b/third_party/community/utility/aref/kit/tools/build.py
+index ca442d0..6f33282 100644
+--- a/third_party/community/utility/aref/kit/tools/build.py
++++ b/third_party/community/utility/aref/kit/tools/build.py
+@@ -675,7 +675,7 @@ def hub_spec(spec):
+     return spec
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     if spec.get('hub'):
+         spec = hub_spec(spec)
+@@ -687,7 +687,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     missing = fit_to_unit(manifest, spec)
+@@ -780,8 +781,9 @@ def build(app_id, language='en'):
+     if language == 'zh-CN':
+         locale['credit'] = zh_credit()['corner']
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
+diff --git a/tools/community/core/build.py b/tools/community/core/build.py
+index a32dcc4..29e7888 100644
+--- a/tools/community/core/build.py
++++ b/tools/community/core/build.py
+@@ -36,6 +36,7 @@ def main():
+     parser.add_argument('--language', choices=['auto'], default='auto')
+     parser.add_argument('--sdk', default=str(ROOT / 'oap-sdk'))
+     parser.add_argument('--dist', default=str(ROOT / 'dist'))
++    parser.add_argument('--sdk-free', action='store_true')
+     args = parser.parse_args()
+     provider = PROVIDERS[args.app]
+     source = ROOT / 'third_party/community/core' / provider
+@@ -54,13 +55,20 @@ def main():
+     author.APPS = str(source / 'apps')
+     author.SDK = str(Path(args.sdk).resolve())
+     author.DIST = str(Path(args.dist).resolve())
+-    author.build(args.app, 'en')
++    if args.app in ('sys_monitor','dpf_monitor') and args.sdk_free:
++        author.build(args.app, 'en', sdk_free=True)
++    else:
++        author.build(args.app, 'en')
+     stage = Path(author.DIST) / args.app
+     js = stage / 'source/javascript'
+     spec = json.loads((source / 'apps' / args.app / 'app.json').read_text(encoding='utf-8'))
+     package_path = stage / 'source/package.json'
+     package = json.loads(package_path.read_text(encoding='utf-8'))
++    if args.app == 'sys_monitor' and args.sdk_free:
++        package.update(license='GPL-3.0-or-later', mguHmi=['ID7'], requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0'})
+     package['author'] = {'hexlay-custom':'hexlay','hexlay-monitor':'hexlay','namelsmissing':'NamelsMissing','cluster-plus':'chyiz'}[provider]
++    if args.app == 'dpf_monitor' and args.sdk_free:
++        package.update(mguHmi=['ID7'], requires={'idrive7-renderd':'2.1.6','mgu-inputgate':'1.0.0'})
+     if provider == 'namelsmissing':
+         # README licenses this author's work GPL-3.0-only; the generic kit
+         # otherwise emits UNLICENSED because app.json omits this metadata.
+diff --git a/tools/community/utility/build.py b/tools/community/utility/build.py
+index fa3a1e5..9162de0 100644
+--- a/tools/community/utility/build.py
++++ b/tools/community/utility/build.py
+@@ -33,13 +33,17 @@ def main():
+     p.add_argument('app', choices=sorted(PROVIDERS))
+     p.add_argument('--sdk', default=str(ROOT / 'oap-sdk'))
+     p.add_argument('--dist', default=str(ROOT / 'dist'))
++    p.add_argument('--sdk-free', action='store_true')
+     a = p.parse_args()
+     source = ROOT / 'third_party/community/utility' / PROVIDERS[a.app]
+     sys.path.insert(0, str(source / 'kit/tools'))
+     import build as author
+     author.SDK = str(Path(a.sdk).resolve())
+     author.DIST = str(Path(a.dist).resolve())
+-    author.build(a.app, 'en')
++    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch'):
++        author.build(a.app, 'en', sdk_free=True)
++    else:
++        author.build(a.app, 'en')
+     stage = Path(author.DIST) / a.app
+     js = stage / 'source/javascript'
+     entry = js / 'app.js'
+@@ -70,6 +74,13 @@ def main():
+     import auto_language
+     auto_language.configure_author_stage(author, a.app, spec, HERE / 'locales',
+         {'cyrillic':fonts / 'assets/bimmer-kit/cyrillic-ru.json'})
++    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch'):
++        package = stage / 'source/package.json'
++        data = json.loads(package.read_text())
++        data.update(license='MIT',mguHmi=['ID7'],requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0'})
++        package.write_text(json.dumps(data,indent=2)+'\n')
++        shutil.copyfile(source / 'LICENSE', stage / 'source/LICENSE')
++        auto_language.repack(stage, author.DIST)
+     print('Utility display overlay applied; source tree and vehicle logic unchanged.')
+ 
+ if __name__ == '__main__':
