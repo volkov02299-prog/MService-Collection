@@ -9,7 +9,7 @@
         "catalog.json"
       ],
       "license_header": null,
-      "status": "preview_entries",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -19,7 +19,7 @@
         "mgu-repo.json"
       ],
       "license_header": "MIT License",
-      "status": "source_build_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -29,7 +29,7 @@
         "mgu-repo.json"
       ],
       "license_header": null,
-      "status": "source_build_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -40,7 +40,7 @@
         "mgu-repo.json"
       ],
       "license_header": "MIT License",
-      "status": "preview_entries",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -50,7 +50,7 @@
         "mgu-repo.json"
       ],
       "license_header": "GNU GENERAL PUBLIC LICENSE",
-      "status": "source_build_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -60,7 +60,7 @@
         "mgu-repo.json"
       ],
       "license_header": null,
-      "status": "source_build_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -70,7 +70,7 @@
         "mgu-repo.json"
       ],
       "license_header": "GNU GENERAL PUBLIC LICENSE",
-      "status": "source_build_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://github.com/ShoddySignal/bmw-mgu-apps",
       "formats": [],
       "license_header": null,
-      "status": "manifest_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -86,7 +86,7 @@
       "url": "https://github.com/skalitov-bit/bmwcaminfo",
       "formats": [],
       "license_header": "MIT License",
-      "status": "manifest_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -94,7 +94,7 @@
       "url": "https://github.com/usbkrapal/xdrive-offroad-pro",
       "formats": [],
       "license_header": null,
-      "status": "manifest_pending",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     },
     {
@@ -104,7 +104,7 @@
         "catalog.json"
       ],
       "license_header": "MIT License",
-      "status": "catalog_pending_review",
+      "status": "awaiting_owner_selection",
       "vehicle_tested": false
     }
   ]
