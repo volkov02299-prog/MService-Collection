@@ -6,6 +6,11 @@
       "reason": "build_layout_review"
     },
     {
+      "id": "pps_drift",
+      "status": "held",
+      "reason": "personal_use_only_license"
+    },
+    {
       "id": "owner_cluster_control",
       "status": "held",
       "reason": "build_layout_review"
@@ -111,16 +116,6 @@
       "version": "2.1.35"
     },
     {
-      "id": "dimon_track_mode",
-      "status": "source_tree_prepared",
-      "version": "1.0.0"
-    },
-    {
-      "id": "pps_drift",
-      "status": "source_tree_prepared",
-      "version": "1.0.1"
-    },
-    {
       "id": "cluster_centre",
       "status": "source_tree_prepared",
       "version": "0.12.2"
@@ -149,11 +144,6 @@
       "id": "aref_startclimate",
       "status": "source_tree_prepared",
       "version": "0.7.0"
-    },
-    {
-      "id": "gif_home",
-      "status": "source_tree_prepared",
-      "version": "0.4.1"
     },
     {
       "id": "exhaust_flap",
@@ -189,11 +179,6 @@
       "id": "m_copilot",
       "status": "source_tree_prepared",
       "version": "2.0.0"
-    },
-    {
-      "id": "over9_scenes",
-      "status": "source_tree_prepared",
-      "version": "1.3.0"
     }
   ],
   "provenance": [
@@ -252,18 +237,6 @@
       "version": "2.1.35"
     },
     {
-      "id": "dimon_track_mode",
-      "source": "https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee",
-      "license": "MIT",
-      "version": "1.0.0"
-    },
-    {
-      "id": "pps_drift",
-      "source": "https://github.com/Provenperformancesolutions/proven-apps/tree/0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12",
-      "license": "MIT",
-      "version": "1.0.1"
-    },
-    {
       "id": "cluster_centre",
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
@@ -298,12 +271,6 @@
       "source": "https://github.com/arefahmad/idrive7-apps/tree/da911b2c12e21877843222da127636e5732db484",
       "license": "MIT",
       "version": "0.7.0"
-    },
-    {
-      "id": "gif_home",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.4.1"
     },
     {
       "id": "exhaust_flap",
@@ -346,12 +313,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "2.0.0"
-    },
-    {
-      "id": "over9_scenes",
-      "source": "https://github.com/ytx9i/over9-sport/tree/03a92b69292b50921f568156a4b4e67b02bbb958",
-      "license": "MIT",
-      "version": "1.3.0"
     }
   ]
 }

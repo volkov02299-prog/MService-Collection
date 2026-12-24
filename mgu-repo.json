@@ -364,80 +364,6 @@
       "icon": "icon.png"
     },
     {
-      "id": "dimon_track_mode",
-      "kind": "app",
-      "path": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/apps/dimon_track_mode",
-      "manifest": "app.json",
-      "title": "Track Mode",
-      "build": {
-        "python": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk",
-        "output": "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/dist/{id}@{version}.tgz",
-        "network": [
-          "dimon_doom"
-        ],
-        "shared": [
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/runtime",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/platform",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/localization",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/build.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/pack_data.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/localize.py",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/locale-revisions.json",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/kit/tools/oapgen",
-          "upstream/DimonPrograms--dimonprograms-apps-5031c0287c4e/oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png"
-    },
-    {
-      "id": "pps_drift",
-      "kind": "app",
-      "path": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/apps/pps_drift",
-      "manifest": "app.json",
-      "title": "Proven Drift",
-      "build": {
-        "python": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/oap-sdk",
-        "output": "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/runtime",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/platform",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/localization",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/build.py",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/pack_data.py",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/localize.py",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/locale-revisions.json",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/kit/tools/oapgen",
-          "upstream/Provenperformancesolutions--proven-apps-0241dca0f8c1/oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.18",
-        "mgu-inputgate": "1.1.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ],
-      "icon": "icon.png"
-    },
-    {
       "id": "cluster_centre",
       "kind": "app",
       "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/eroobeeroo-cluster/apps/cluster_centre",
@@ -636,37 +562,6 @@
         ]
       },
       "requires": {},
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png"
-    },
-    {
-      "id": "gif_home",
-      "kind": "app",
-      "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/namelsmissing/apps/gif_home",
-      "manifest": "app.json",
-      "title": "GIF на главном экране",
-      "build": {
-        "python": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core/build.py",
-        "args": [
-          "{id}",
-          "--language",
-          "auto"
-        ],
-        "sdk": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk",
-        "output": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/community/core",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/tools/auto-language",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/community/core/namelsmissing",
-          "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/oap-sdk"
-        ]
-      },
-      "requires": {
-        "mgu-gif-net": "0.1.0"
-      },
       "uninstallable": true,
       "mguHmi": [
         "ID7"
@@ -884,33 +779,6 @@
         "ID7"
       ],
       "icon": "icon.png"
-    },
-    {
-      "id": "over9_scenes",
-      "kind": "app",
-      "path": "upstream/ytx9i--over9-sport-03a92b69292b/apps/over9_scenes",
-      "manifest": "app.json",
-      "title": "OVER 9 Relax",
-      "build": {
-        "python": "upstream/ytx9i--over9-sport-03a92b69292b/tools/mgu_build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/ytx9i--over9-sport-03a92b69292b/oap-sdk",
-        "output": "upstream/ytx9i--over9-sport-03a92b69292b/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/ytx9i--over9-sport-03a92b69292b/kit-o9",
-          "upstream/ytx9i--over9-sport-03a92b69292b/tools/mgu_build.py"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ]
     }
   ]
 }
