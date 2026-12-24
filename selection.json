@@ -367,14 +367,18 @@
       "packageId": "remote_start_diagnostics",
       "currentVersion": "0.2.2",
       "requires": {},
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.2.2"
+      "artifact": {
+        "name": "remote_start_diagnostics@0.2.2.tgz",
+        "size": 439132,
+        "sha256": "367b8d965c59127d1ab0e27762716594364f332b03c20108cf2df2397b3c8242",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/remote_start_diagnostics%400.2.2.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 21,
@@ -393,14 +397,18 @@
         "mgu-inputgate": "1.0.0",
         "adam-carlogs-d": "0.2.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.2.0"
+      "artifact": {
+        "name": "adam_carlogs@0.2.0.tgz",
+        "size": 1066888,
+        "sha256": "f142cd59de68da6592da47b6beab821e7dadda8164e5d5df86b7846d1e54b7af",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/adam_carlogs%400.2.0.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 23,

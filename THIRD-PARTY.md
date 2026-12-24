@@ -27,3 +27,6 @@ Battery & Electrical (MIT): https://github.com/DimonPrograms/dimonprograms-apps/
 
 
 0.2.8: GIF Home (GPL-3.0-only, MIT QR) — https://github.com/NamelsMissing/mgu-apps/tree/ef9b08bc6ae10e21637d71a428e6e3ea74088bfa, авторская локализация в закреплённом DarkMuse1; Track Mode (MIT) — закреплённый DimonPrograms выше; OVER 9 Relax (MIT) — https://github.com/ytx9i/over9-sport/tree/03a92b69292b50921f568156a4b4e67b02bbb958 . Лицензии сохранены, исходные проекты и сборочные правки доступны бесплатно. Proven Drift — NOTICE ограничивает распространение, поэтому дальнейшая публикация прекращена.
+
+
+0.2.9: Remote Start Diagnostics (GPL-3.0-only) — https://github.com/NamelsMissing/mgu-apps-beta/tree/0dbb08ec9c1df5b52deed5ae59921526c2b694f5 . Car Logs (GPL-3.0-or-later / MIT kit) — https://github.com/pinguinooo/idrive7-apps/tree/660d132592dd32afcca9ee9325d7e481bfd39f06 , закреплённая версия DarkMuse1 с авторской локализацией. Сохранены лицензии и NOTICE; сборочные правки опубликованы, включая замену только текста подсказки о передаче журналов на локальный просмотр. Исходники доступны бесплатно; никаких журналов автомобиля не включено.

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "components": [
     {
       "id": "apm_airplay",
@@ -1253,6 +1253,48 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "kind": "app",
+      "title": "Диагностика дистанционного запуска",
+      "description": "Экспериментальная проверка доступности дистанционного запуска, чтение состояния и ошибок совместимых блоков. Не запускает двигатель и не меняет кодировки. Английский интерфейс.",
+      "author": "NamelsMissing",
+      "version": "0.2.2",
+      "artifact": {
+        "name": "remote_start_diagnostics@0.2.2.tgz",
+        "size": 439132,
+        "sha256": "367b8d965c59127d1ab0e27762716594364f332b03c20108cf2df2397b3c8242",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/remote_start_diagnostics%400.2.2.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "adam_carlogs",
+      "kind": "app",
+      "title": "Журналы автомобиля — Car Logs",
+      "description": "Сбор журналов и однократное скачивание на телефон по локальной защищённой сессии. На стоянке; просмотреть и дополнительно удалить персональные данные перед передачей. Никакой автоматической отправки наружу.",
+      "author": "pinguinooo / DarkMuse1",
+      "version": "0.2.0",
+      "artifact": {
+        "name": "adam_carlogs@0.2.0.tgz",
+        "size": 1066888,
+        "sha256": "f142cd59de68da6592da47b6beab821e7dadda8164e5d5df86b7846d1e54b7af",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/adam_carlogs%400.2.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "adam-carlogs-d": "0.2.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1317,26 +1359,6 @@
       "title": "ADAS Feature Probe",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей."
-    },
-    {
-      "id": "remote_start_diagnostics",
-      "kind": "app",
-      "title": "Remote Start Diagnostics",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "adam_carlogs",
-      "kind": "app",
-      "title": "Журналы автомобиля",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
-      "mguHmi": [
-        "ID7"
-      ]
     },
     {
       "id": "live_adjustments",

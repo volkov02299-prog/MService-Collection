@@ -103,6 +103,41 @@ index ca442d0..6f33282 100644
  
      # --- rhmiData: package format (inside source/) and installed format ---
      icon = spec['id'] + '_icon.png'
+diff --git a/third_party/community/utility/pingu/kit/tools/build.py b/third_party/community/utility/pingu/kit/tools/build.py
+index 60eecb4..ce39499 100644
+--- a/third_party/community/utility/pingu/kit/tools/build.py
++++ b/third_party/community/utility/pingu/kit/tools/build.py
+@@ -475,7 +475,7 @@ def build_start_widget(spec, app_id, icon_src, out):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     spec = localize_spec(spec, language)
+     spec.setdefault('id', app_id)
+@@ -485,7 +485,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     missing = fit_to_unit(manifest, spec)
+@@ -584,8 +585,9 @@ def build(app_id, language='en'):
+     if credit(language):
+         locale['credit'] = credit(language)['corner']
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
 diff --git a/tools/community/core/build.py b/tools/community/core/build.py
 index a32dcc4..2ef3abc 100644
 --- a/tools/community/core/build.py
@@ -140,7 +175,7 @@ index a32dcc4..2ef3abc 100644
          # README licenses this author's work GPL-3.0-only; the generic kit
          # otherwise emits UNLICENSED because app.json omits this metadata.
 diff --git a/tools/community/utility/build.py b/tools/community/utility/build.py
-index fa3a1e5..9162de0 100644
+index fa3a1e5..224e4b6 100644
 --- a/tools/community/utility/build.py
 +++ b/tools/community/utility/build.py
 @@ -33,13 +33,17 @@ def main():
@@ -155,23 +190,31 @@ index fa3a1e5..9162de0 100644
      author.SDK = str(Path(a.sdk).resolve())
      author.DIST = str(Path(a.dist).resolve())
 -    author.build(a.app, 'en')
-+    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch'):
++    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs'):
 +        author.build(a.app, 'en', sdk_free=True)
 +    else:
 +        author.build(a.app, 'en')
      stage = Path(author.DIST) / a.app
      js = stage / 'source/javascript'
      entry = js / 'app.js'
-@@ -70,6 +74,13 @@ def main():
+@@ -70,6 +74,21 @@ def main():
      import auto_language
      auto_language.configure_author_stage(author, a.app, spec, HERE / 'locales',
          {'cyrillic':fonts / 'assets/bimmer-kit/cyrillic-ru.json'})
-+    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch'):
++    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs'):
 +        package = stage / 'source/package.json'
 +        data = json.loads(package.read_text())
 +        data.update(license='MIT',mguHmi=['ID7'],requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0'})
++        if a.app == 'adam_carlogs':
++            data.update(license='GPL-3.0-or-later',author='pinguinooo')
++            data['requires']['adam-carlogs-d']='0.2.0'
++            page=stage/'source/javascript/page.js'
++            body=page.read_bytes()
++            marker=b'3. Save the file, then send it to Claude'
++            assert body.count(marker)==1
++            page.write_bytes(body.replace(marker,b'3. Save the file and review it locally'))
 +        package.write_text(json.dumps(data,indent=2)+'\n')
-+        shutil.copyfile(source / 'LICENSE', stage / 'source/LICENSE')
++        shutil.copyfile((source/'apps'/a.app/'LICENSE') if a.app=='adam_carlogs' else source/'LICENSE', stage/'source/LICENSE')
 +        auto_language.repack(stage, author.DIST)
      print('Utility display overlay applied; source tree and vehicle logic unchanged.')
  

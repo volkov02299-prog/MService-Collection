@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "0.2.8",
+  "version": "0.2.9",
   "summary": {
     "author_release_reference": 14,
-    "package_built_offline": 17,
-    "source_tree_prepared": 22,
+    "package_built_offline": 19,
+    "source_tree_prepared": 20,
     "held": 15
   },
   "validation": {
     "catalogUniqueIds": true,
     "dependencyCheck": "Declared minimum versions and platform overlap against catalog and official Store base; actual installed base versions, runtime ABI and car behavior unverified.",
     "officialBaseRequired": true,
-    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51646090907",
+    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51654339343",
     "vehicleTests": 0
   },
   "entries": [
@@ -28,7 +28,8 @@
         "mgu-inputgate": "1.1.0",
         "mgu-updater": "0.8.40"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Check origin and redistribution permission of diagnostic text database before publishing a compiled package."
     },
     {
       "id": "car_vitals",
@@ -62,7 +63,8 @@
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Review redistribution rights of bundled SGBD-derived catalog and verify field mappings."
     },
     {
       "id": "service",
@@ -75,7 +77,8 @@
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Includes an actual CBS write action; require vehicle-level compatibility and confirmation of safety conditions before promoting."
     },
     {
       "id": "aref_carcare",
@@ -168,7 +171,8 @@
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Battery control actions and signals vary by vehicle; need real vehicle confirmation before promoting."
     },
     {
       "id": "dimon_battery",
@@ -222,7 +226,8 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Custom diagnostics depend on DME/MHD firmware and dynamic identifier support; require compatibility check."
     },
     {
       "id": "adas_feature_probe",
@@ -240,26 +245,38 @@
       "title": "Remote Start Diagnostics",
       "selectedVersion": "0.2.2",
       "preparedVersion": "0.2.2",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream decoder and read-only diagnostic request tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "NamelsMissing/mgu-apps-beta",
       "declaredRequires": {},
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "remote_start_diagnostics@0.2.2.tgz",
+        "size": 439132,
+        "sha256": "367b8d965c59127d1ab0e27762716594364f332b03c20108cf2df2397b3c8242",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/remote_start_diagnostics%400.2.2.tgz"
+      }
     },
     {
       "id": "adam_carlogs",
       "title": "Журналы автомобиля",
       "selectedVersion": "0.2.0",
       "preparedVersion": "0.2.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Ten built UI model assertions passed with mock states; helper installation and real log download not tested. Replaced third-party sharing prompt with local-review wording. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0",
         "adam-carlogs-d": "0.2.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "adam_carlogs@0.2.0.tgz",
+        "size": 1066888,
+        "sha256": "f142cd59de68da6592da47b6beab821e7dadda8164e5d5df86b7846d1e54b7af",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/adam_carlogs%400.2.0.tgz"
+      }
     },
     {
       "id": "live_adjustments",
@@ -273,7 +290,8 @@
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Vehicle control/write functions need documented compatibility and separate verification."
     },
     {
       "id": "draggy",
@@ -383,7 +401,8 @@
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "HUD and cluster-related functions need real display/firmware and renderer validation."
     },
     {
       "id": "dimon_track_mode",
@@ -448,7 +467,8 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.8.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Verify actual cluster renderer/profile on a stationary test vehicle."
     },
     {
       "id": "cluster_themes",
@@ -463,7 +483,8 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.5.1"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Verify actual cluster renderer/profile and warning visibility."
     },
     {
       "id": "idrive_hud_widgets",
@@ -478,7 +499,8 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.5.1"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Verify renderer, physical display behavior and compatible HUD."
     },
     {
       "id": "cluster_metrics",
@@ -492,7 +514,8 @@
         "cluster-render": "0.4.0",
         "mgu-updater": "0.8.40"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Verify actual cluster renderer/profile and supplied atlas."
     },
     {
       "id": "owner_cluster_control",
@@ -548,7 +571,8 @@
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Check cabin-lighting control and firmware-specific signal compatibility; don't assume universal operation."
     },
     {
       "id": "vr_hud_turn",
@@ -584,7 +608,8 @@
       "reason": "Selected version differs; review before installation. Source prepared, hardware build not confirmed.",
       "source": "arefahmad/idrive7-apps",
       "declaredRequires": {},
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Selected version differs from prepared upstream revision; verify version and climate compatibility."
     },
     {
       "id": "offline_profile_manager",
@@ -640,7 +665,8 @@
       "reason": "Pinned source present; compilation and vehicle not verified.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {},
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Verify supported exhaust controller and applicable intended operating conditions before promotion."
     },
     {
       "id": "vr_strobe",
@@ -726,7 +752,8 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Review phone token pairing and TLS date verification; no account or internet test performed."
     },
     {
       "id": "aref_carlyrics",
@@ -741,7 +768,8 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.8.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Requires compatible cluster renderer and online/phone behavior review."
     },
     {
       "id": "mgu_browser",
@@ -860,7 +888,8 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.8.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Requires compatible cluster renderer and navigation/phone behavior review."
     },
     {
       "id": "cluster_nav_card",
@@ -871,7 +900,8 @@
       "reason": "Pinned source present; compilation and vehicle not verified.",
       "source": "tjmodsss/tjm-apps",
       "declaredRequires": {},
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Check renderer dependencies and firmware-specific display behavior."
     },
     {
       "id": "oap-driverecorder-next",
@@ -947,7 +977,8 @@
       "reason": "Pinned source present; compilation and vehicle not verified.",
       "source": "arefahmad/idrive7-apps",
       "declaredRequires": {},
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Needs per-vehicle application UID/name mapping to safely close allowed Store apps."
     },
     {
       "id": "localsend",
@@ -975,7 +1006,8 @@
         "mgu-inputgate": "1.0.0",
         "mgu-updater": "0.8.40"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "remainingReview": "Review fault text database redistribution, external data processing and token pairing."
     },
     {
       "id": "marku_x3_trips",
