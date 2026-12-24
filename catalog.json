@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "components": [
     {
       "id": "apm_airplay",
@@ -1188,6 +1188,71 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "gif_home",
+      "kind": "app",
+      "title": "GIF на главном экране",
+      "description": "Анимированный виджет ID7, библиотека GIF и загрузка с телефона по локальной сети. Подключение только по QR-сессии на доверенной сети; не делиться ссылкой.",
+      "author": "NamelsMissing / DarkMuse1",
+      "version": "0.4.1",
+      "artifact": {
+        "name": "gif_home@0.4.1.tgz",
+        "size": 1606712,
+        "sha256": "15f4f13ac5b1e8af6829e01bd17f7217ae397369d6ceebaed6647bc1394fca11",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/gif_home%400.4.1.tgz"
+      },
+      "requires": {
+        "mgu-gif-net": "0.1.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "dimon_track_mode",
+      "kind": "app",
+      "title": "Таймер круга",
+      "description": "Замер кругов и секторов, лучшие результаты. Использовать только на закрытой трассе; на дорогах не отвлекаться от управления.",
+      "author": "DimonPrograms",
+      "version": "1.0.0",
+      "artifact": {
+        "name": "dimon_track_mode@1.0.0.tgz",
+        "size": 1015877,
+        "sha256": "b251434f9ea8f5e57aa4ac9c5c5e99e80892a74bb6d484ceedb38d0761b99986",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dimon_track_mode%401.0.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "over9_scenes",
+      "kind": "app",
+      "title": "OVER 9 Relax",
+      "description": "Восемь анимированных сцен с часами и показаниями скорости и оборотов. Только чтение, интерфейс английский; русская сборка автора требует отсутствующего шрифта.",
+      "author": "bimmer-lab / ytx9i",
+      "version": "1.3.0",
+      "artifact": {
+        "name": "over9_scenes@1.3.0.tgz",
+        "size": 1108715,
+        "sha256": "8353e9d7ef8a029b1db7a69da11de8558fbb2161a0e224af439d4109988395ed",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/over9_scenes%401.3.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1296,25 +1361,16 @@
       ]
     },
     {
-      "id": "dimon_track_mode",
-      "kind": "app",
-      "title": "Track Mode",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
       "id": "pps_drift",
       "kind": "app",
       "title": "Proven Drift",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
+      "description": "Оригинальный источник Proven Performance Solutions. Версия beta, автор сообщает о непроверенной работе на автомобиле.",
+      "status": "Только личное использование у автора; перепубликация не разрешена.",
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
+      ],
+      "buyUrl": "https://github.com/Provenperformancesolutions/proven-apps"
     },
     {
       "id": "cluster_centre",
@@ -1414,16 +1470,6 @@
       "title": "Start Climate",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "gif_home",
-      "kind": "app",
-      "title": "GIF на главном экране",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Подготовка сборки из исходников.",
       "mguHmi": [
         "ID7"
       ]
@@ -1550,16 +1596,6 @@
       "title": "M-Copilot",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "over9_scenes",
-      "kind": "app",
-      "title": "OVER 9 Relax",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
       "mguHmi": [
         "ID7"
       ]

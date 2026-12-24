@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "0.2.7",
+  "version": "0.2.8",
   "summary": {
     "author_release_reference": 14,
-    "package_built_offline": 14,
-    "source_tree_prepared": 26,
-    "held": 14
+    "package_built_offline": 17,
+    "source_tree_prepared": 22,
+    "held": 15
   },
   "validation": {
     "catalogUniqueIds": true,
@@ -390,28 +390,35 @@
       "title": "Track Mode",
       "selectedVersion": "1.0.0",
       "preparedVersion": "1.0.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. All seven upstream lap-timing tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DimonPrograms/dimonprograms-apps",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "dimon_track_mode@1.0.0.tgz",
+        "size": 1015877,
+        "sha256": "b251434f9ea8f5e57aa4ac9c5c5e99e80892a74bb6d484ceedb38d0761b99986",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dimon_track_mode%401.0.0.tgz"
+      }
     },
     {
       "id": "pps_drift",
       "title": "Proven Drift",
       "selectedVersion": "1.0.1",
       "preparedVersion": "1.0.1",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Upstream app NOTICE permits personal download/build/install only; MIT applies only to the kit. Do not redistribute. Author also reports an unresolved car crash in beta.",
       "source": "Provenperformancesolutions/proven-apps",
       "declaredRequires": {
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "licenseEvidence": "https://github.com/Provenperformancesolutions/proven-apps/blob/0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12/apps/pps_drift/NOTICE"
     },
     {
       "id": "xdrive_offroad_pro",
@@ -595,13 +602,19 @@
       "title": "GIF на главном экране",
       "selectedVersion": "0.4.1",
       "preparedVersion": "0.4.1",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream library, widget-tone, local HTTP/session tests and four widget packaging tests passed. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "mgu-gif-net": "0.1.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "gif_home@0.4.1.tgz",
+        "size": 1606712,
+        "sha256": "15f4f13ac5b1e8af6829e01bd17f7217ae397369d6ceebaed6647bc1394fca11",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/gif_home%400.4.1.tgz"
+      }
     },
     {
       "id": "active_sound_drive",
@@ -982,14 +995,20 @@
       "title": "OVER 9 Relax",
       "selectedVersion": "1.3.0",
       "preparedVersion": "1.3.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Eight distinct 1600x520 simulated scene frames rendered in the upstream head-unit stub; stock Russian build fails because Cyrillic font resource is absent. English package built. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "ytx9i/over9-sport",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "over9_scenes@1.3.0.tgz",
+        "size": 1108715,
+        "sha256": "8353e9d7ef8a029b1db7a69da11de8558fbb2161a0e224af439d4109988395ed",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/over9_scenes%401.3.0.tgz"
+      }
     },
     {
       "id": "doom",

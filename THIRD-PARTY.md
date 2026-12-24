@@ -24,3 +24,6 @@ M Vitals, Warm-up, G-Force, ZF 8HP: MIT; оригинальные авторск
 
 
 Battery & Electrical (MIT): https://github.com/DimonPrograms/dimonprograms-apps/tree/5031c0287c4e90e7c8bdff076b594bbfd3897dee . Weather (GPL-3.0-or-later, MIT kit): https://github.com/profrank0/idrive7-toolbox/tree/a1231568c286b7563da1a58d4c621e46b573abbf . Оригинальные лицензии включены; полный соответствующий исходник и сборочная правка доступны бесплатно по указанным ссылкам и тут, `tools/sdk-free/`. Источник погодных данных отмечен в приложении.
+
+
+0.2.8: GIF Home (GPL-3.0-only, MIT QR) — https://github.com/NamelsMissing/mgu-apps/tree/ef9b08bc6ae10e21637d71a428e6e3ea74088bfa, авторская локализация в закреплённом DarkMuse1; Track Mode (MIT) — закреплённый DimonPrograms выше; OVER 9 Relax (MIT) — https://github.com/ytx9i/over9-sport/tree/03a92b69292b50921f568156a4b4e67b02bbb958 . Лицензии сохранены, исходные проекты и сборочные правки доступны бесплатно. Proven Drift — NOTICE ограничивает распространение, поэтому дальнейшая публикация прекращена.

@@ -616,14 +616,18 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.0.0"
+      "artifact": {
+        "name": "dimon_track_mode@1.0.0.tgz",
+        "size": 1015877,
+        "sha256": "b251434f9ea8f5e57aa4ac9c5c5e99e80892a74bb6d484ceedb38d0761b99986",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/dimon_track_mode%401.0.0.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 31,
@@ -647,9 +651,8 @@
         "ID8"
       ],
       "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.0.1"
+      "status": "held_license_review",
+      "licenseEvidence": "https://github.com/Provenperformancesolutions/proven-apps/blob/0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12/apps/pps_drift/NOTICE"
     },
     {
       "number": 33,
@@ -999,14 +1002,18 @@
       "requires": {
         "mgu-gif-net": "0.1.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.4.1"
+      "artifact": {
+        "name": "gif_home@0.4.1.tgz",
+        "size": 1606712,
+        "sha256": "15f4f13ac5b1e8af6829e01bd17f7217ae397369d6ceebaed6647bc1394fca11",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/gif_home%400.4.1.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 54,
@@ -1704,14 +1711,18 @@
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.3.0"
+      "artifact": {
+        "name": "over9_scenes@1.3.0.tgz",
+        "size": 1108715,
+        "sha256": "8353e9d7ef8a029b1db7a69da11de8558fbb2161a0e224af439d4109988395ed",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/over9_scenes%401.3.0.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false
     },
     {
       "number": 104,

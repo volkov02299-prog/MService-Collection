@@ -5,7 +5,8 @@ base=Path(__file__).resolve().parent
 key=sys.argv[1]
 cases={'dimon':('dimon_battery','ru','MIT','5031c0287c4e90e7c8bdff076b594bbfd3897dee','DimonPrograms/dimonprograms-apps'),
        'toolbox':('fa_weather','en','GPL-3.0-or-later','a1231568c286b7563da1a58d4c621e46b573abbf','profrank0/idrive7-toolbox')}
-app,language,license,ref,upstream=cases[key]; root=base/key
+app,language,license,ref,upstream=cases['dimon' if key=='dimon_track_mode' else key]; root=base/('dimon' if key=='dimon_track_mode' else key)
+if key=='dimon_track_mode': app='dimon_track_mode'
 assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()==ref
 sys.path.insert(0,str(root/'kit/tools'))
 import build,localize
