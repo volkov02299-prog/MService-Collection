@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "marku_x3_health",
+      "kind": "app",
+      "version": "0.2.0",
+      "title": "Здоровье X3",
+      "description": "Просмотр состояния CBS, питания 12 В и блоков автомобиля. Ориентировано на BMW X3; совместимость с G16 не проверена.",
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_health@0.2.0.tgz",
+        "size": 1279802,
+        "sha256": "9b78c7372b1be0c85a7f512b36b3b0f50e2d19215014f7cd6d32d24d27f8296f",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_health@0.2.0/marku_x3_health@0.2.0.tgz"
+      },
+      "author": "istt1899/x3"
+    },
+    {
+      "id": "marku_x3_warm",
+      "kind": "app",
+      "version": "0.2.0",
+      "title": "Тёплый старт",
+      "description": "Индикация прогрева двигателя и рекомендации без записи в блоки. Совместимость с G16 не подтверждена.",
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_warm@0.2.0.tgz",
+        "size": 1274529,
+        "sha256": "c7677bc4708aabc181b97448431d37e608489fac0da660d5a89f6054bca19710",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_warm@0.2.0/marku_x3_warm@0.2.0.tgz"
+      },
+      "author": "istt1899/x3"
+    },
+    {
+      "id": "marku_x3_trips",
+      "kind": "app",
+      "version": "0.2.0",
+      "title": "Поездки и расходы",
+      "description": "Учёт поездок и расходов, статистика топлива и экспорт CSV.",
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_trips@0.2.0.tgz",
+        "size": 1275932,
+        "sha256": "07308f173d1a26fb6bed6597f244635c3de01eabca9d14fef57874ed352570d2",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_trips@0.2.0/marku_x3_trips@0.2.0.tgz"
+      },
+      "author": "istt1899/x3"
+    },
+    {
+      "id": "dpf_monitor",
+      "kind": "app",
+      "version": "0.5.1",
+      "title": "DPF Monitor",
+      "description": "Мониторинг состояния сажевого фильтра и истории регенерации для дизельных автомобилей.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "dpf_monitor@0.5.1.tgz",
+        "size": 1048160,
+        "sha256": "3a28ad27a2b743f9aa0408f9c737d9d053dafa222ac5c95315139c2887978a0a",
+        "url": "https://github.com/alexp50/bmw-apps/releases/download/dpf_monitor@0.5.1/dpf_monitor@0.5.1.tgz"
+      },
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "author": "alexp50"
+    }
+  ]
+}
