@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "name": "M-Service Collection",
+  "sources": [
+    {
+      "repository": "istt1899/x3",
+      "url": "https://github.com/istt1899/x3",
+      "formats": [
+        "catalog.json"
+      ],
+      "license_header": null,
+      "status": "preview_entries",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "DarkMuse1/idrive7-apps-ru",
+      "url": "https://github.com/DarkMuse1/idrive7-apps-ru",
+      "formats": [
+        "mgu-repo.json"
+      ],
+      "license_header": "MIT License",
+      "status": "source_build_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "asloocod/bmw-mgu-apps-public",
+      "url": "https://github.com/asloocod/bmw-mgu-apps-public",
+      "formats": [
+        "mgu-repo.json"
+      ],
+      "license_header": null,
+      "status": "source_build_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "alexp50/bmw-apps",
+      "url": "https://github.com/alexp50/bmw-apps",
+      "formats": [
+        "catalog.json",
+        "mgu-repo.json"
+      ],
+      "license_header": "MIT License",
+      "status": "preview_entries",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "profrank0/idrive7-toolbox",
+      "url": "https://github.com/profrank0/idrive7-toolbox",
+      "formats": [
+        "mgu-repo.json"
+      ],
+      "license_header": "GNU GENERAL PUBLIC LICENSE",
+      "status": "source_build_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "IterioDev/car-apps",
+      "url": "https://github.com/IterioDev/car-apps",
+      "formats": [
+        "mgu-repo.json"
+      ],
+      "license_header": null,
+      "status": "source_build_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "hexlay/idrive7-system-monitor",
+      "url": "https://github.com/hexlay/idrive7-system-monitor",
+      "formats": [
+        "mgu-repo.json"
+      ],
+      "license_header": "GNU GENERAL PUBLIC LICENSE",
+      "status": "source_build_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "ShoddySignal/bmw-mgu-apps",
+      "url": "https://github.com/ShoddySignal/bmw-mgu-apps",
+      "formats": [],
+      "license_header": null,
+      "status": "manifest_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "skalitov-bit/bmwcaminfo",
+      "url": "https://github.com/skalitov-bit/bmwcaminfo",
+      "formats": [],
+      "license_header": "MIT License",
+      "status": "manifest_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "usbkrapal/xdrive-offroad-pro",
+      "url": "https://github.com/usbkrapal/xdrive-offroad-pro",
+      "formats": [],
+      "license_header": null,
+      "status": "manifest_pending",
+      "vehicle_tested": false
+    },
+    {
+      "repository": "dorindumitras/mgu-widget-app",
+      "url": "https://github.com/dorindumitras/mgu-widget-app",
+      "formats": [
+        "catalog.json"
+      ],
+      "license_header": "MIT License",
+      "status": "catalog_pending_review",
+      "vehicle_tested": false
+    }
+  ]
+}
