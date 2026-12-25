@@ -4,14 +4,14 @@
   "summary": {
     "author_release_reference": 14,
     "package_built_offline": 32,
-    "source_tree_prepared": 4,
-    "held": 18
+    "source_tree_prepared": 3,
+    "held": 19
   },
   "validation": {
     "catalogUniqueIds": true,
     "dependencyCheck": "Declared minimum versions and platform overlap against catalog and official Store base; actual installed base versions, runtime ABI and car behavior unverified.",
     "officialBaseRequired": true,
-    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51743984180",
+    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51744528897",
     "vehicleTests": 0
   },
   "entries": [
@@ -988,12 +988,25 @@
       "title": "TJM Nav Card",
       "selectedVersion": "0.9.2",
       "preparedVersion": "0.9.2",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Original waze-on-cluster runtime missing from catalog; JAP variant conflicts and is not a verified substitute. Source pinned, not promoted or tested.",
       "source": "tjmodsss/tjm-apps",
       "declaredRequires": {},
       "vehicleTested": false,
-      "remainingReview": "Check renderer dependencies and firmware-specific display behavior."
+      "remainingReview": "Verify exact renderer protocol and map status profile with an isolated mock; never install both map services or replace the working renderer automatically.",
+      "runtimeDependencyReview": {
+        "upstream": "https://github.com/tjmodsss/tjm-apps/blob/c32e31765b8894959179f8067f34ecff729d7bf2/apps/cluster_nav_card/README.md",
+        "services": [
+          "waze-on-cluster",
+          "cluster-render"
+        ],
+        "missing": [
+          "waze-on-cluster"
+        ],
+        "conflict": "jap-waze-on-cluster conflicts with original waze-on-cluster. Different status file; compatibility with current catalog renderer is not established.",
+        "minimumVersions": "Not specified by upstream.",
+        "guidance": "Apple Maps / Google Maps via CarPlay; Waze turn instructions not supported."
+      }
     },
     {
       "id": "oap-driverecorder-next",

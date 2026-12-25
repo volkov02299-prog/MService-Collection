@@ -1553,9 +1553,21 @@
       "dependencyEvidence": "source_manifest_or_repo_config",
       "mguHmi": null,
       "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.9.2"
+      "status": "held",
+      "preparedVersion": "0.9.2",
+      "runtimeDependencyReview": {
+        "upstream": "https://github.com/tjmodsss/tjm-apps/blob/c32e31765b8894959179f8067f34ecff729d7bf2/apps/cluster_nav_card/README.md",
+        "services": [
+          "waze-on-cluster",
+          "cluster-render"
+        ],
+        "missing": [
+          "waze-on-cluster"
+        ],
+        "conflict": "jap-waze-on-cluster conflicts with original waze-on-cluster. Different status file; compatibility with current catalog renderer is not established.",
+        "minimumVersions": "Not specified by upstream.",
+        "guidance": "Apple Maps / Google Maps via CarPlay; Waze turn instructions not supported."
+      }
     },
     {
       "number": 82,

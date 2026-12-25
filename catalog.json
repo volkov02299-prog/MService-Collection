@@ -1740,8 +1740,8 @@
       "id": "cluster_nav_card",
       "kind": "app",
       "title": "TJM Nav Card",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build."
+      "description": "Карточка поворотов Apple Maps / Google Maps на приборной панели. Не поддерживает указания Waze. Установочный пакет не опубликован.",
+      "status": "Отложено: необходим отдельный совместимый профиль waze-on-cluster и cluster-render; не устанавливать вместе с Waze HUD."
     },
     {
       "id": "oap-driverecorder-next",
