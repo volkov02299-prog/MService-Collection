@@ -11,9 +11,9 @@
       "reason": "personal_use_only_license"
     },
     {
-      "id": "owner_cluster_control",
+      "id": "cluster_centre",
       "status": "held",
-      "reason": "build_layout_review"
+      "reason": "noncommercial_license_scope_review"
     },
     {
       "id": "vr_hud_turn",
@@ -81,11 +81,6 @@
       "version": "1.2.20"
     },
     {
-      "id": "service",
-      "status": "source_tree_prepared",
-      "version": "1.7.11"
-    },
-    {
       "id": "edrive",
       "status": "source_tree_prepared",
       "version": "2.11.24"
@@ -99,31 +94,6 @@
       "id": "live_adjustments",
       "status": "source_tree_prepared",
       "version": "0.9.27"
-    },
-    {
-      "id": "redline",
-      "status": "source_tree_prepared",
-      "version": "2.1.35"
-    },
-    {
-      "id": "cluster_centre",
-      "status": "source_tree_prepared",
-      "version": "0.12.2"
-    },
-    {
-      "id": "cluster_themes",
-      "status": "source_tree_prepared",
-      "version": "0.19.11"
-    },
-    {
-      "id": "idrive_hud_widgets",
-      "status": "source_tree_prepared",
-      "version": "0.15.10"
-    },
-    {
-      "id": "cluster_metrics",
-      "status": "source_tree_prepared",
-      "version": "0.9.22"
     },
     {
       "id": "ambient_config",
@@ -185,12 +155,6 @@
       "version": "1.2.20"
     },
     {
-      "id": "service",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "1.7.11"
-    },
-    {
       "id": "edrive",
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
@@ -207,36 +171,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "0.9.27"
-    },
-    {
-      "id": "redline",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "2.1.35"
-    },
-    {
-      "id": "cluster_centre",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.12.2"
-    },
-    {
-      "id": "cluster_themes",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.19.11"
-    },
-    {
-      "id": "idrive_hud_widgets",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.15.10"
-    },
-    {
-      "id": "cluster_metrics",
-      "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "version": "0.9.22"
     },
     {
       "id": "ambient_config",
