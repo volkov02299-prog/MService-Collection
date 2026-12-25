@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "components": [
     {
       "id": "apm_airplay",
@@ -1559,6 +1559,25 @@
         "ID8"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "aref_startclimate",
+      "kind": "app",
+      "title": "Start Climate — климат при запуске",
+      "description": "Сохранение настроек климата при дистанционном запуске. Автоматическое применение отключено по умолчанию, включается отдельно пользователем; команда запуска двигателя не выполняется. Интерфейс EN, ID7.",
+      "author": "arefahmad",
+      "version": "0.7.0",
+      "artifact": {
+        "name": "aref_startclimate@0.7.0.tgz",
+        "size": 1457211,
+        "sha256": "c91542909980c10e735e786c5c73612ff46da7a8fb35fa55c835c70187eff467",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_startclimate%400.7.0.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1664,16 +1683,6 @@
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
-    },
-    {
-      "id": "aref_startclimate",
-      "kind": "app",
-      "title": "Start Climate",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
       ]
     },
     {

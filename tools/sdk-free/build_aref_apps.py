@@ -1,4 +1,4 @@
-"""Build only App Manager; no live MGU access."""
+"""Build reviewed Aref apps; no live MGU access."""
 import json,sys,subprocess,shutil,gzip,tarfile
 from pathlib import Path
 root=Path(__file__).resolve().parent/'aref'
@@ -6,7 +6,8 @@ ref='da911b2c12e21877843222da127636e5732db484'
 assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()==ref
 sys.path.insert(0,str(root/'kit/tools'))
 import build
-app='aref_apps'
+app=sys.argv[1] if len(sys.argv)>1 else 'aref_apps'
+assert app in ('aref_apps','aref_startclimate')
 spec=json.loads((root/'apps'/app/'app.json').read_text())
 assert not spec.get('assets')
 build.build(app,'en',sdk_free=True)

@@ -357,35 +357,6 @@
       ]
     },
     {
-      "id": "aref_startclimate",
-      "selectionId": "aref_startclimate",
-      "version": "0.7.0",
-      "title": "Start Climate",
-      "source": "arefahmad/idrive7-apps",
-      "ref": "da911b2c12e21877843222da127636e5732db484",
-      "license": "MIT",
-      "path": "apps/aref_startclimate",
-      "manifest": "app.json",
-      "build": {
-        "python": "kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "kit"
-        ]
-      },
-      "requires": {},
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
       "id": "active_sound_drive",
       "selectionId": "active_sound_drive",
       "version": "0.6.10",

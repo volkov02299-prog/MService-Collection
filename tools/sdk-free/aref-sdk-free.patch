@@ -1,3 +1,66 @@
+diff --git a/apps/aref_startclimate/app.json b/apps/aref_startclimate/app.json
+index 3780733..5e61dd4 100644
+--- a/apps/aref_startclimate/app.json
++++ b/apps/aref_startclimate/app.json
+@@ -278,9 +278,9 @@
+     },
+     {
+       "key": "apply_on_park",
+-      "label": "Put these back every time I park",
++      "label": "Enable automatic climate changes",
+       "type": "bool",
+-      "default": true,
++      "default": false,
+       "short": "Every park"
+     },
+     {
+diff --git a/apps/aref_startclimate/main.js b/apps/aref_startclimate/main.js
+index b25a2ee..0da950f 100644
+--- a/apps/aref_startclimate/main.js
++++ b/apps/aref_startclimate/main.js
+@@ -244,6 +244,7 @@ mgu.run({
+             note('temperature (' + why + ') ' + (t === want ? 'taken' : 'NOT taken') + ': car target ' + t + ', sent ' + want);
+         }), 6000);
+         function onStart(k) {
++            if (settings.get('apply_on_park') !== true) { note('automatic climate changes off'); return; }
+             note('start kind: ' + k.kind + ' (' + k.why + '), inside ' + insideF() + ', target ' + targetNow() + ', park functions ' + json(val('c2.statusAirConditionParkFunctions')).slice(0, 400));
+             if (k.kind === 'remote') {
+                 // the car refuses seat and wheel heat while nobody is in it (Dec 7-11: seats 0, wheel not available at
+@@ -287,7 +288,7 @@ mgu.run({
+             }
+             // driving off after a start: the driving temperature, unless the target isn't the warm-up one any more
+             // (he set his own)
+-            if (running && !droveOff && (d.speed || 0) > 8) {
++            if (settings.get('apply_on_park') === true && running && !droveOff && (d.speed || 0) > 8) {
+                 droveOff = true;
+                 const dt = Number(settings.get('drive_temp')) || 72;
+                 if (targetNow() === codeOf(tempF()) && dt !== tempF()) setTemp(dt, 'driving off').catch(() => {});
+@@ -300,6 +301,7 @@ mgu.run({
+         // at most, so the temperature goes first and Sync beside it (before 0.7.0 Sync went first, and the temperature
+         // could be cut off).
+         if (ctx.onShutdown) ctx.onShutdown(() => {
++            if (settings.get('apply_on_park') !== true) return null;
+             const d = car.data();
+             if ((d.rpm || 0) > 300 || !stopped() || settings.get('res') === 'off') { note('shutdown: engine running or moving, temperature left as is'); return null; }
+             return setTemp(tempF(), 'car off');
+@@ -310,7 +312,7 @@ mgu.run({
+         setInterval(guard('park', () => {
+             if (!parked()) { parkedSince = 0; appliedThisPark = false; return; }
+             if (!parkedSince) parkedSince = Date.now();
+-            if (!appliedThisPark && settings.get('apply_on_park') !== false && cm && Date.now() - parkedSince > PARK_HOLD_MS) {
++            if (!appliedThisPark && settings.get('apply_on_park') === true && cm && Date.now() - parkedSince > PARK_HOLD_MS) {
+                 appliedThisPark = true;
+                 apply('parked');
+             }
+@@ -419,7 +421,7 @@ mgu.run({
+ 
+             // row 2: when it applies, and save
+             const ry = ty + th + gap, rh = 96, bw = 300, hw = Math.round((w0 - bw - 2 * gap) / 2);
+-            const res = settings.get('res') || 'on', ap = settings.get('apply_on_park') !== false;
++            const res = settings.get('res') || 'on', ap = settings.get('apply_on_park') === true;
+             tile(cv, 'res', x0, ry, hw, rh, () => settings.set('res', res === 'on' ? 'off' : 'on'));
+             cv.text('Climate on remote start', x0 + 26, ry + 44, 26, C.text, B());
+             cv.text(res === 'on' ? 'Runs when you start it from the app' : res === 'off' ? 'Remote start runs no climate' : 'Left as the car has it', x0 + 26, ry + 76, 20, C.dim, M);
 diff --git a/kit/tools/build.py b/kit/tools/build.py
 index e70ad4c..ca25dbc 100644
 --- a/kit/tools/build.py

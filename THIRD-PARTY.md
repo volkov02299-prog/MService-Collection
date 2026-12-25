@@ -36,3 +36,5 @@ Battery & Electrical (MIT): https://github.com/DimonPrograms/dimonprograms-apps/
 
 
 0.3.1: ETA и Car Lyrics — MIT с авторскими уведомлениями, закреплённый источник Aref https://github.com/arefahmad/idrive7-apps/tree/9be9efb1f2fccfd9e145db428d3543d51044d783 ; App Manager — MIT https://github.com/arefahmad/idrive7-apps/tree/da911b2c12e21877843222da127636e5732db484 ; Flex Fuel — MIT https://github.com/alexpereap/pereaperformance-idrive7-apps/tree/d78239a80e047dbdf02331c13efeae89b9d4b2f9 ; Spotify — GPL-3.0-or-later https://github.com/hexlay/idrive7-custom-apps/tree/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01 ; eDrive — MIT, pinned DarkMuse above. Сохранены лицензии и исходники, сборочные изменения опубликованы. Диагностические базы с неподтверждённым правом распространения не включаются в дальнейшую исходную ветку.
+
+0.3.2: Start Climate 0.7.0 — MIT, https://github.com/arefahmad/idrive7-apps/tree/da911b2c12e21877843222da127636e5732db484 . Лицензия и сборочные правки опубликованы; автоприменение выключено по умолчанию.
