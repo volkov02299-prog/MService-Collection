@@ -1,0 +1,35 @@
+diff --git a/kit/tools/build.py b/kit/tools/build.py
+index e70ad4c..ca25dbc 100644
+--- a/kit/tools/build.py
++++ b/kit/tools/build.py
+@@ -675,7 +675,7 @@ def hub_spec(spec):
+     return spec
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     if spec.get('hub'):
+         spec = hub_spec(spec)
+@@ -687,7 +687,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     missing = fit_to_unit(manifest, spec)
+@@ -780,8 +781,9 @@ def build(app_id, language='en'):
+     if language == 'zh-CN':
+         locale['credit'] = zh_credit()['corner']
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'

@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "0.3.0",
+  "version": "0.3.1",
   "summary": {
     "author_release_reference": 14,
-    "package_built_offline": 25,
-    "source_tree_prepared": 14,
-    "held": 15
+    "package_built_offline": 31,
+    "source_tree_prepared": 5,
+    "held": 18
   },
   "validation": {
     "catalogUniqueIds": true,
     "dependencyCheck": "Declared minimum versions and platform overlap against catalog and official Store base; actual installed base versions, runtime ABI and car behavior unverified.",
     "officialBaseRequired": true,
-    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51654339343",
+    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51743083540",
     "vehicleTests": 0
   },
   "entries": [
@@ -20,8 +20,8 @@
       "title": "Диагностика ошибок",
       "selectedVersion": "2.15.10",
       "preparedVersion": "2.15.10",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Author build script explicitly identifies fault texts as BMW's; no redistribution permission confirmed for packed database. App code license is not the database license.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.18",
@@ -29,7 +29,7 @@
         "mgu-updater": "0.8.40"
       },
       "vehicleTested": false,
-      "remainingReview": "Check origin and redistribution permission of diagnostic text database before publishing a compiled package."
+      "licenseEvidence": "https://github.com/DarkMuse1/idrive7-apps-ru/blob/d50e8943916b64882b907e85c72d9dec8425cab3/kit/tools/dtc_tables.py"
     },
     {
       "id": "car_vitals",
@@ -56,15 +56,15 @@
       "title": "Живые данные",
       "selectedVersion": "1.2.20",
       "preparedVersion": "1.2.20",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Bundled SGBD-derived data originates from separately published diagnostics documentation without a confirmed redistribution grant. Do not republish until verified.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.18",
         "mgu-inputgate": "1.1.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Review redistribution rights of bundled SGBD-derived catalog and verify field mappings."
+      "licenseEvidence": "https://github.com/DarkMuse1/idrive7-apps-ru/blob/d50e8943916b64882b907e85c72d9dec8425cab3/apps/live_data/builtin/DME8FF_R.meta.json"
     },
     {
       "id": "service",
@@ -171,14 +171,24 @@
       "title": "eDrive",
       "selectedVersion": "2.11.24",
       "preparedVersion": "2.11.24",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream eDrive system, EV, background and history tests, 28 battery-control and 26 low-charge checks passed. Both auto drive-mode options default off. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
       "vehicleTested": false,
-      "remainingReview": "Battery control actions and signals vary by vehicle; need real vehicle confirmation before promoting."
+      "artifact": {
+        "name": "edrive@2.11.24.tgz",
+        "size": 2119819,
+        "sha256": "4eef363ca80aaf6823878874ebadcfc7a5f12cdd6fb6f09dae11518e489b66de",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/edrive%402.11.24.tgz"
+      },
+      "license": "MIT",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
     },
     {
       "id": "dimon_battery",
@@ -225,15 +235,24 @@
       "title": "Состав топлива",
       "selectedVersion": "1.6.0",
       "preparedVersion": "1.6.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream protocol, poller, filters, calculator, screen and main tests passed; SDK-free ID7 permissions profile only. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Custom diagnostics depend on DME/MHD firmware and dynamic identifier support; require compatibility check."
+      "artifact": {
+        "name": "perea_mhd_flex@1.6.0.tgz",
+        "size": 1173530,
+        "sha256": "75ebc5acb178590de1c5d2222449113ba6737146390bf0a939cc66e016308274",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/perea_mhd_flex%401.6.0.tgz"
+      },
+      "license": "MIT",
+      "mguHmi": [
+        "ID7"
+      ]
     },
     {
       "id": "adas_feature_probe",
@@ -782,23 +801,32 @@
       "title": "Spotify Connect",
       "selectedVersion": "2.0.0",
       "preparedVersion": "2.0.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. 18 synthetic Spotify client tests, auth-file tests and strict TLS refusal checks passed offline. Real account, network and playback not tested. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Review phone token pairing and TLS date verification; no account or internet test performed."
+      "artifact": {
+        "name": "spotify@2.0.0.tgz",
+        "size": 949350,
+        "sha256": "9bb83b2476419a66898544071cb6d57c00439a152f86263d6b169d65c47a9b55",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/spotify%402.0.0.tgz"
+      },
+      "license": "GPL-3.0-or-later",
+      "mguHmi": [
+        "ID7"
+      ]
     },
     {
       "id": "aref_carlyrics",
       "title": "Тексты песен",
       "selectedVersion": "0.25.28",
       "preparedVersion": "0.25.28",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. 19 upstream mock client and artwork tests, trim and offload tests passed; no actual song/audio fetched. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -806,7 +834,16 @@
         "cluster-render": "0.8.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Requires compatible cluster renderer and online/phone behavior review."
+      "artifact": {
+        "name": "aref_carlyrics@0.25.28.tgz",
+        "size": 1923196,
+        "sha256": "d443690a6394f30696899ccf6d8d27da0cee800d1fce015b36bd0e8e5408c730",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carlyrics%400.25.28.tgz"
+      },
+      "license": "MIT",
+      "mguHmi": [
+        "ID7"
+      ]
     },
     {
       "id": "mgu_browser",
@@ -917,8 +954,8 @@
       "title": "Время прибытия",
       "selectedVersion": "1.39.35",
       "preparedVersion": "1.39.35",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream ETA partial redraw and backdrop zoom tests passed; stored overlay default off. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -926,7 +963,16 @@
         "cluster-render": "0.8.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Requires compatible cluster renderer and navigation/phone behavior review."
+      "artifact": {
+        "name": "aref_eta@1.39.35.tgz",
+        "size": 2198911,
+        "sha256": "6de009dc837d7506cc4106fa043283f31696216a2b21c3dfba8219efb7a013dd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_eta%401.39.35.tgz"
+      },
+      "license": "MIT",
+      "mguHmi": [
+        "ID7"
+      ]
     },
     {
       "id": "cluster_nav_card",
@@ -1010,12 +1056,21 @@
       "title": "App Manager",
       "selectedVersion": "0.1.8",
       "preparedVersion": "0.1.8",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Mock memory list rendered; no stop calls issued, actual app mapping requires vehicle-specific data. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "arefahmad/idrive7-apps",
       "declaredRequires": {},
       "vehicleTested": false,
-      "remainingReview": "Needs per-vehicle application UID/name mapping to safely close allowed Store apps."
+      "artifact": {
+        "name": "aref_apps@0.1.8.tgz",
+        "size": 1442560,
+        "sha256": "9191d8a485c41b411034576d52a359fdf889cf0b4ace29ac43b5a54c8d9b2931",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_apps%400.1.8.tgz"
+      },
+      "license": "MIT",
+      "mguHmi": [
+        "ID7"
+      ]
     },
     {
       "id": "localsend",
@@ -1035,8 +1090,8 @@
       "title": "M-Copilot",
       "selectedVersion": "2.0.0",
       "preparedVersion": "2.0.0",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Bundled fault database rights unconfirmed; online account/data processing also requires review.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -1044,7 +1099,7 @@
         "mgu-updater": "0.8.40"
       },
       "vehicleTested": false,
-      "remainingReview": "Review fault text database redistribution, external data processing and token pairing."
+      "licenseEvidence": "https://github.com/hexlay/idrive7-custom-apps/tree/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01"
     },
     {
       "id": "marku_x3_trips",

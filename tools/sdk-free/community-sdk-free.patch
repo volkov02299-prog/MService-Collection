@@ -1,3 +1,101 @@
+diff --git a/third_party/community/core/hexlay-custom/apps/spotify/api.js b/third_party/community/core/hexlay-custom/apps/spotify/api.js
+index 1be4277..72bc10c 100644
+--- a/third_party/community/core/hexlay-custom/apps/spotify/api.js
++++ b/third_party/community/core/hexlay-custom/apps/spotify/api.js
+@@ -269,8 +269,8 @@ class SpotifyClient {
+                         path: '/',
+                         method: 'HEAD',
+                         timeout: 3500,
+-                        // reachability probe only: a HEAD with no credentials, so any certificate will do
+-                        rejectUnauthorized: false
++                        // reachability probe: require a valid certificate too
++                        rejectUnauthorized: true
+                     }, (res) => {
+                         res.resume();
+                         resolve(true);
+diff --git a/third_party/community/core/hexlay-custom/kit/runtime/tls_dates.js b/third_party/community/core/hexlay-custom/kit/runtime/tls_dates.js
+index 5f61174..b9033fc 100644
+--- a/third_party/community/core/hexlay-custom/kit/runtime/tls_dates.js
++++ b/third_party/community/core/hexlay-custom/kit/runtime/tls_dates.js
+@@ -56,20 +56,7 @@ function refusedButForDates(sock, host, ca) {
+ 
+ /* Why sock may not be used; null when its certificate checks out (dates aside). */
+ function refusal(sock, host, ca) {
+-    if (sock.authorized) {
+-        return null;
+-    }
+-    const code = sock.authorizationError;
+-    if (DATE_ERRORS.indexOf(code) < 0) {
+-        return String(code || 'unverified certificate');
+-    }
+-    let why;
+-    try {
+-        why = refusedButForDates(sock, host, ca);
+-    } catch (e) {
+-        why = e.message;
+-    }
+-    return why ? `${code}, and ${why}` : null;
++    return sock.authorized ? null : String(sock.authorizationError || 'unverified certificate');
+ }
+ 
+ function connect(options, cb) {
+@@ -81,7 +68,7 @@ function connect(options, cb) {
+         servername: options.servername || (net.isIP(host) ? undefined : host),
+         ca: options.ca || undefined,
+         // checked below, before anything is written
+-        rejectUnauthorized: false
++        rejectUnauthorized: true
+     }, () => {
+         if (done) return;
+         const why = refusal(sock, host, options.ca);
+diff --git a/third_party/community/core/hexlay-custom/kit/runtime/uplink.js b/third_party/community/core/hexlay-custom/kit/runtime/uplink.js
+index 08887b7..9b58c15 100644
+--- a/third_party/community/core/hexlay-custom/kit/runtime/uplink.js
++++ b/third_party/community/core/hexlay-custom/kit/runtime/uplink.js
+@@ -169,7 +169,7 @@ function probe(host, timeoutMs) {
+         const done = (v) => { if (!settled) { settled = true; resolve(v); } };
+         let req;
+         try {
+-            req = https.request({ hostname: host, port: 443, path: '/', method: 'HEAD', timeout: timeoutMs, rejectUnauthorized: false }, (res) => { res.resume(); done(true); });
++            req = https.request({ hostname: host, port: 443, path: '/', method: 'HEAD', timeout: timeoutMs, rejectUnauthorized: true }, (res) => { res.resume(); done(true); });
+         } catch (e) { return done(false); }
+         req.on('error', () => done(false));
+         req.on('timeout', () => { req.abort(); done(false); });
+diff --git a/third_party/community/core/hexlay-custom/kit/tools/build.py b/third_party/community/core/hexlay-custom/kit/tools/build.py
+index edce4cb..ceb6bf4 100644
+--- a/third_party/community/core/hexlay-custom/kit/tools/build.py
++++ b/third_party/community/core/hexlay-custom/kit/tools/build.py
+@@ -467,7 +467,7 @@ def build_start_widget(spec, app_id, icon_src, out):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     spec = localize_spec(spec, language)
+     spec.setdefault('id', app_id)
+@@ -477,7 +477,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     # built on the head unit (MGU Store): leave out what this firmware's catalog lacks
+@@ -570,8 +571,9 @@ def build(app_id, language='en'):
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+     if unit_missing:   # logged by kit/runtime/mgu.js when the app starts
+         json.dump(unit_missing, open(os.path.join(src, 'javascript', 'kit', 'missing-interfaces.json'), 'w', encoding='utf-8', newline='\n'), indent=1)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
 diff --git a/third_party/community/core/hexlay-monitor/kit/tools/build.py b/third_party/community/core/hexlay-monitor/kit/tools/build.py
 index 943db86..58e0579 100644
 --- a/third_party/community/core/hexlay-monitor/kit/tools/build.py
@@ -68,6 +166,19 @@ index 6de1bef..531aa64 100644
  
      # --- rhmiData: package format (inside source/) and installed format ---
      icon = spec['id'] + '_icon.png'
+diff --git a/third_party/community/utility/aref/apps/aref_eta/eta/strip.js b/third_party/community/utility/aref/apps/aref_eta/eta/strip.js
+index 5cab38b..f12f6db 100644
+--- a/third_party/community/utility/aref/apps/aref_eta/eta/strip.js
++++ b/third_party/community/utility/aref/apps/aref_eta/eta/strip.js
+@@ -47,7 +47,7 @@ const SLOT = require('./slot');
+ const IW = LOOK.IW, IH = LOOK.IH;         // the image; the rect on the cluster scales it (bilinear)
+ const PREVIEW_MS = 30000;
+ const MAP_WAIT_MS = 3000;            // longest the ETA waits for the cluster's map to come up
+-const DEF = { on: true, x: 968, y: 668, scale: 1 };   // x, y: the picture's centre on the cluster (px), where BMW's street name sits (measured on a G-series cluster photo); scale of IW x IH
++const DEF = { on: false, x: 968, y: 668, scale: 1 };   // x, y: the picture's centre on the cluster (px), where BMW's street name sits (measured on a G-series cluster photo); scale of IW x IH
+ // the island, on Waze on cluster's map target (1088 x 480, under the bezel's camera notch on a G22): its centre x and
+ // top y there. On the panel it covered BMW's own cluster widgets (music, trip computer: one cluster slot), and the
+ // panel's top ~110 px sit under the notch (Aref's photos, Nov 12: visible from panel y 144 = map y ~24)
 diff --git a/third_party/community/utility/aref/kit/tools/build.py b/third_party/community/utility/aref/kit/tools/build.py
 index ca442d0..6f33282 100644
 --- a/third_party/community/utility/aref/kit/tools/build.py
@@ -95,6 +206,45 @@ index ca442d0..6f33282 100644
      if language == 'zh-CN':
          locale['credit'] = zh_credit()['corner']
      json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
+diff --git a/third_party/community/utility/perea/kit/tools/build.py b/third_party/community/utility/perea/kit/tools/build.py
+index 16901c0..2afa0ca 100644
+--- a/third_party/community/utility/perea/kit/tools/build.py
++++ b/third_party/community/utility/perea/kit/tools/build.py
+@@ -667,10 +667,10 @@ def build_start_widget(spec, app_id, icon_src, out, pkg_out=None):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en', preview_only=False, hmi=None):
++def build(app_id, language='en', preview_only=False, hmi=None, sdk_free=False):
+     language = normalize_language(language)
+     hmi, hmi_why = target_hmi(hmi)
+-    if not preview_only and not all(os.path.isfile(os.path.join(SDK, name)) for name in ('index.js', 'package.json')):
++    if not preview_only and not sdk_free and not all(os.path.isfile(os.path.join(SDK, name)) for name in ('index.js', 'package.json')):
+         raise SystemExit('BMW oap-sdk is missing. Extract it from your own head unit with kit/tools/extract_sdk.js, '
+                          'or use --preview-only for an offline preview (no installable package).')
+     adir = os.path.join(APPS, app_id)
+@@ -685,7 +685,8 @@ def build(app_id, language='en', preview_only=False, hmi=None):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)), hmi)
+     # iDrive 7: what this unit's interface catalog lacks comes out of the manifest, or BMW's installer refuses the
+@@ -798,8 +799,9 @@ def build(app_id, language='en', preview_only=False, hmi=None):
+         print('%s %s: offline preview in %s (NO SDK, NOT INSTALLABLE)' % (app_id, ver, stage))
+         return
+     print('  build target: %s (%s%s)' % (hmi, hmi_why, ', oap-sdk ' + sdk_version() if sdk_version() else ''))
 -    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
 -    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
 +    if not sdk_free:
@@ -139,7 +289,7 @@ index 60eecb4..ce39499 100644
      # --- rhmiData: package format (inside source/) and installed format ---
      icon = spec['id'] + '_icon.png'
 diff --git a/tools/community/core/build.py b/tools/community/core/build.py
-index a32dcc4..2ef3abc 100644
+index a32dcc4..f83057d 100644
 --- a/tools/community/core/build.py
 +++ b/tools/community/core/build.py
 @@ -36,6 +36,7 @@ def main():
@@ -150,12 +300,12 @@ index a32dcc4..2ef3abc 100644
      args = parser.parse_args()
      provider = PROVIDERS[args.app]
      source = ROOT / 'third_party/community/core' / provider
-@@ -54,13 +55,22 @@ def main():
+@@ -54,13 +55,24 @@ def main():
      author.APPS = str(source / 'apps')
      author.SDK = str(Path(args.sdk).resolve())
      author.DIST = str(Path(args.dist).resolve())
 -    author.build(args.app, 'en')
-+    if args.app in ('sys_monitor','dpf_monitor','gif_home') and args.sdk_free:
++    if args.app in ('sys_monitor','dpf_monitor','gif_home','spotify') and args.sdk_free:
 +        author.build(args.app, 'en', sdk_free=True)
 +    else:
 +        author.build(args.app, 'en')
@@ -171,14 +321,16 @@ index a32dcc4..2ef3abc 100644
 +        package.update(mguHmi=['ID7'], requires={'idrive7-renderd':'2.1.6','mgu-inputgate':'1.0.0'})
 +    if args.app == 'gif_home' and args.sdk_free:
 +        package.update(mguHmi=['ID7'], requires={'mgu-gif-net':'0.1.0'})
++    if args.app == 'spotify' and args.sdk_free:
++        package.update(license='GPL-3.0-or-later',mguHmi=['ID7'],requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0'},mguInternet=True)
      if provider == 'namelsmissing':
          # README licenses this author's work GPL-3.0-only; the generic kit
          # otherwise emits UNLICENSED because app.json omits this metadata.
 diff --git a/tools/community/utility/build.py b/tools/community/utility/build.py
-index fa3a1e5..224e4b6 100644
+index fa3a1e5..c638570 100644
 --- a/tools/community/utility/build.py
 +++ b/tools/community/utility/build.py
-@@ -33,13 +33,17 @@ def main():
+@@ -33,13 +33,19 @@ def main():
      p.add_argument('app', choices=sorted(PROVIDERS))
      p.add_argument('--sdk', default=str(ROOT / 'oap-sdk'))
      p.add_argument('--dist', default=str(ROOT / 'dist'))
@@ -190,21 +342,27 @@ index fa3a1e5..224e4b6 100644
      author.SDK = str(Path(a.sdk).resolve())
      author.DIST = str(Path(a.dist).resolve())
 -    author.build(a.app, 'en')
-+    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs'):
++    if a.sdk_free and a.app == 'perea_mhd_flex':
++        author.build(a.app,'en',hmi='ID7',sdk_free=True)
++    elif a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs','aref_eta','aref_carlyrics'):
 +        author.build(a.app, 'en', sdk_free=True)
 +    else:
 +        author.build(a.app, 'en')
      stage = Path(author.DIST) / a.app
      js = stage / 'source/javascript'
      entry = js / 'app.js'
-@@ -70,6 +74,21 @@ def main():
+@@ -70,6 +76,25 @@ def main():
      import auto_language
      auto_language.configure_author_stage(author, a.app, spec, HERE / 'locales',
          {'cyrillic':fonts / 'assets/bimmer-kit/cyrillic-ru.json'})
-+    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs'):
++    if a.sdk_free and a.app in ('aref_carcare','aref_carwatch','adam_carlogs','aref_eta','aref_carlyrics','perea_mhd_flex'):
 +        package = stage / 'source/package.json'
 +        data = json.loads(package.read_text())
 +        data.update(license='MIT',mguHmi=['ID7'],requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0'})
++        if a.app in ('aref_eta','aref_carlyrics'):
++            data['requires']['cluster-render']='0.8.0'
++            data['mguInternet']=True
++            data['author']='Aref'
 +        if a.app == 'adam_carlogs':
 +            data.update(license='GPL-3.0-or-later',author='pinguinooo')
 +            data['requires']['adam-carlogs-d']='0.2.0'

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "components": [
     {
       "id": "apm_airplay",
@@ -1428,6 +1428,137 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "aref_eta",
+      "kind": "app",
+      "title": "ETA — время прибытия",
+      "description": "Время прибытия и навигационные данные CarPlay, доп. панель HUD/приборки. Наложение выключено по умолчанию; проверить на стоянке, маршрутные и медиа-данные не передавать без согласия.",
+      "author": "Aref / DarkMuse1",
+      "version": "1.39.35",
+      "artifact": {
+        "name": "aref_eta@1.39.35.tgz",
+        "size": 2198911,
+        "sha256": "6de009dc837d7506cc4106fa043283f31696216a2b21c3dfba8219efb7a013dd",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_eta%401.39.35.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "aref_carlyrics",
+      "kind": "app",
+      "title": "Car Lyrics",
+      "description": "Текст текущего трека из музыкального сервиса и обложка, без копирования звука; требуется интернет. HUD-текст выключен по умолчанию. Сторонний перевод требует собственной настройки, не включён.",
+      "author": "Aref / DarkMuse1",
+      "version": "0.25.28",
+      "artifact": {
+        "name": "aref_carlyrics@0.25.28.tgz",
+        "size": 1923196,
+        "sha256": "d443690a6394f30696899ccf6d8d27da0cee800d1fce015b36bd0e8e5408c730",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_carlyrics%400.25.28.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.8.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "aref_apps",
+      "kind": "app",
+      "title": "Менеджер приложений",
+      "description": "Монитор памяти/CPU приложений. Закрытие доступно только при наличии корректной карты UID установленных Store-приложений; неизвестные приложения и штатные функции заблокированы. Карта конкретной машины не включена, интерфейс английский.",
+      "author": "Aref",
+      "version": "0.1.8",
+      "artifact": {
+        "name": "aref_apps@0.1.8.tgz",
+        "size": 1442560,
+        "sha256": "9191d8a485c41b411034576d52a359fdf889cf0b4ace29ac43b5a54c8d9b2931",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/aref_apps%400.1.8.tgz"
+      },
+      "requires": {},
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "perea_mhd_flex",
+      "kind": "app",
+      "title": "Flex Fuel — состав топлива",
+      "description": "Показания этанола и расчёт смеси для поддерживаемых DME/MHD. Запросы диагностических идентификаторов зависят от прошивки; этот пакет собран только для ID7. Не калибрует двигатель.",
+      "author": "Alex Perea / DarkMuse1",
+      "version": "1.6.0",
+      "artifact": {
+        "name": "perea_mhd_flex@1.6.0.tgz",
+        "size": 1173530,
+        "sha256": "75ebc5acb178590de1c5d2222449113ba6737146390bf0a939cc66e016308274",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/perea_mhd_flex%401.6.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "spotify",
+      "kind": "app",
+      "title": "Spotify Connect",
+      "description": "Управление своим Spotify Connect и библиотекой через официальное подключение. Нужен интернет, разрешённая учётная запись и правильная дата MGU; проверка TLS строгая. Нет встроенной музыки или учётных данных.",
+      "author": "hexlay / DarkMuse1",
+      "version": "2.0.0",
+      "artifact": {
+        "name": "spotify@2.0.0.tgz",
+        "size": 949350,
+        "sha256": "9bb83b2476419a66898544071cb6d57c00439a152f86263d6b169d65c47a9b55",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/spotify%402.0.0.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "edrive",
+      "kind": "app",
+      "title": "eDrive — гибрид / электромобиль",
+      "description": "Показания зарядки, рекуперации, расхода и состояния батареи. Опции автоматического выбора режима Battery Control / Sport выключены по умолчанию; проверить совместимость на стоянке.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "2.11.24",
+      "artifact": {
+        "name": "edrive@2.11.24.tgz",
+        "size": 2119819,
+        "sha256": "4eef363ca80aaf6823878874ebadcfc7a5f12cdd6fb6f09dae11518e489b66de",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/edrive%402.11.24.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1435,8 +1566,8 @@
       "id": "dtc_scanner",
       "kind": "app",
       "title": "Диагностика ошибок",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
+      "description": "Лицензия кода отдельно от базы данных; пакет не перепубликуется до проверки.",
+      "status": "Права на диагностические данные пока не подтверждены.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -1446,30 +1577,8 @@
       "id": "live_data",
       "kind": "app",
       "title": "Живые данные",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "edrive",
-      "kind": "app",
-      "title": "eDrive",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "perea_mhd_flex",
-      "kind": "app",
-      "title": "Состав топлива",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
+      "description": "Лицензия кода отдельно от базы данных; пакет не перепубликуется до проверки.",
+      "status": "Права на диагностические данные пока не подтверждены.",
       "mguHmi": [
         "ID7",
         "ID8"
@@ -1598,26 +1707,6 @@
       ]
     },
     {
-      "id": "spotify",
-      "kind": "app",
-      "title": "Spotify Connect",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "aref_carlyrics",
-      "kind": "app",
-      "title": "Тексты песен",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
       "id": "iteriodev_turnview",
       "kind": "app",
       "title": "Turn View",
@@ -1634,16 +1723,6 @@
       "title": "Side View",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "aref_eta",
-      "kind": "app",
-      "title": "Время прибытия",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
         "ID7"
       ]
@@ -1674,21 +1753,11 @@
       "status": "Проверка пакета и зависимостей."
     },
     {
-      "id": "aref_apps",
-      "kind": "app",
-      "title": "App Manager",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
       "id": "m_copilot",
       "kind": "app",
       "title": "M-Copilot",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
+      "description": "Лицензия кода отдельно от базы данных; пакет не перепубликуется до проверки.",
+      "status": "Права на диагностические данные пока не подтверждены.",
       "mguHmi": [
         "ID7"
       ]

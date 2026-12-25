@@ -7,7 +7,7 @@ import build as author
 import localize,auto_language
 localize.package_version=lambda version,language:version
 author.discover_hmi_locales=lambda:{}
-allowed={'car_vitals','warmup','gforce','zf8hp','draggy','dyno','brake_test','service','redline'}
+allowed={'car_vitals','warmup','gforce','zf8hp','draggy','dyno','brake_test','service','redline','edrive'}
 for app in sys.argv[1:]:
     assert app in allowed
     spec=json.loads((root/'apps'/app/'app.json').read_text())

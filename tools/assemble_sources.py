@@ -26,6 +26,8 @@ def copy_item(srcroot, outroot, rel):
         if not f.is_file(): continue
         r=f.relative_to(srcroot); parts=r.parts
         if any(x in (".git","node_modules","oap-sdk","__pycache__") for x in parts): continue
+        # Diagnostic text databases are separate from the software license; never mirror unverified data.
+        if r.name in ("dtc_db.pack","diagnostic_i18n.pack") or r.name.startswith("diagnostic-full"): continue
         if f.suffix.lower() in (".tgz",".mgu",".zip",".gz",".exe",".dll",".mp3",".flac",".wav",".mp4",".mkv",".wad",".rom",".iso"): continue
         if f.stat().st_size>45*1024*1024: raise ValueError(f"Large file requires review: {r}")
         dst=outroot/r; dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(f,dst)

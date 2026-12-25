@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('fs'),path=require('path'),assert=require('assert');
+const {headUnit}=require('./darkmuse/third_party/bimmer-lab/kit/tools/hu-stub.js');
+const out=path.resolve(__dirname,'aref-apps-preview');fs.mkdirSync(out,{recursive:true});
+let frames=0,errors=[],calls=[];
+const hu=headUnit(path.resolve(__dirname,'aref/dist/aref_apps'),{dataDir:out,fresh:true,log:{info(){},warn(){},error(e){errors.push(String(e));},debug(){}},image:async(name,cv)=>{const b=Buffer.isBuffer(cv)?cv:cv.png();fs.writeFileSync(path.join(out,name+'-'+frames+'.png'),b);frames++}});
+hu.ctx.signals.proxy=async()=>({});
+hu.ctx.signals.call=async(p,m,args)=>{calls.push(m);if(m==='getMemoryAndCPUStatus')return{memCPUAppList:[{appHandle:101,memory:50000,cpuUsage:2},{appHandle:102,memory:30000,cpuUsage:1}]};throw Error('unexpected mock call '+m)};
+hu.start();
+setTimeout(async()=>{try{await hu.loopFn();assert(frames>0);assert(calls.includes('getMemoryAndCPUStatus'));assert(!calls.includes('stopApp'));console.log('App Manager mock list: frames '+frames+'; no stop calls; errors '+errors.join('; '));process.exit(0)}catch(e){console.error(e);process.exit(1)}},1800);

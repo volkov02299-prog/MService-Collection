@@ -49,8 +49,9 @@
         "ID8"
       ],
       "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
+      "reason": "diagnostic_database_rights",
+      "unresolvedDependencies": [],
+      "licenseEvidence": "https://github.com/DarkMuse1/idrive7-apps-ru/blob/d50e8943916b64882b907e85c72d9dec8425cab3/kit/tools/dtc_tables.py"
     },
     {
       "id": "live_data",
@@ -99,98 +100,9 @@
         "ID8"
       ],
       "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
-      "id": "edrive",
-      "selectionId": "edrive",
-      "version": "2.11.24",
-      "title": "eDrive",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "apps/edrive",
-      "manifest": "app.json",
-      "build": {
-        "python": "tools/build_official_ru.py",
-        "args": [
-          "{id}",
-          "--language",
-          "auto"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "network": [
-          "doom"
-        ],
-        "shared": [
-          "kit/runtime",
-          "kit/platform",
-          "kit/localization",
-          "kit/tools/build.py",
-          "kit/tools/pack_data.py",
-          "kit/tools/localize.py",
-          "kit/tools/build_diagnostic_ru.py",
-          "kit/tools/build_diagnostic_zh.py",
-          "kit/tools/locale-revisions.json",
-          "kit/tools/oapgen",
-          "oap-sdk",
-          "tools/build_official_ru.py",
-          "tools/auto-language"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.15"
-      },
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
-      "id": "perea_mhd_flex",
-      "selectionId": "perea_mhd_flex",
-      "version": "1.6.0",
-      "title": "Состав топлива",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "third_party/community/utility/perea/apps/perea_mhd_flex",
-      "manifest": "app.json",
-      "build": {
-        "python": "tools/community/utility/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "third_party/community/utility/perea/kit",
-          "tools/community/utility",
-          "tools/auto-language",
-          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
-          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
-          "oap-sdk",
-          "third_party/community/utility/perea/LICENSE",
-          "third_party/community/utility/perea/NOTICE.zh-CN.md",
-          "third_party/community/utility/perea/THIRD_PARTY_NOTICES.md"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
+      "reason": "diagnostic_catalog_rights",
+      "unresolvedDependencies": [],
+      "licenseEvidence": "https://github.com/DarkMuse1/idrive7-apps-ru/blob/d50e8943916b64882b907e85c72d9dec8425cab3/apps/live_data/builtin/DME8FF_R.meta.json"
     },
     {
       "id": "adas_feature_probe",
@@ -560,82 +472,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "spotify",
-      "selectionId": "spotify",
-      "version": "2.0.0",
-      "title": "Spotify Connect",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "third_party/community/core/hexlay-custom/apps/spotify",
-      "manifest": "app.json",
-      "build": {
-        "python": "tools/community/core/build.py",
-        "args": [
-          "{id}",
-          "--language",
-          "auto"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "tools/community/core",
-          "tools/auto-language",
-          "third_party/community/core/hexlay-custom",
-          "oap-sdk"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
-      "id": "aref_carlyrics",
-      "selectionId": "aref_carlyrics",
-      "version": "0.25.28",
-      "title": "Тексты песен",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "third_party/community/utility/aref/apps/aref_carlyrics",
-      "manifest": "app.json",
-      "build": {
-        "python": "tools/community/utility/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "third_party/community/utility/aref/kit",
-          "tools/community/utility",
-          "tools/auto-language",
-          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
-          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
-          "oap-sdk",
-          "third_party/community/utility/aref/LICENSE"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0",
-        "cluster-render": "0.8.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
       "id": "iteriodev_turnview",
       "selectionId": "iteriodev_turnview",
       "version": "1.7.4",
@@ -691,46 +527,6 @@
       "unresolvedDependencies": [
         "amn-sideview-cam"
       ]
-    },
-    {
-      "id": "aref_eta",
-      "selectionId": "aref_eta",
-      "version": "1.39.35",
-      "title": "Время прибытия",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "third_party/community/utility/aref/apps/aref_eta",
-      "manifest": "app.json",
-      "build": {
-        "python": "tools/community/utility/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "third_party/community/utility/aref/kit",
-          "tools/community/utility",
-          "tools/auto-language",
-          "tools/source-apps/localization/assets/bimmer-kit/cyrillic-ru.json",
-          "tools/community/utility/fonts/LICENSE-UbuntuFont.txt",
-          "oap-sdk",
-          "third_party/community/utility/aref/LICENSE",
-          "third_party/community/utility/aref/apps/aref_carlyrics"
-        ]
-      },
-      "requires": {
-        "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0",
-        "cluster-render": "0.8.0"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
     },
     {
       "id": "cluster_nav_card",
@@ -811,35 +607,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "aref_apps",
-      "selectionId": "aref_apps",
-      "version": "0.1.8",
-      "title": "App Manager",
-      "source": "arefahmad/idrive7-apps",
-      "ref": "da911b2c12e21877843222da127636e5732db484",
-      "license": "MIT",
-      "path": "apps/aref_apps",
-      "manifest": "app.json",
-      "build": {
-        "python": "kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "oap-sdk",
-        "output": "dist/{id}@{version}.tgz",
-        "shared": [
-          "kit"
-        ]
-      },
-      "requires": {},
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
-    },
-    {
       "id": "m_copilot",
       "selectionId": "m_copilot",
       "version": "2.0.0",
@@ -874,8 +641,9 @@
         "ID7"
       ],
       "icon": "icon.png",
-      "reason": null,
-      "unresolvedDependencies": []
+      "reason": "diagnostic_database_rights",
+      "unresolvedDependencies": [],
+      "licenseEvidence": "https://github.com/hexlay/idrive7-custom-apps/tree/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01"
     },
     {
       "id": "doom",
