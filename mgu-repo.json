@@ -112,38 +112,6 @@
         "ID7"
       ],
       "icon": "icon.png"
-    },
-    {
-      "id": "cluster_nav_card",
-      "kind": "app",
-      "path": "upstream/tjmodsss--tjm-apps-c32e31765b88/apps/cluster_nav_card",
-      "manifest": "app.json",
-      "title": "TJM Nav Card",
-      "build": {
-        "python": "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/tjmodsss--tjm-apps-c32e31765b88/oap-sdk",
-        "output": "upstream/tjmodsss--tjm-apps-c32e31765b88/dist/{id}@{version}.tgz",
-        "network": [
-          "doom"
-        ],
-        "shared": [
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/runtime",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/platform",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/localization",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/build.py",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/pack_data.py",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/localize.py",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/locale-revisions.json",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/kit/tools/oapgen",
-          "upstream/tjmodsss--tjm-apps-c32e31765b88/oap-sdk"
-        ]
-      },
-      "requires": {},
-      "uninstallable": true,
-      "icon": "icon.png"
     }
   ]
 }

@@ -56,6 +56,11 @@
       "reason": "build_layout_review"
     },
     {
+      "id": "cluster_nav_card",
+      "status": "held",
+      "reason": "runtime_dependency_profile_unverified"
+    },
+    {
       "id": "oap-driverecorder-next",
       "status": "held",
       "reason": "license_review"
@@ -99,11 +104,6 @@
       "id": "exhaust_flap",
       "status": "source_tree_prepared",
       "version": "1.4.0"
-    },
-    {
-      "id": "cluster_nav_card",
-      "status": "source_tree_prepared",
-      "version": "0.9.2"
     }
   ],
   "provenance": [
@@ -124,12 +124,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "1.4.0"
-    },
-    {
-      "id": "cluster_nav_card",
-      "source": "https://github.com/tjmodsss/tjm-apps/tree/c32e31765b8894959179f8067f34ecff729d7bf2",
-      "license": "MIT",
-      "version": "0.9.2"
     }
   ]
 }
