@@ -1,4 +1,4 @@
-"""Generate SDK-free Store archives for the reviewed read-only apps."""
+"""Generate SDK-free Store archives for the reviewed apps."""
 import json, sys, os, shutil, tarfile, gzip
 from pathlib import Path
 root=Path(__file__).resolve().parent/'darkmuse'
@@ -7,7 +7,7 @@ import build as author
 import localize,auto_language
 localize.package_version=lambda version,language:version
 author.discover_hmi_locales=lambda:{}
-allowed={'car_vitals','warmup','gforce','zf8hp','draggy','dyno','brake_test'}
+allowed={'car_vitals','warmup','gforce','zf8hp','draggy','dyno','brake_test','service','redline'}
 for app in sys.argv[1:]:
     assert app in allowed
     spec=json.loads((root/'apps'/app/'app.json').read_text())

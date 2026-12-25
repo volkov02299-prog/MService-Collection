@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('fs'),path=require('path'),assert=require('assert');
+const root=path.resolve(__dirname,'darkmuse');
+const {headUnit}=require(path.join(root,'third_party/bimmer-lab/kit/tools/hu-stub.js'));
+const app=process.argv[2];assert(['cluster_themes','idrive_hud_widgets'].includes(app));
+const out=path.resolve(__dirname,'bimmer-preview',app);fs.mkdirSync(out,{recursive:true});
+let frames=0,errors=[];const log={info(){},warn(){},error(e){errors.push(String(e));},debug(){}};
+const hu=headUnit(path.join(root,'dist',app),{dataDir:out,fresh:true,log,image:async(name,cv)=>{const b=Buffer.isBuffer(cv)?cv:cv.png();fs.writeFileSync(path.join(out,name+'-'+frames+'.png'),b);frames++}});
+assert.strictEqual(hu.settings.get('autoStart'),false);
+hu.start();
+setTimeout(async()=>{try{await hu.loopFn();assert(frames>0,'no mock HMI frame');console.log(app+' mock HMI frame(s): '+frames+'; errors: '+errors.join('; '));process.exit(0)}catch(e){console.error(e);process.exit(1)}},1800);

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "components": [
     {
       "id": "apm_airplay",
@@ -1295,6 +1295,139 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "service",
+      "kind": "app",
+      "title": "Обслуживание BMW",
+      "description": "Сроки ТО, данные двигателя и собственный журнал. Сброс тормозной жидкости и Vehicle Check выключен по умолчанию; только после фактического обслуживания, на стоянке и на совместимой машине.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "1.7.11",
+      "artifact": {
+        "name": "service@1.7.11.tgz",
+        "size": 2057535,
+        "sha256": "c237a2a9da3f7d053926417ec0d70a5eb0b2b2ef30cb79ad0c3f9b34284d2c19",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/service%401.7.11.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "redline",
+      "kind": "app",
+      "title": "Redline",
+      "description": "Тахометр, передача, подсказки переключения и статистика; HUD выключен по умолчанию. Проверять совместимость экрана на стоянке; не считать подсказки штатными ограничителями двигателя.",
+      "author": "cauliflowermossgrape / DarkMuse1",
+      "version": "2.1.35",
+      "artifact": {
+        "name": "redline@2.1.35.tgz",
+        "size": 2449521,
+        "sha256": "3e6957554c10550d74a566d99c28ca34dc2c685f52e5238a4a24472e27b61304",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/redline%402.1.35.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "owner_cluster_control",
+      "kind": "app",
+      "title": "Редактор макета Cluster",
+      "description": "Русский редактор композиции, давление шин и параметры двигателя. Часть виджетов и источников ещё на этапе демонстрации; реальная комбинация приборов не проверена.",
+      "author": "efzer1337-VP",
+      "version": "0.4.1",
+      "artifact": {
+        "name": "owner_cluster_control@0.4.1.tgz",
+        "size": 1111125,
+        "sha256": "1a9b73cc92d9868df29d20ed6165e434b66cd8cd5ee07783b52b142e879ef168",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/owner_cluster_control%400.4.1.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "cluster_themes",
+      "kind": "app",
+      "title": "Темы приборной панели",
+      "description": "Темы и показатели поверх комбинации приборов. Автозапуск выключен в сборке M-Service; первое включение только на стоянке, проверять видимость всех штатных предупреждений.",
+      "author": "bimmer-lab / DarkMuse1",
+      "version": "0.19.11",
+      "artifact": {
+        "name": "cluster_themes@0.19.11.tgz",
+        "size": 2731648,
+        "sha256": "b3cca05e48fd8546230cceaea531e78adcc17fe915072e57ee019ba6381d02ac",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_themes%400.19.11.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "idrive_hud_widgets",
+      "kind": "app",
+      "title": "Виджеты HUD",
+      "description": "Передача, обороты, температуры и навигационные подсказки на HUD. Автозапуск выключен; проверять на стоянке, не использовать если перекрывает штатные предупреждения.",
+      "author": "bimmer-lab / DarkMuse1",
+      "version": "0.15.10",
+      "artifact": {
+        "name": "idrive_hud_widgets@0.15.10.tgz",
+        "size": 2030072,
+        "sha256": "4e2a666a7b54e3c005000e34bc19614e9f2e413ef9091e97dfcf1179ce17c62f",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/idrive_hud_widgets%400.15.10.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "cluster_metrics",
+      "kind": "app",
+      "title": "Cluster+ — показатели",
+      "description": "Эффективность, активная передача, температуры и дополнительные виджеты для ID7. Отображение выключено по умолчанию; проверять совместимость рендерера и видимость предупреждений на стоянке.",
+      "author": "chyiz / DarkMuse1",
+      "version": "0.9.22",
+      "artifact": {
+        "name": "cluster_metrics@0.9.22.tgz",
+        "size": 2918033,
+        "sha256": "2f14b43a99820a20ee5e5e1a6ee3c21ca081126c032c14c54119dd5efd56a341",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_metrics%400.9.22.tgz"
+      },
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-updater": "0.8.40"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1313,17 +1446,6 @@
       "id": "live_data",
       "kind": "app",
       "title": "Живые данные",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
-      "id": "service",
-      "kind": "app",
-      "title": "Обслуживание BMW",
       "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
       "status": "Исходники подготовлены в ветке mservice-source-build.",
       "mguHmi": [
@@ -1372,17 +1494,6 @@
       ]
     },
     {
-      "id": "redline",
-      "kind": "app",
-      "title": "Redline",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7",
-        "ID8"
-      ]
-    },
-    {
       "id": "pps_drift",
       "kind": "app",
       "title": "Proven Drift",
@@ -1398,48 +1509,8 @@
       "id": "cluster_centre",
       "kind": "app",
       "title": "Центр приборной панели",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "cluster_themes",
-      "kind": "app",
-      "title": "Темы приборной панели",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "idrive_hud_widgets",
-      "kind": "app",
-      "title": "Виджеты HUD",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "cluster_metrics",
-      "kind": "app",
-      "title": "Cluster+",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Исходники подготовлены в ветке mservice-source-build.",
-      "mguHmi": [
-        "ID7"
-      ]
-    },
-    {
-      "id": "owner_cluster_control",
-      "kind": "app",
-      "title": "Редактор приборной панели",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
+      "description": "Оригинальный источник eroobeeroo; версия 0.12.2 ограничена PolyForm Noncommercial.",
+      "status": "Лицензия разрешает только некоммерческое использование; требуется уточнение условий.",
       "mguHmi": [
         "ID7"
       ]

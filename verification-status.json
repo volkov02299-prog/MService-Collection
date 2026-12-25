@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "0.2.9",
+  "version": "0.3.0",
   "summary": {
     "author_release_reference": 14,
-    "package_built_offline": 19,
-    "source_tree_prepared": 20,
+    "package_built_offline": 25,
+    "source_tree_prepared": 14,
     "held": 15
   },
   "validation": {
@@ -71,14 +71,20 @@
       "title": "Обслуживание BMW",
       "selectedVersion": "1.7.11",
       "preparedVersion": "1.7.11",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream Service, Service Engine and 73 Service More checks passed; CBS reset remains disabled by default. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
       "vehicleTested": false,
-      "remainingReview": "Includes an actual CBS write action; require vehicle-level compatibility and confirmation of safety conditions before promoting."
+      "artifact": {
+        "name": "service@1.7.11.tgz",
+        "size": 2057535,
+        "sha256": "c237a2a9da3f7d053926417ec0d70a5eb0b2b2ef30cb79ad0c3f9b34284d2c19",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/service%401.7.11.tgz"
+      },
+      "license": "MIT"
     },
     {
       "id": "aref_carcare",
@@ -395,14 +401,20 @@
       "title": "Redline",
       "selectedVersion": "2.1.35",
       "preparedVersion": "2.1.35",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Upstream tests (540 HUD features, 946 HUD checks, 68 running, 56 shift, 509 nav checks) passed; on-car catalog cross-check skipped. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.15"
       },
       "vehicleTested": false,
-      "remainingReview": "HUD and cluster-related functions need real display/firmware and renderer validation."
+      "artifact": {
+        "name": "redline@2.1.35.tgz",
+        "size": 2449521,
+        "sha256": "3e6957554c10550d74a566d99c28ca34dc2c685f52e5238a4a24472e27b61304",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/redline%402.1.35.tgz"
+      },
+      "license": "MIT"
     },
     {
       "id": "dimon_track_mode",
@@ -459,8 +471,8 @@
       "title": "Центр приборной панели",
       "selectedVersion": "0.12.2",
       "preparedVersion": "0.12.2",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "held",
+      "reason": "Pinned author version is PolyForm Noncommercial; distribution only for permitted noncommercial purposes, not paid installation. Scope of this public service-branded collection is not established, so do not republish.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -468,15 +480,15 @@
         "cluster-render": "0.8.0"
       },
       "vehicleTested": false,
-      "remainingReview": "Verify actual cluster renderer/profile on a stationary test vehicle."
+      "licenseEvidence": "https://github.com/eroobeeroo/idrive7-cluster-info/blob/9c4553532b1f5a1cf1e19d42ad2a614ff0c7f691/LICENSE"
     },
     {
       "id": "cluster_themes",
       "title": "Темы приборной панели",
       "selectedVersion": "0.19.11",
       "preparedVersion": "0.19.11",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Two mock HMI frames rendered without errors; first-start default autoStart=false verified. Real renderer/cluster not tested. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -484,15 +496,21 @@
         "cluster-render": "0.5.1"
       },
       "vehicleTested": false,
-      "remainingReview": "Verify actual cluster renderer/profile and warning visibility."
+      "artifact": {
+        "name": "cluster_themes@0.19.11.tgz",
+        "size": 2731648,
+        "sha256": "b3cca05e48fd8546230cceaea531e78adcc17fe915072e57ee019ba6381d02ac",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_themes%400.19.11.tgz"
+      },
+      "license": "MIT + MPL-2.0 + OFL"
     },
     {
       "id": "idrive_hud_widgets",
       "title": "Виджеты HUD",
       "selectedVersion": "0.15.10",
       "preparedVersion": "0.15.10",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Two mock HMI frames rendered without errors; first-start default autoStart=false verified. Physical HUD not tested. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "idrive7-renderd": "2.1.7",
@@ -500,35 +518,54 @@
         "cluster-render": "0.5.1"
       },
       "vehicleTested": false,
-      "remainingReview": "Verify renderer, physical display behavior and compatible HUD."
+      "artifact": {
+        "name": "idrive_hud_widgets@0.15.10.tgz",
+        "size": 2030072,
+        "sha256": "4e2a666a7b54e3c005000e34bc19614e9f2e413ef9091e97dfcf1179ce17c62f",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/idrive_hud_widgets%400.15.10.tgz"
+      },
+      "license": "MIT + MPL-2.0 + OFL"
     },
     {
       "id": "cluster_metrics",
       "title": "Cluster+",
       "selectedVersion": "0.9.22",
       "preparedVersion": "0.9.22",
-      "status": "source_tree_prepared",
-      "reason": "Pinned source present; compilation and vehicle not verified.",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Official omit-SDK builder. 62 upstream tests passed; one socket integration test skipped because the environment forbids listening. Localized package default enabled=false checked. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "DarkMuse1/idrive7-apps-ru",
       "declaredRequires": {
         "cluster-render": "0.4.0",
         "mgu-updater": "0.8.40"
       },
       "vehicleTested": false,
-      "remainingReview": "Verify actual cluster renderer/profile and supplied atlas."
+      "artifact": {
+        "name": "cluster_metrics@0.9.22.tgz",
+        "size": 2918033,
+        "sha256": "2f14b43a99820a20ee5e5e1a6ee3c21ca081126c032c14c54119dd5efd56a341",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_metrics%400.9.22.tgz"
+      },
+      "license": "GPL-3.0-only"
     },
     {
       "id": "owner_cluster_control",
       "title": "Редактор приборной панели",
       "selectedVersion": "0.4.1",
       "preparedVersion": "0.4.1",
-      "status": "held",
-      "reason": "build_layout_review",
+      "status": "package_built_offline",
+      "reason": "SDK-free Store package built from pinned source. Two upstream touch-cancellation tests passed; generated mock HMI frames in Russian. Real data and cluster behavior not tested. Package metadata, licenses and archive structure checked. Vehicle not tested.",
       "source": "efzer1337-VP/idrive7-cluster",
       "declaredRequires": {
         "mgu-render": "0.6.0"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "owner_cluster_control@0.4.1.tgz",
+        "size": 1111125,
+        "sha256": "1a9b73cc92d9868df29d20ed6165e434b66cd8cd5ee07783b52b142e879ef168",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/owner_cluster_control%400.4.1.tgz"
+      },
+      "license": "MIT"
     },
     {
       "id": "id7_cockpit_plus",

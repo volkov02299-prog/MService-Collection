@@ -1,0 +1,29 @@
+diff --git a/tools/community/core/cluster_plus.py b/tools/community/core/cluster_plus.py
+index e75000c..2a7f814 100644
+--- a/tools/community/core/cluster_plus.py
++++ b/tools/community/core/cluster_plus.py
+@@ -29,6 +29,8 @@ def localize(app):
+     if setting['default'] != 'auto' or any(e[0] == 'ru' for e in setting['options']):
+         raise ValueError('Check Cluster+ language menu')
+     setting['options'].append(['ru', 'Russian'])
++    enabled, = [e for e in spec['settings'] if e['key']=='enabled']
++    enabled['default']=False
+     write(app / 'app.json', json.dumps(spec, ensure_ascii=False, indent=2) + '\n')
+     shutil.copyfile(LOCAL / 'cluster-ru.json', app / 'locales/ru.json')
+     for locale, name in [('es', 'Ruso'), ('zh-CN', '俄语')]:
+@@ -82,3 +84,15 @@ def build(author, source, sdk, dist):
+                     raise ValueError('Cluster+ stage must be inside dist')
+                 os.replace(str(target), str(root / 'previous-stage'))
+             os.replace(str(built / APP), str(target))
++            if omit_sdk:
++                import gzip, tarfile
++                package=target/'source/package.json'
++                meta=json.loads(package.read_text())
++                meta['requires']={'cluster-render':'0.4.0','mgu-updater':'0.8.40'}
++                write(package,json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
++                shutil.copyfile(source/'LICENSE',target/'source/LICENSE')
++                def norm(member):
++                    member.uid=member.gid=member.mtime=0; member.uname=member.gname=''
++                    return member
++                with gzip.GzipFile(str(dist/(APP+'@'+version+'.tgz')),'wb',mtime=0) as g,tarfile.open(fileobj=g,mode='w') as archive:
++                    archive.add(target/'source',arcname='package',filter=norm)

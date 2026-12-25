@@ -100,15 +100,20 @@
       "requires": {
         "idrive7-renderd": "2.1.15"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "1.7.11"
+      "artifact": {
+        "name": "service@1.7.11.tgz",
+        "size": 2057535,
+        "sha256": "c237a2a9da3f7d053926417ec0d70a5eb0b2b2ef30cb79ad0c3f9b34284d2c19",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/service%401.7.11.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "MIT"
     },
     {
       "number": 5,
@@ -598,15 +603,20 @@
       "requires": {
         "idrive7-renderd": "2.1.15"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7",
         "ID8"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "2.1.35"
+      "artifact": {
+        "name": "redline@2.1.35.tgz",
+        "size": 2449521,
+        "sha256": "3e6957554c10550d74a566d99c28ca34dc2c685f52e5238a4a24472e27b61304",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/redline%402.1.35.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "MIT"
     },
     {
       "number": 30,
@@ -715,9 +725,8 @@
         "ID7"
       ],
       "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.12.2"
+      "status": "held_license_review",
+      "licenseEvidence": "https://github.com/eroobeeroo/idrive7-cluster-info/blob/9c4553532b1f5a1cf1e19d42ad2a614ff0c7f691/LICENSE"
     },
     {
       "number": 36,
@@ -736,14 +745,19 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.5.1"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.19.11"
+      "artifact": {
+        "name": "cluster_themes@0.19.11.tgz",
+        "size": 2731648,
+        "sha256": "b3cca05e48fd8546230cceaea531e78adcc17fe915072e57ee019ba6381d02ac",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_themes%400.19.11.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "MIT + MPL-2.0 + OFL"
     },
     {
       "number": 37,
@@ -762,14 +776,19 @@
         "mgu-inputgate": "1.0.0",
         "cluster-render": "0.5.1"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.15.10"
+      "artifact": {
+        "name": "idrive_hud_widgets@0.15.10.tgz",
+        "size": 2030072,
+        "sha256": "4e2a666a7b54e3c005000e34bc19614e9f2e413ef9091e97dfcf1179ce17c62f",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/idrive_hud_widgets%400.15.10.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "MIT + MPL-2.0 + OFL"
     },
     {
       "number": 38,
@@ -787,14 +806,19 @@
         "cluster-render": "0.4.0",
         "mgu-updater": "0.8.40"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "source_tree_prepared",
-      "sourceBranch": "mservice-source-build",
-      "preparedVersion": "0.9.22"
+      "artifact": {
+        "name": "cluster_metrics@0.9.22.tgz",
+        "size": 2918033,
+        "sha256": "2f14b43a99820a20ee5e5e1a6ee3c21ca081126c032c14c54119dd5efd56a341",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/cluster_metrics%400.9.22.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "GPL-3.0-only"
     },
     {
       "number": 39,
@@ -811,12 +835,19 @@
       "requires": {
         "mgu-render": "0.6.0"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "pinned_source_and_built_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "build_or_package_verification_required"
+      "artifact": {
+        "name": "owner_cluster_control@0.4.1.tgz",
+        "size": 1111125,
+        "sha256": "1a9b73cc92d9868df29d20ed6165e434b66cd8cd5ee07783b52b142e879ef168",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/owner_cluster_control%400.4.1.tgz"
+      },
+      "status": "package_built_offline",
+      "vehicleTested": false,
+      "license": "MIT"
     },
     {
       "number": 40,

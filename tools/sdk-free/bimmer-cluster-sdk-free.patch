@@ -1,0 +1,100 @@
+diff --git a/third_party/bimmer-lab/apps/cluster_themes/app.json b/third_party/bimmer-lab/apps/cluster_themes/app.json
+index 6894957..e06b710 100644
+--- a/third_party/bimmer-lab/apps/cluster_themes/app.json
++++ b/third_party/bimmer-lab/apps/cluster_themes/app.json
+@@ -528,7 +528,7 @@
+       "key": "autoStart",
+       "label": "Start with the car",
+       "type": "bool",
+-      "default": true
++      "default": false
+     },
+     {
+       "key": "mapInTheme",
+diff --git a/third_party/bimmer-lab/apps/idrive_hud_widgets/app.json b/third_party/bimmer-lab/apps/idrive_hud_widgets/app.json
+index 5ca969c..585f5a5 100644
+--- a/third_party/bimmer-lab/apps/idrive_hud_widgets/app.json
++++ b/third_party/bimmer-lab/apps/idrive_hud_widgets/app.json
+@@ -1056,7 +1056,7 @@
+       "key": "autoStart",
+       "label": "Start with the car",
+       "type": "bool",
+-      "default": true
++      "default": false
+     },
+     {
+       "key": "demo",
+diff --git a/third_party/bimmer-lab/kit/tools/build.py b/third_party/bimmer-lab/kit/tools/build.py
+index 4a9353c..3bbf6ce 100644
+--- a/third_party/bimmer-lab/kit/tools/build.py
++++ b/third_party/bimmer-lab/kit/tools/build.py
+@@ -500,7 +500,7 @@ def build_start_widget(spec, app_id, icon_src, out, pkg_out=None):
+     return {'component': comp, 'layout': ui['containers']['500']['components'][str(WIDGET_COMPONENT_ID)]['cells']['Widget']['value']}
+ 
+ 
+-def build(app_id, language='en'):
++def build(app_id, language='en', sdk_free=False):
+     spec = json.load(open(os.path.join(APPS, app_id, 'app.json'), encoding='utf-8'))
+     spec = localize_spec(spec, language)
+     spec.setdefault('id', app_id)
+@@ -510,7 +510,8 @@ def build(app_id, language='en'):
+     src = os.path.join(stage, 'source')
+     os.makedirs(os.path.join(src, 'javascript', 'kit'))
+     os.makedirs(os.path.join(src, 'config'))
+-    os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
++    if not sdk_free:
++        os.makedirs(os.path.join(src, 'node_modules', 'oap-sdk'))
+ 
+     manifest = manifest_for(json.loads(json.dumps(spec)))
+     missing = fit_to_unit(manifest, spec)
+@@ -620,8 +621,9 @@ def build(app_id, language='en'):
+     if credit(language):
+         locale['credit'] = credit(language)['corner']
+     json.dump(locale, open(os.path.join(src, 'javascript', 'kit', 'locale.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False)
+-    shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
+-    shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
++    if not sdk_free:
++        shutil.copy(os.path.join(SDK, 'index.js'), os.path.join(src, 'node_modules', 'oap-sdk', 'index.js'))
++        shutil.copy(os.path.join(SDK, 'package.json'), os.path.join(src, 'node_modules', 'oap-sdk', 'package.json'))
+ 
+     # --- rhmiData: package format (inside source/) and installed format ---
+     icon = spec['id'] + '_icon.png'
+diff --git a/tools/build_source_ru.py b/tools/build_source_ru.py
+index a2e5912..443a519 100644
+--- a/tools/build_source_ru.py
++++ b/tools/build_source_ru.py
+@@ -19,6 +19,7 @@ def main():
+     parser.add_argument('--language', choices=['auto', 'ru'], default='auto')
+     parser.add_argument('--sdk', default=str(ROOT / 'oap-sdk'))
+     parser.add_argument('--dist', default=str(ROOT / 'dist'))
++    parser.add_argument('--sdk-free', action='store_true')
+     args = parser.parse_args()
+     provider = PROVIDERS[args.app]
+     language = 'en' if args.language == 'auto' else 'ru'
+@@ -41,7 +42,10 @@ def main():
+             destination.parent.mkdir(parents=True, exist_ok=True)
+             shutil.copyfile(LOCAL / 'localization/assets/bimmer-kit/cyrillic-ru.json', destination)
+             author.KIT = str(kit)
+-            author.build(args.app, language)
++            if args.sdk_free and args.app in ('cluster_themes','idrive_hud_widgets'):
++                author.build(args.app, language, sdk_free=True)
++            else:
++                author.build(args.app, language)
+             if args.language == 'auto':
+                 # configure_author_stage runs below, after this temporary kit is
+                 # gone; preserve the original author's kit path for resources.
+@@ -101,6 +105,14 @@ def main():
+         if provider == 'bimmer-lab':
+             fonts['cyrillic'] = assets / 'bimmer-kit/cyrillic-ru.json'
+         auto_language.configure_author_stage(author, args.app, spec, LOCAL / 'localization' / provider, fonts)
++        if args.sdk_free and args.app in ('cluster_themes','idrive_hud_widgets'):
++            package=stage/'source/package.json'
++            meta=json.loads(package.read_text())
++            meta.update(license='MIT',mguHmi=['ID7'],requires={'idrive7-renderd':'2.1.7','mgu-inputgate':'1.0.0','cluster-render':'0.5.1'})
++            package.write_text(json.dumps(meta,indent=2)+'\n')
++            shutil.copyfile(source/'LICENSE',stage/'source/LICENSE')
++            shutil.copyfile(source/'apps'/args.app/'NOTICE',stage/'source/NOTICE')
++            auto_language.repack(stage,author.DIST)
+         print('Automatic HU language resources applied; author vehicle logic unchanged.')
+         return
+ 
