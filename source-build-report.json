@@ -96,11 +96,6 @@
       "version": "2.8.24"
     },
     {
-      "id": "aref_startclimate",
-      "status": "source_tree_prepared",
-      "version": "0.7.0"
-    },
-    {
       "id": "exhaust_flap",
       "status": "source_tree_prepared",
       "version": "1.4.0"
@@ -123,12 +118,6 @@
       "source": "https://github.com/DarkMuse1/idrive7-apps-ru/tree/d50e8943916b64882b907e85c72d9dec8425cab3",
       "license": "MIT",
       "version": "2.8.24"
-    },
-    {
-      "id": "aref_startclimate",
-      "source": "https://github.com/arefahmad/idrive7-apps/tree/da911b2c12e21877843222da127636e5732db484",
-      "license": "MIT",
-      "version": "0.7.0"
     },
     {
       "id": "exhaust_flap",

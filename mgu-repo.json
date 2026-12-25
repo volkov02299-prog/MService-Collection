@@ -92,30 +92,6 @@
       "icon": "icon.png"
     },
     {
-      "id": "aref_startclimate",
-      "kind": "app",
-      "path": "upstream/arefahmad--idrive7-apps-da911b2c12e2/apps/aref_startclimate",
-      "manifest": "app.json",
-      "title": "Start Climate",
-      "build": {
-        "python": "upstream/arefahmad--idrive7-apps-da911b2c12e2/kit/tools/build.py",
-        "args": [
-          "{id}"
-        ],
-        "sdk": "upstream/arefahmad--idrive7-apps-da911b2c12e2/oap-sdk",
-        "output": "upstream/arefahmad--idrive7-apps-da911b2c12e2/dist/{id}@{version}.tgz",
-        "shared": [
-          "upstream/arefahmad--idrive7-apps-da911b2c12e2/kit"
-        ]
-      },
-      "requires": {},
-      "uninstallable": true,
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "icon.png"
-    },
-    {
       "id": "exhaust_flap",
       "kind": "app",
       "path": "upstream/DarkMuse1--idrive7-apps-ru-d50e8943916b/third_party/evangoyuk-exhaust",
