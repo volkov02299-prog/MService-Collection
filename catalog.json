@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "title": "M-Service Collection",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "components": [
     {
       "id": "apm_airplay",
@@ -1578,6 +1578,28 @@
         "ID7"
       ],
       "uninstallable": true
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "kind": "app",
+      "title": "M Arcade — шесть игр",
+      "description": "2048, Сапёр, Змейка, Тетрис, Invaders и Breakout. Управление iDrive, сохранения и рекорды. Интерфейс EN, ID7. Сборка исходного пакета выполняется MGU Store на устройстве; играть только на стоянке.",
+      "author": "iAbadia",
+      "version": "0.1.3",
+      "artifact": {
+        "name": "iabadia_m_arcade@0.1.3.src.tgz",
+        "size": 342209,
+        "sha256": "101fcc617ddf389d8254a82c94576433d5dce66787344de306fcf61605ab15f3",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/iabadia_m_arcade%400.1.3.src.tgz"
+      },
+      "build": "unit",
+      "requires": {
+        "mgu-render": "0.6.9"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
     }
   ],
   "offers": [
@@ -1780,16 +1802,6 @@
       "mguHmi": [
         "ID7",
         "ID8"
-      ]
-    },
-    {
-      "id": "iabadia_m_arcade",
-      "kind": "app",
-      "title": "M Arcade",
-      "description": "Выбрано владельцем M-Service. Установочный пакет пока не опубликован.",
-      "status": "Проверка пакета и зависимостей.",
-      "mguHmi": [
-        "ID7"
       ]
     },
     {

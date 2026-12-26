@@ -1835,22 +1835,29 @@
       "id": "iabadia_m_arcade",
       "title": "M Arcade",
       "repo": "DarkMuse1/idrive7-apps-ru",
-      "upstream": null,
+      "upstream": "iAbadia/idrive-games",
       "version": "",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "sourceCommit": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "manifestPath": null,
+      "source": "iAbadia/idrive-games",
+      "sourceCommit": "247324d718be76d5380ce148561676d495c61d26",
+      "manifestPath": "apps/iabadia_m_arcade/mgu-app.json",
       "packageId": "iabadia_m_arcade",
-      "currentVersion": null,
+      "currentVersion": "0.1.3",
       "requires": {
         "mgu-render": "0.6.9"
       },
-      "dependencyEvidence": "source_manifest_or_repo_config",
+      "dependencyEvidence": "author_mgu_repo_and_built_source_archive",
       "mguHmi": [
         "ID7"
       ],
-      "artifact": null,
-      "status": "build_or_package_verification_required"
+      "artifact": {
+        "name": "iabadia_m_arcade@0.1.3.src.tgz",
+        "size": 342209,
+        "sha256": "101fcc617ddf389d8254a82c94576433d5dce66787344de306fcf61605ab15f3",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/iabadia_m_arcade%400.1.3.src.tgz"
+      },
+      "status": "source_package_built_on_unit",
+      "license": "GPL-3.0-or-later",
+      "vehicleTested": false
     },
     {
       "number": 106,

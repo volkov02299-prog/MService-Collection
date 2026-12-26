@@ -1,17 +1,18 @@
 {
   "schema": 1,
-  "version": "0.3.2",
+  "version": "0.3.3",
   "summary": {
     "author_release_reference": 14,
     "package_built_offline": 32,
     "source_tree_prepared": 3,
-    "held": 19
+    "held": 18,
+    "source_package_built_on_unit": 1
   },
   "validation": {
     "catalogUniqueIds": true,
     "dependencyCheck": "Declared minimum versions and platform overlap against catalog and official Store base; actual installed base versions, runtime ABI and car behavior unverified.",
     "officialBaseRequired": true,
-    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51744528897",
+    "sourceBuildWorkflow": "https://github.com/volkov02299-prog/MService-Collection/actions/runs/51754805163",
     "vehicleTests": 0
   },
   "entries": [
@@ -1174,14 +1175,25 @@
       "id": "iabadia_m_arcade",
       "title": "M Arcade",
       "selectedVersion": "",
-      "preparedVersion": "",
-      "status": "held",
-      "reason": "game_asset_license_review",
-      "source": "DarkMuse1/idrive7-apps-ru",
+      "preparedVersion": "0.1.3",
+      "status": "source_package_built_on_unit",
+      "reason": "Original source package generated with author build script. 31 game integration tests and mocked native lifecycle and linker tests passed. Live Unix socket transport skipped due to sandbox EPERM. Final linking uses locally installed SDK on MGU; no real-car validation.",
+      "source": "iAbadia/idrive-games",
       "declaredRequires": {
         "mgu-render": "0.6.9"
       },
-      "vehicleTested": false
+      "vehicleTested": false,
+      "artifact": {
+        "name": "iabadia_m_arcade@0.1.3.src.tgz",
+        "size": 342209,
+        "sha256": "101fcc617ddf389d8254a82c94576433d5dce66787344de306fcf61605ab15f3",
+        "url": "https://raw.githubusercontent.com/volkov02299-prog/MService-Collection/main/packages/iabadia_m_arcade%400.1.3.src.tgz"
+      },
+      "license": "GPL-3.0-or-later",
+      "mguHmi": [
+        "ID7"
+      ],
+      "licenseEvidence": "https://github.com/iAbadia/idrive-games/blob/247324d718be76d5380ce148561676d495c61d26/LICENSE"
     },
     {
       "id": "mgu_gamestation",

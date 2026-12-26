@@ -682,27 +682,6 @@
       "unresolvedDependencies": []
     },
     {
-      "id": "iabadia_m_arcade",
-      "selectionId": "iabadia_m_arcade",
-      "version": "",
-      "title": "M Arcade",
-      "source": "DarkMuse1/idrive7-apps-ru",
-      "ref": "d50e8943916b64882b907e85c72d9dec8425cab3",
-      "license": "MIT",
-      "path": "tools/community/utility/arcade-package",
-      "manifest": "app.json",
-      "build": "unit",
-      "requires": {
-        "mgu-render": "0.6.9"
-      },
-      "mguHmi": [
-        "ID7"
-      ],
-      "icon": "assets/icon.png",
-      "reason": "game_asset_license_review",
-      "unresolvedDependencies": []
-    },
-    {
       "id": "mgu_gamestation",
       "selectionId": "mgu_gamestation",
       "version": "0.19.2",
